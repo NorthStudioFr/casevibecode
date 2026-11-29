@@ -1564,7 +1564,7 @@
   }
  },
  "just-eat-pro": {
-  "description": "Meal delivery marketplace; its extranet lets restaurateurs manage orders and menus.",
+  "description": "Meal delivery marketplace; its extranet lets restaurateurs manage orders and menus. The address just-eat.fr redirects to the Belgian Takeaway.com site (checked on November 29, 2026).",
   "justification": "Just Eat Pro is the extranet to manage orders and menus on the Just Eat marketplace. What matters to a restaurateur is that the platform's customers see their menu. Replacing the extranet with an in-house tool brings back no orders. The lever is elsewhere: promoting your own direct ordering.",
   "perdez": [
    "Visibility to the marketplace's customers.",
@@ -2481,7 +2481,11 @@
    "Grouped ordering from several producers.",
    "Delivery organised by the platform.",
    "Payment and dispute handling."
-  ]
+  ],
+  "prix": {
+   "fr": "prix des produits visibles après connexion professionnelle",
+   "en": "product prices shown after signing in as a business"
+  }
  },
  "qare": {
   "description": "French medical teleconsultation platform: GPs and specialists, prescriptions and sick notes, consultations reimbursable by national health insurance.",
