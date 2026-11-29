@@ -1,0 +1,31 @@
+[
+ {
+  "slug": "carrepos",
+  "nom": "CarréPOS",
+  "categorie": "caisse",
+  "secteur": "chr",
+  "domaine": "carrepos.fr",
+  "description": "Logiciel d'encaissement pour les métiers de bouche (restaurants, brasseries, cafés, restauration rapide, boulangeries), édité par Aisance System à Mérignac. Certifié NF525 par Infocert (CARRE POS 4.7 sous Windows, catégorie B, certificat 525/0028-9, relevé sur le registre le 29 novembre 2026). Prise de commande en caisse, sur borne, sur télécommande ou par QR code, envoi en cuisine sur imprimante ou écran, écrans de finition et d'appel client, click and collect et livraison avec créneaux et zones, fidélité, réservation sur tablette, notes en compte client, séparation du ticket ; back-office en ligne avec ventes en direct, comparaison avec l'année précédente, exports comptables et rapports Z. Compatible avec du matériel existant (terminaux de paiement, balances, monnayeurs, douchettes). Deux formules : licence à vie ou abonnement (assistance, maintenance et évolutions) ; dans la licence à vie, les mises en conformité à venir sont en option. Aucun tarif publié : démonstration sur demande.",
+  "verdict_editeur": "NOT_REALLY",
+  "justification_editeur": "Une caisse encaisse de l'argent et tient des données fiscales : en France, le logiciel doit être certifié, et CarréPOS l'est (NF525, vérifiable au registre d'Infocert pour la version indiquée). Un outil sur mesure ne dispose pas de cette certification, qui se renouvelle avec les versions, et vous porteriez seul le risque en cas de contrôle. S'ajoutent le matériel (terminaux, balances, monnayeurs, imprimantes de cuisine) et le fonctionnement pendant le service. Ce que vous pouvez faire à côté : vos propres tableaux de bord à partir des exports comptables. Avant de signer, vérifiez la version certifiée et ce que couvre la formule choisie pour les mises en conformité à venir.",
+  "prix": null,
+  "prix_mensuel": null,
+  "ce_que_vous_perdez": [
+   "La certification NF525 du logiciel de caisse",
+   "La compatibilité avec vos terminaux de paiement, balances, monnayeurs et imprimantes",
+   "La liaison en direct entre salle, cuisine, bornes et click and collect",
+   "Les exports comptables et les rapports Z prêts pour votre comptable"
+  ],
+  "alternatives": [
+   {
+    "description": "Logiciel de caisse certifié NF525, version de base gratuite et options payantes, utilisable en restauration.",
+    "nom": "Hiboutik",
+    "type": "gratuit",
+    "url": "https://www.hiboutik.com/"
+   }
+  ],
+  "prompt": null,
+  "source_verdict": "casevibecode",
+  "verifie_le": null
+ }
+]

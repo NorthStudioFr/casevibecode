@@ -4505,5 +4505,18 @@
   "alternatives": [
    "Free open-source hotel booking system (OSL-3.0) built on PrestaShop: booking engine and room management."
   ]
+ },
+ "carrepos": {
+  "description": "Till software for food businesses (restaurants, brasseries, cafés, fast food, bakeries), published by Aisance System in Mérignac, France. NF525-certified by Infocert (CARRE POS 4.7 on Windows, category B, certificate 525/0028-9, read on the register on 29 November 2026). Ordering at the till, on kiosks, handhelds or by QR code, kitchen printing or screens, assembly and customer-calling screens, click and collect and delivery with time slots and zones, loyalty, tablet reservations, customer accounts, split bills; online back office with live sales, year-on-year comparison, accounting exports and Z reports. Works with existing hardware (card terminals, scales, cash recyclers, scanners). Two options: lifetime licence or subscription (support, maintenance and updates); with the lifetime licence, future compliance updates are optional extras. No price published: demo on request.",
+  "justification": "A till takes money and keeps tax records: in France the software must be certified, and CarréPOS is (NF525, checkable on Infocert’s register for the version shown). A custom tool has no such certification, which is renewed along with versions, and you alone would carry the risk in an audit. Add the hardware (card terminals, scales, cash recyclers, kitchen printers) and reliability during service. What you can build alongside: your own dashboards from the accounting exports. Before signing, check the certified version and what your chosen option covers for future compliance updates.",
+  "perdez": [
+   "The NF525 certification of the till software.",
+   "Compatibility with your card terminals, scales, cash recyclers and printers.",
+   "The live link between floor, kitchen, kiosks and click and collect.",
+   "Accounting exports and Z reports ready for your accountant."
+  ],
+  "alternatives": [
+   "NF525-certified till software, free basic version and paid options, usable in restaurants."
+  ]
  }
 }
