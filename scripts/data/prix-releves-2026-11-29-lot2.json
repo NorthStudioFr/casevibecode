@@ -1,0 +1,168 @@
+{
+ "prix": {
+  "clickup": [
+   "gratuit (plans payants à partir de 10,95 €/mois/utilisateur, facturés à l’année, hors remise, converti de 12 $, cours du 27 nov. 2026)",
+   "free (paid plans from €10.95/month/user, billed annually, excluding discounts, converted from $12, rate of Nov 27, 2026)"
+  ],
+  "webflow": [
+   "gratuit (plans payants à partir de 13,69 €/mois, facturés à l’année, converti de 15 $, cours du 27 nov. 2026)",
+   "free (paid plans from €13.69/month, billed annually, converted from $15, rate of Nov 27, 2026)"
+  ],
+  "hubspot": [
+   "gratuit (plans payants à partir de 18,25 €/mois par licence, Starter hors promotion, converti de 20 $, cours du 27 nov. 2026)",
+   "free (paid plans from €18.25/month per seat, Starter excluding promotions, converted from $20, rate of Nov 27, 2026)"
+  ],
+  "zoom-pro": [
+   "gratuit (plans payants à partir de 12,92 €/mois/utilisateur, facturés à l’année, converti de 14,16 $, cours du 27 nov. 2026)",
+   "free (paid plans from €12.92/month/user, billed annually, converted from $14.16, rate of Nov 27, 2026)"
+  ],
+  "linktree": [
+   "gratuit (plans payants à partir de 5,25 €/mois, facturés à l’année)",
+   "free (paid plans from €5.25/month, billed annually)"
+  ],
+  "wordpress": [
+   "gratuit (plan Personnel à 4 €/mois, soit 48 € par an hors taxes)",
+   "free (Personal plan at €4/month, €48 per year excl. tax)"
+  ],
+  "1password": [
+   "à partir de 3,65 €/mois en individuel, facturé à l’année (hors remise de première année)",
+   "from €3.65/month for individuals, billed annually (excluding first-year discount)"
+  ],
+  "dashlane": [
+   "à partir de 4 € HT/mois par utilisateur (facturé à l’année)",
+   "from €4/month excl. VAT per user (billed annually)"
+  ],
+  "chatgpt": [
+   "gratuit (plans payants à partir de 8 €/mois)",
+   "free (paid plans from €8/month)"
+  ],
+  "evernote": [
+   "gratuit (plans payants à partir de 6,65 €/mois, facturés à l’année)",
+   "free (paid plans from €6.65/month, billed annually)"
+  ],
+  "infomaniak": [
+   "kSuite Pro à partir de 1,58 €/mois par utilisateur ; autres services au tarif de chaque offre",
+   "kSuite Pro from €1.58/month per user; other services priced separately"
+  ],
+  "microsoft-teams-essentials": [
+   "à partir de 3,50 € HT/mois par utilisateur (paiement annuel)",
+   "from €3.50/month excl. VAT per user (annual payment)"
+  ],
+  "zoho-crm": [
+   "gratuit jusqu’à 3 utilisateurs (plans payants à partir de 14 €/mois par utilisateur)",
+   "free for up to 3 users (paid plans from €14/month per user)"
+  ],
+  "doctolib": [
+   "formules à partir de 229 € TTC/mois par soignant",
+   "bundles from €229/month incl. VAT per practitioner"
+  ],
+  "mailchimp": [
+   "gratuit (plans payants à partir de 11,96 €/mois)",
+   "free (paid plans from €11.96/month)"
+  ],
+  "proton-vpn": [
+   "gratuit (VPN Plus à 9,99 €/mois au tarif de base, moins cher avec engagement)",
+   "free (VPN Plus at a base rate of €9.99/month, cheaper with a commitment)"
+  ],
+  "eventbrite": [
+   "gratuit pour les événements gratuits ; frais de billetterie sur les billets payants",
+   "free for free events; ticketing fees on paid tickets"
+  ],
+  "spendesk": [
+   "sur devis",
+   "on request"
+  ],
+  "agicap": [
+   "sur devis",
+   "on request"
+  ],
+  "cloudbeds": [
+   "sur devis",
+   "on request"
+  ],
+  "mews": [
+   "sur devis",
+   "on request"
+  ],
+  "oaky": [
+   "sur devis",
+   "on request"
+  ],
+  "rms-cloud": [
+   "sur devis",
+   "on request"
+  ],
+  "sevenrooms": [
+   "sur devis",
+   "on request"
+  ],
+  "malou": [
+   "sur devis",
+   "on request"
+  ],
+  "epos-now": [
+   "sur devis",
+   "on request"
+  ],
+  "tipsi": [
+   "sans abonnement : 8 % prélevés sur les pourboires (1 à 3 établissements)",
+   "no subscription: 8% taken from tips (1 to 3 venues)"
+  ],
+  "uber-eats-manager": [
+   "commission de 15 % à 33 % par commande selon la formule, plus des frais hebdomadaires à partir de 1,99 €",
+   "15% to 33% commission per order depending on the plan, plus weekly fees from €1.99"
+  ],
+  "clerk": [
+   "gratuit jusqu’à 50 000 utilisateurs actifs, puis plans payants",
+   "free up to 50,000 active users, then paid plans"
+  ],
+  "adobe-creative-cloud": [
+   "Creative Cloud Pro à 78,65 € TTC/mois (engagement annuel)",
+   "Creative Cloud Pro at €78.65/month incl. VAT (annual commitment)"
+  ],
+  "paypal": [
+   "sans abonnement : 2,90 % + 0,35 € par transaction commerciale nationale",
+   "no subscription: 2.90% + €0.35 per domestic commercial transaction"
+  ],
+  "procreate": [
+   "achat unique sur l’App Store, sans abonnement (prix selon le pays)",
+   "one-time App Store purchase, no subscription (price varies by country)"
+  ],
+  "kwhotel": [
+   "version gratuite KWHotel Free ; version Pro au tarif non publié",
+   "free KWHotel Free edition; Pro edition pricing not published"
+  ],
+  "oracle-opera-cloud": [
+   "sur devis",
+   "on request"
+  ],
+  "wifirst": [
+   "sur devis",
+   "on request"
+  ],
+  "booking-com-extranet": [
+   "extranet gratuit ; commission sur chaque réservation",
+   "free extranet; commission on each booking"
+  ],
+  "extracadabra": [
+   "publication d’une mission gratuite ; tarifs non publiés pour le reste",
+   "posting a shift is free; other pricing not published"
+  ],
+  "duetto": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "fourth": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "carrepos": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "cashpad": [
+   "tarif non publié",
+   "pricing not published"
+  ]
+ }
+}

@@ -14,7 +14,11 @@
    "Bitwarden-compatible server to host yourself; managing recovery is on you.",
    "Mature local password manager, with a database file that you keep yourself."
   ],
-  "prompt": "Build me a local, encrypted password vault, command line first, to replace 1Password. It does not fill in forms.\n\nStack: a single Go binary, with filippo.io/age for encryption and Argon2id (golang.org/x/crypto) to derive the key from my passphrase. Use these libraries exactly as documented, without inventing any cryptography.\n\nTo do:\n- A single encrypted file ~/.vault/vault.age containing JSON entries: name, username, password, URL, notes, update date.\n- Commands: add, get <name> (copies to the clipboard and clears it after 20 seconds), ls, gen (random 32-character password), edit, rm.\n- Fuzzy search on the name for `get`; never display a password on screen without --show.\n- `vault backup` writes a dated encrypted copy to a folder defined in .env: already encrypted, it can be synced by any storage.\n- Import from a 1Password CSV export to migrate in one command.\n- Everything local: no server, no accounts, no telemetry.\n\nOut of scope: autofill, passkeys, sharing. If I need them, the honest solution is KeePassXC or Bitwarden: say so as is in the README.\n\nREADME: a five-line threat model, how the key derivation works, and a clear warning: losing the passphrase means losing everything."
+  "prompt": "Build me a local, encrypted password vault, command line first, to replace 1Password. It does not fill in forms.\n\nStack: a single Go binary, with filippo.io/age for encryption and Argon2id (golang.org/x/crypto) to derive the key from my passphrase. Use these libraries exactly as documented, without inventing any cryptography.\n\nTo do:\n- A single encrypted file ~/.vault/vault.age containing JSON entries: name, username, password, URL, notes, update date.\n- Commands: add, get <name> (copies to the clipboard and clears it after 20 seconds), ls, gen (random 32-character password), edit, rm.\n- Fuzzy search on the name for `get`; never display a password on screen without --show.\n- `vault backup` writes a dated encrypted copy to a folder defined in .env: already encrypted, it can be synced by any storage.\n- Import from a 1Password CSV export to migrate in one command.\n- Everything local: no server, no accounts, no telemetry.\n\nOut of scope: autofill, passkeys, sharing. If I need them, the honest solution is KeePassXC or Bitwarden: say so as is in the README.\n\nREADME: a five-line threat model, how the key derivation works, and a clear warning: losing the passphrase means losing everything.",
+  "prix": {
+   "fr": "à partir de 3,65 €/mois en individuel, facturé à l’année (hors remise de première année)",
+   "en": "from €3.65/month for individuals, billed annually (excluding first-year discount)"
+  }
  },
  "5stelle": {
   "description": "Zucchetti's cloud property management system: booking planner (online agencies, GDS, website, phone, walk-ins), personalised quotes, online check-in, bar, restaurant and spa extras with a mobile point of sale, billing and guest satisfaction follow-up.",
@@ -41,7 +45,11 @@
    "Professional-grade retouching, vector and editing tools",
    "Integration between the apps",
    "Built-in generative AI features"
-  ]
+  ],
+  "prix": {
+   "fr": "Creative Cloud Pro à 78,65 € TTC/mois (engagement annuel)",
+   "en": "Creative Cloud Pro at €78.65/month incl. VAT (annual commitment)"
+  }
  },
  "agendrix": {
   "description": "Scheduling, time clocking and availability software for restaurant and hotel teams.",
@@ -71,7 +79,11 @@
    "Budgeting and account tracking software (MIT), self-hostable; no business cash flow forecasting.",
    "Self-hosted personal finance manager (AGPL): accounts, budgets, categories and rules.",
    "Web interface for plain-text double-entry accounting with Beancount (MIT), for people who like to keep numbers under control."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "agorapulse": {
   "description": "Social media management: publishing, unified inbox, listening, reports and return-on-investment tracking.",
@@ -341,7 +353,11 @@
    "The official tool to set your rates and availability on the platform.",
    "Receiving the platform's bookings.",
    "Updates made by Booking.com."
-  ]
+  ],
+  "prix": {
+   "fr": "extranet gratuit ; commission sur chaque réservation",
+   "en": "free extranet; commission on each booking"
+  }
  },
  "booking-shake": {
   "description": "French software to manage groups and events: requests, quotes, invoices, schedules and function sheets, for hotels, restaurant-bars and event venues.",
@@ -461,7 +477,11 @@
    "Ordering on a smartphone with payment without a card terminal.",
    "The kitchen screen synchronised with the floor.",
    "Centralised menus, prices and reports across restaurants."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "caves-explorer": {
   "description": "Cellar management SaaS for restaurateurs, wine merchants and sommeliers, with NFC traceability and financial indicators.",
@@ -506,7 +526,11 @@
    "Self-hostable ChatGPT-like interface with models, files, search and tools; own licence, not open source in the strict sense.",
    "Desktop app to run models locally, with chat, documents and tools; free but proprietary."
   ],
-  "prompt": "Build me a personal chat client connected to the OpenAI and Anthropic APIs, to replace the text side of ChatGPT Plus.\n\nStack: Node, Express, better-sqlite3. A single local web page: conversation sidebar, streaming reply area (SSE), model selector.\n\nTo do:\n- OpenAI and Anthropic keys in .env. Editable system prompt for each conversation.\n- Conversations stored in SQLite with full-text search (FTS5), and export of any conversation as Markdown.\n- Import of text and PDF files (pdf-parse): the content is added directly to the context, with no vector database.\n- A footer counter: tokens and estimated cost per conversation and per month, calculated from the usage field of the API responses. I want to compare my actual spend with the fixed subscription.\n- Localhost only, no account or telemetry. Only API calls leave my machine.\n\nOut of scope: images, voice, web browsing, memory, mobile apps. That gap is precisely what the subscription pays for.\n\nREADME: where to create each key, links to per-token pricing, and a clear reminder that this tool only replaces text chat."
+  "prompt": "Build me a personal chat client connected to the OpenAI and Anthropic APIs, to replace the text side of ChatGPT Plus.\n\nStack: Node, Express, better-sqlite3. A single local web page: conversation sidebar, streaming reply area (SSE), model selector.\n\nTo do:\n- OpenAI and Anthropic keys in .env. Editable system prompt for each conversation.\n- Conversations stored in SQLite with full-text search (FTS5), and export of any conversation as Markdown.\n- Import of text and PDF files (pdf-parse): the content is added directly to the context, with no vector database.\n- A footer counter: tokens and estimated cost per conversation and per month, calculated from the usage field of the API responses. I want to compare my actual spend with the fixed subscription.\n- Localhost only, no account or telemetry. Only API calls leave my machine.\n\nOut of scope: images, voice, web browsing, memory, mobile apps. That gap is precisely what the subscription pays for.\n\nREADME: where to create each key, links to per-token pricing, and a clear reminder that this tool only replaces text chat.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 8 €/mois)",
+   "en": "free (paid plans from €8/month)"
+  }
  },
  "chloe-my-groom-service": {
   "description": "On-premise PMS for hotels and multi-activity venues (restaurant, bar, spa, meetings), with a booking planner and two-way connections to channel managers (D-Edge, Reservit, Roomcloud among others). The My Groom Service agency is part of it.",
@@ -563,7 +587,11 @@
    "Active open-source project and ticket tracking platform.",
    "Open-source project management (GPL-3.0): tasks, Gantt charts, time tracking, self-hostable."
   ],
-  "prompt": "Build me a task management tool for a small team, to replace ClickUp.\n\nStack: Next.js, TypeScript, Tailwind, PostgreSQL with Drizzle, Docker Compose.\n\nTo do:\n- Organisations, projects, members, issues with labels, cycles and milestones.\n- List, kanban and simple timeline views, on a single issue model.\n- Comments, mentions, assignments, watchers, full activity log.\n- Owner, member and viewer roles, with a test for each change.\n- Search, CSV import and export, email notifications, daily backup.\n- Simple Markdown documents and goals linked to issues.\n- Local launch in one command, demo data, health checks, migrations, administrator recovery command.\n- Secrets in .env, no telemetry, tests, README.\n\nOut of scope: hundreds of integrations, enterprise portfolio planning, SSO, native mobile apps."
+  "prompt": "Build me a task management tool for a small team, to replace ClickUp.\n\nStack: Next.js, TypeScript, Tailwind, PostgreSQL with Drizzle, Docker Compose.\n\nTo do:\n- Organisations, projects, members, issues with labels, cycles and milestones.\n- List, kanban and simple timeline views, on a single issue model.\n- Comments, mentions, assignments, watchers, full activity log.\n- Owner, member and viewer roles, with a test for each change.\n- Search, CSV import and export, email notifications, daily backup.\n- Simple Markdown documents and goals linked to issues.\n- Local launch in one command, demo data, health checks, migrations, administrator recovery command.\n- Secrets in .env, no telemetry, tests, README.\n\nOut of scope: hundreds of integrations, enterprise portfolio planning, SSO, native mobile apps.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 10,95 €/mois/utilisateur, facturés à l’année, hors remise, converti de 12 $, cours du 27 nov. 2026)",
+   "en": "free (paid plans from €10.95/month/user, billed annually, excluding discounts, converted from $12, rate of Nov 27, 2026)"
+  }
  },
  "cloudbeds": {
   "description": "Hotel management platform combining PMS, bookings, payments, online distribution, guest messaging and online check-in, with AI features announced by the vendor.",
@@ -580,7 +608,11 @@
    "Guest messaging and online check-in.",
    "The partner and integration network.",
    "Maintenance of the sales-channel connections."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "clyo-systems": {
   "description": "Modular till and point-of-sale management for restaurants, bars and shops: NF525-certified software, ordering kiosks, online and table ordering, kitchen screen, stock and loyalty, hardware bought or rented. Till plan from €49 a month (hardware excluded), Gold plan from €129 with one module of your choice; Stock and Loyalty option €30 a month (read on 29 November 2026).",
@@ -705,7 +737,11 @@
    "Lightweight password manager server (AGPL), compatible with Bitwarden clients, self-hostable.",
    "Open-source password manager for teams (AGPL), self-hostable."
   ],
-  "prompt": "Build me a personal password vault, command line, to replace Dashlane. It does not fill in forms automatically.\n\nStack: Node CLI.\n\nTo do:\n- Commands: `vault add <name>`, `vault get <name>`, `vault list`, `vault gen`. `get` copies the secret to the clipboard (clipboardy) and clears it after 20 seconds.\n- A single encrypted file ~/.vault/store.age, encrypted with the age tool (calling the command-line binary) from a passphrase requested each time and never written to disk.\n- Each entry: name, username, password, URL, notes, update date. All as JSON inside the encrypted file, decrypted only in memory.\n- `vault gen`: random 24-character password via crypto.randomBytes, with an option for a 4-word passphrase (diceware).\n- `vault backup`: dated encrypted copy in ~/.vault/backups/, which I will sync with the tool of my choice.\n- 100% local: no account, no telemetry, no network call.\n\nOut of scope: autofill, passkeys, leak alerts, sharing. Do not invent any cryptography: use age as is.\n\nREADME: say that KeePassXC or Bitwarden is the reasonable choice for most people, and that a forgotten passphrase means a lost vault."
+  "prompt": "Build me a personal password vault, command line, to replace Dashlane. It does not fill in forms automatically.\n\nStack: Node CLI.\n\nTo do:\n- Commands: `vault add <name>`, `vault get <name>`, `vault list`, `vault gen`. `get` copies the secret to the clipboard (clipboardy) and clears it after 20 seconds.\n- A single encrypted file ~/.vault/store.age, encrypted with the age tool (calling the command-line binary) from a passphrase requested each time and never written to disk.\n- Each entry: name, username, password, URL, notes, update date. All as JSON inside the encrypted file, decrypted only in memory.\n- `vault gen`: random 24-character password via crypto.randomBytes, with an option for a 4-word passphrase (diceware).\n- `vault backup`: dated encrypted copy in ~/.vault/backups/, which I will sync with the tool of my choice.\n- 100% local: no account, no telemetry, no network call.\n\nOut of scope: autofill, passkeys, leak alerts, sharing. Do not invent any cryptography: use age as is.\n\nREADME: say that KeePassXC or Bitwarden is the reasonable choice for most people, and that a forgotten passphrase means a lost vault.",
+  "prix": {
+   "fr": "à partir de 4 € HT/mois par utilisateur (facturé à l’année)",
+   "en": "from €4/month excl. VAT per user (billed annually)"
+  }
  },
  "deel": {
   "description": "Global platform to hire, pay and manage employees and contractors in more than 150 countries: international payroll, local compliance, benefits and mobility.",
@@ -767,7 +803,11 @@
    "Appointment booking visible to the platform's patients",
    "Secure teleconsultation",
    "Practice management software"
-  ]
+  ],
+  "prix": {
+   "fr": "formules à partir de 229 € TTC/mois par soignant",
+   "en": "bundles from €229/month incl. VAT per practitioner"
+  }
  },
  "docusign": {
   "description": "Electronic signature service: sending a document to sign, tracking and archiving the proof of signature.",
@@ -983,7 +1023,11 @@
    "Open-source note-taking app encrypted on the device, with a usable free plan but a less mature ecosystem for tasks and web clipping.",
    "Open-source note-taking and structured knowledge tool (AGPL-3.0), weaker than Evernote on scanning, clipping and turnkey sync."
   ],
-  "prompt": "Build me a notes and capture app to replace Evernote.\n\nStack: Node, Express, better-sqlite3, server-rendered pages, listening on localhost only.\n\nTo do:\n- Notes in Markdown stored in SQLite, with tags; editing in a textarea with live preview (marked).\n- Attachments: I drag a file or image onto a note, stored in ./data/files/ and linked from the note. On upload, OCR with tesseract.js on images and PDF pages, and the extracted text is stored so my scans and receipts are searchable.\n- Full-text search (FTS5) in notes and OCR text, with a search field in the header and filters by tag.\n- Capture by bookmarklet: POSTs the title, URL and selected text of a page to a new note. A bookmarklet, not an extension.\n- An import script for Evernote .enex exports (notes, tags, attachments) so my old notes really migrate.\n- A weekly export of everything to a folder of .md files with the attachments.\n- No accounts, no telemetry, data on my machine.\n\nOut of scope: mobile apps, sync between devices, browser extension.\n\nREADME: installation and data location."
+  "prompt": "Build me a notes and capture app to replace Evernote.\n\nStack: Node, Express, better-sqlite3, server-rendered pages, listening on localhost only.\n\nTo do:\n- Notes in Markdown stored in SQLite, with tags; editing in a textarea with live preview (marked).\n- Attachments: I drag a file or image onto a note, stored in ./data/files/ and linked from the note. On upload, OCR with tesseract.js on images and PDF pages, and the extracted text is stored so my scans and receipts are searchable.\n- Full-text search (FTS5) in notes and OCR text, with a search field in the header and filters by tag.\n- Capture by bookmarklet: POSTs the title, URL and selected text of a page to a new note. A bookmarklet, not an extension.\n- An import script for Evernote .enex exports (notes, tags, attachments) so my old notes really migrate.\n- A weekly export of everything to a folder of .md files with the attachments.\n- No accounts, no telemetry, data on my machine.\n\nOut of scope: mobile apps, sync between devices, browser extension.\n\nREADME: installation and data location.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 6,65 €/mois, facturés à l’année)",
+   "en": "free (paid plans from €6.65/month, billed annually)"
+  }
  },
  "eviivo": {
   "description": "Management suite for hotels, B&Bs, holiday rentals and campsites: property management, channel manager, website, payments, AI-assisted pricing, guest messaging and owner reporting, with modules billed per room.",
@@ -1309,7 +1353,11 @@
    "Free ERP with CRM, quotes and invoicing; heavier to set up.",
    "Modern open-source CRM (AGPL), self-hostable: contacts, companies, pipeline."
   ],
-  "prompt": "Build me a simple CRM for a small sales team, without claiming to replace HubSpot or do marketing automation.\n\nStack: Next.js, TypeScript, SQLite. Data at my place, secrets in .env, no telemetry.\n\nTo do:\n- Contacts and companies: record, history of exchanges, notes and attachments.\n- Pipeline in columns (new, contacted, quote, won, lost), drag and drop, expected value and closing date.\n- Follow-up reminders by email (configurable SMTP) and a “to do today” view.\n- Contact form embeddable in my site: each submission creates a contact.\n- CSV import and export; several users with roles.\n- GDPR: consent noted on each contact, export and deletion of a contact on request.\n- Tests on the pipeline; README with the limits.\n\nOut of scope: bulk email campaigns, marketing automation, scoring, third-party integrations."
+  "prompt": "Build me a simple CRM for a small sales team, without claiming to replace HubSpot or do marketing automation.\n\nStack: Next.js, TypeScript, SQLite. Data at my place, secrets in .env, no telemetry.\n\nTo do:\n- Contacts and companies: record, history of exchanges, notes and attachments.\n- Pipeline in columns (new, contacted, quote, won, lost), drag and drop, expected value and closing date.\n- Follow-up reminders by email (configurable SMTP) and a “to do today” view.\n- Contact form embeddable in my site: each submission creates a contact.\n- CSV import and export; several users with roles.\n- GDPR: consent noted on each contact, export and deletion of a contact on request.\n- Tests on the pipeline; README with the limits.\n\nOut of scope: bulk email campaigns, marketing automation, scoring, third-party integrations.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 18,25 €/mois par licence, Starter hors promotion, converti de 20 $, cours du 27 nov. 2026)",
+   "en": "free (paid plans from €18.25/month per seat, Starter excluding promotions, converted from $20, rate of Nov 27, 2026)"
+  }
  },
  "icloud-plus": {
   "description": "Apple's storage and sync, built into Apple devices: backup, photos, family sharing. The Plus plan adds paid space.",
@@ -1679,7 +1727,11 @@
    "Open-source link page with more than 100 buttons in well-known brand colours.",
    "Three free one-page sites; the custom domain is still paid."
   ],
-  "prompt": "Build me a link page for my bio, to replace Linktree.\n\nTo do:\n- A single static page: avatar, name, short bio and a list of buttons read from a links.json file (title, url, optional emoji). Editing the JSON is how I update the page.\n- A clean design, mobile first, with automatic dark mode (prefers-color-scheme) and a discreet hover. One HTML file with its CSS is enough, or Astro only if truly useful.\n- Click tracking without a third-party service: each link goes through /go/:slug, which records a row locally (file or SQLite) then redirects with a 302. A /stats page protected by basic authentication (credentials in .env) shows clicks per link.\n- Correct Open Graph tags and a generated share image, so the page looks good when shared.\n- The deployment steps on a small server with Caddy or nginx."
+  "prompt": "Build me a link page for my bio, to replace Linktree.\n\nTo do:\n- A single static page: avatar, name, short bio and a list of buttons read from a links.json file (title, url, optional emoji). Editing the JSON is how I update the page.\n- A clean design, mobile first, with automatic dark mode (prefers-color-scheme) and a discreet hover. One HTML file with its CSS is enough, or Astro only if truly useful.\n- Click tracking without a third-party service: each link goes through /go/:slug, which records a row locally (file or SQLite) then redirects with a 302. A /stats page protected by basic authentication (credentials in .env) shows clicks per link.\n- Correct Open Graph tags and a generated share image, so the page looks good when shared.\n- The deployment steps on a small server with Caddy or nginx.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 5,25 €/mois, facturés à l’année)",
+   "en": "free (paid plans from €5.25/month, billed annually)"
+  }
  },
  "livestorm": {
   "description": "Browser-based webinar platform, with attendee registration, replay and engagement statistics.",
@@ -1764,7 +1816,11 @@
    "Free campaigns, forms and automations, limited to 300 sends a day.",
    "Unlimited campaigns, forms, statistics and workflows on a free single-user plan."
   ],
-  "prompt": "Build me a small email campaign tool for short lists, to replace Mailchimp.\n\nStack: Node, Express, better-sqlite3 on my VPS. The administration is only reachable on localhost or VPN; only sign-up and unsubscribe are public.\n\nTo do:\n- Contacts with tags and custom fields, CSV import and export, segments saved as filters (has tag X, signed up after a date, opened the last campaign).\n- Campaigns written in Markdown, converted with mjml into clean single-column HTML email, with a generated text version.\n- Sending through Amazon SES (keys in .env) with rate limit and per-recipient status; bounce and complaint notifications automatically remove the addresses concerned.\n- Built-in compliance (GDPR): unsubscribe link and postal address in every footer, List-Unsubscribe header, double opt-in at sign-up, timestamped consent.\n- Optional open tracking per campaign, off by default. A report with sent, bounces, unsubscribed.\n- A single SQLite file, no telemetry, no third-party trackers.\n\nOut of scope: drag-and-drop template editor, automation scenarios, shop integrations.\n\nREADME: warn that landing in the inbox has to be earned, document SPF, DKIM and DMARC, recommend a gradual ramp-up in volume."
+  "prompt": "Build me a small email campaign tool for short lists, to replace Mailchimp.\n\nStack: Node, Express, better-sqlite3 on my VPS. The administration is only reachable on localhost or VPN; only sign-up and unsubscribe are public.\n\nTo do:\n- Contacts with tags and custom fields, CSV import and export, segments saved as filters (has tag X, signed up after a date, opened the last campaign).\n- Campaigns written in Markdown, converted with mjml into clean single-column HTML email, with a generated text version.\n- Sending through Amazon SES (keys in .env) with rate limit and per-recipient status; bounce and complaint notifications automatically remove the addresses concerned.\n- Built-in compliance (GDPR): unsubscribe link and postal address in every footer, List-Unsubscribe header, double opt-in at sign-up, timestamped consent.\n- Optional open tracking per campaign, off by default. A report with sent, bounces, unsubscribed.\n- A single SQLite file, no telemetry, no third-party trackers.\n\nOut of scope: drag-and-drop template editor, automation scenarios, shop integrations.\n\nREADME: warn that landing in the inbox has to be earned, document SPF, DKIM and DMARC, recommend a gradual ramp-up in volume.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 11,96 €/mois)",
+   "en": "free (paid plans from €11.96/month)"
+  }
  },
  "mailerlite": {
   "description": "Email tool: sign-up forms, newsletters, welcome sequence and simple landing pages.",
@@ -1815,7 +1871,11 @@
    "Centralised reviews with reply assistance.",
    "Scheduling Google, Instagram and Facebook posts.",
    "Visibility tracking, including in AI assistants."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "marge-up": {
   "description": "Margin and food cost calculation with automatic handling of restaurant VAT rates (10% / 5.5%).",
@@ -1933,7 +1993,11 @@
    "Connected payments and point of sale.",
    "Multi-property management.",
    "The integration ecosystem and updates."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "microsoft-teams-essentials": {
   "description": "Microsoft plan for small teams: video conferencing and team messaging in a single subscription.",
@@ -1949,7 +2013,11 @@
    "Widely used open-source video conferencing platform, self-hostable.",
    "Files, documents, messaging and team calls in one, to host yourself."
   ],
-  "prompt": "Set up a private, self-hosted video conferencing for a small team, to replace Microsoft Teams Essentials.\n\nStack: Docker Compose, Jitsi Meet (pinned images), a dedicated TURN server, a small Next.js control panel with PostgreSQL.\n\nTo do:\n- Deploy Jitsi Meet and TURN with a single documented launch command.\n- A panel to create rooms, issue signed invitation links that expire, enable the waiting room and limit the number of participants.\n- A diagnostics page: camera, microphone, browser, bandwidth, TURN server reachability.\n- Recording disabled by default. If enabled, visible on-screen consent for each participant.\n- Store room metadata and an audit log, never media without explicit activation.\n- Health checks, backup, restore and update procedure.\n- Secrets in .env (with a .env.example), no telemetry, a few tests, a clear README.\n\nOut of scope: worldwide media network, public webinars, telephony, recording with regulatory value."
+  "prompt": "Set up a private, self-hosted video conferencing for a small team, to replace Microsoft Teams Essentials.\n\nStack: Docker Compose, Jitsi Meet (pinned images), a dedicated TURN server, a small Next.js control panel with PostgreSQL.\n\nTo do:\n- Deploy Jitsi Meet and TURN with a single documented launch command.\n- A panel to create rooms, issue signed invitation links that expire, enable the waiting room and limit the number of participants.\n- A diagnostics page: camera, microphone, browser, bandwidth, TURN server reachability.\n- Recording disabled by default. If enabled, visible on-screen consent for each participant.\n- Store room metadata and an audit log, never media without explicit activation.\n- Health checks, backup, restore and update procedure.\n- Secrets in .env (with a .env.example), no telemetry, a few tests, a clear README.\n\nOut of scope: worldwide media network, public webinars, telephony, recording with regulatory value.",
+  "prix": {
+   "fr": "à partir de 3,50 € HT/mois par utilisateur (paiement annuel)",
+   "en": "from €3.50/month excl. VAT per user (annual payment)"
+  }
  },
  "miro": {
   "description": "Online collaborative whiteboard: diagrams, workshops, mind maps and planning with others.",
@@ -2581,7 +2649,11 @@
    "Table management and guest database.",
    "Marketing automation.",
    "The announced voice assistant and support."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "shine": {
   "description": "French online business account for freelancers and small businesses, licensed payment institution according to its site, with electronic invoicing and cards.",
@@ -2709,7 +2781,11 @@
    "Automatic collection of receipts",
    "Integrations with accounting software",
    "Approval of purchases before the spend"
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "square": {
   "description": "Till and ordering solution for restaurants and bars, linked to payments and online sales.",
@@ -3065,7 +3141,11 @@
    "Compatibility with many terminals.",
    "Tip management and tracking.",
    "Adviser support."
-  ]
+  ],
+  "prix": {
+   "fr": "sans abonnement : 8 % prélevés sur les pourboires (1 à 3 établissements)",
+   "en": "no subscription: 8% taken from tips (1 to 3 venues)"
+  }
  },
  "tipsyou": {
   "description": "Digital tipping by QR code, announced as free with no subscription, with Apple Pay, Google Pay or card payment through Stripe and front/back-of-house split.",
@@ -3212,7 +3292,11 @@
    "Receiving Uber Eats orders.",
    "Managing hours and menu on the platform.",
    "Tool updates."
-  ]
+  ],
+  "prix": {
+   "fr": "commission de 15 % à 33 % par commande selon la formule, plus des frais hebdomadaires à partir de 1,99 €",
+   "en": "15% to 33% commission per order depending on the plan, plus weekly fees from €1.99"
+  }
  },
  "ubiliz": {
   "description": "CRM and multichannel loyalty campaigns designed for restaurants.",
@@ -3297,7 +3381,11 @@
    "Drag-and-drop pages and CMS content in a PHP application, with a hosted option.",
    "Complete visual CMS with custom content, forms and publishing; less design polish."
   ],
-  "prompt": "Build me a block-based showcase site generator, to replace Webflow on my own sites.\n\nStack: Eleventy (static site), Nunjucks, YAML.\n\nTo do:\n- A page is a YAML file that lists blocks: hero, feature grid, testimonial, pricing table, FAQ, call to action, footer. Each block is a Nunjucks partial. I build a page by editing YAML, not HTML.\n- CMS-style collections without a CMS: blog posts and case studies in Markdown with frontmatter, list and detail pages generated at build time.\n- A single file of design variables (colours, type scale, spacing): a style change touches only one file.\n- Responsive by default (every block works at 360 px and at 1280 px), images optimised with @11ty/eleventy-img.\n- Forms POST to a small Express server that emails me (SMTP in .env).\n- Build into dist/, deployment by rsync to my VPS behind Caddy. Sitemap and OpenGraph tags per page.\n- Content in git, no accounts, no telemetry.\n\nOut of scope: drag-and-drop visual editor, handover to a client. If I need visual editing, I self-host Webstudio.\n\nREADME: reference of the blocks with a complete example page, DNS and Caddy."
+  "prompt": "Build me a block-based showcase site generator, to replace Webflow on my own sites.\n\nStack: Eleventy (static site), Nunjucks, YAML.\n\nTo do:\n- A page is a YAML file that lists blocks: hero, feature grid, testimonial, pricing table, FAQ, call to action, footer. Each block is a Nunjucks partial. I build a page by editing YAML, not HTML.\n- CMS-style collections without a CMS: blog posts and case studies in Markdown with frontmatter, list and detail pages generated at build time.\n- A single file of design variables (colours, type scale, spacing): a style change touches only one file.\n- Responsive by default (every block works at 360 px and at 1280 px), images optimised with @11ty/eleventy-img.\n- Forms POST to a small Express server that emails me (SMTP in .env).\n- Build into dist/, deployment by rsync to my VPS behind Caddy. Sitemap and OpenGraph tags per page.\n- Content in git, no accounts, no telemetry.\n\nOut of scope: drag-and-drop visual editor, handover to a client. If I need visual editing, I self-host Webstudio.\n\nREADME: reference of the blocks with a complete example page, DNS and Caddy.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 13,69 €/mois, facturés à l’année, converti de 15 $, cours du 27 nov. 2026)",
+   "en": "free (paid plans from €13.69/month, billed annually, converted from $15, rate of Nov 27, 2026)"
+  }
  },
  "weglot": {
   "description": "Website translation solution: generates multilingual versions of the site, hosted and indexed.",
@@ -3344,7 +3432,11 @@
    "Publishing, newsletters and paid subscriptions, with no commission on your revenue (MIT).",
    "Very fast static site generator (Apache-2.0), content in text files.",
    "Framework for fast websites (MIT), for those who prefer code to a visual editor."
-  ]
+  ],
+  "prix": {
+   "fr": "gratuit (plan Personnel à 4 €/mois, soit 48 € par an hors taxes)",
+   "en": "free (Personal plan at €4/month, €48 per year excl. tax)"
+  }
  },
  "yavin": {
   "description": "Takings and payment tracking solution by terminal, with features designed for restaurateurs.",
@@ -3479,7 +3571,11 @@
    "Free hosted CRM for two users, limited to 1,000 contacts, with little customisation and automation.",
    "Board of leads and deals with notes, tasks and emails, narrower than Zoho CRM on automation and reports."
   ],
-  "prompt": "Build me a personal CRM to replace Zoho CRM, without recreating the rest of the suite.\n\nStack: Next.js, TypeScript, PostgreSQL with Drizzle, Docker Compose.\n\nTo do:\n- Contacts, companies, deals, notes, tasks and configurable pipeline stages.\n- Fast global search, duplicate detection and merging, CSV import and export.\n- Interaction timeline with manual entry of emails and meetings.\n- Saved views, filters, owner per deal, dashboard of next actions.\n- Access roles, immutable activity log, backups, recovery command.\n- A realistic demo space and documentation of field mapping for imports.\n- Local launch in one command, secrets in .env, no telemetry, tests, README.\n\nOut of scope: automatic mailbox reading, commercial enrichment databases, forecasts, enterprise compliance."
+  "prompt": "Build me a personal CRM to replace Zoho CRM, without recreating the rest of the suite.\n\nStack: Next.js, TypeScript, PostgreSQL with Drizzle, Docker Compose.\n\nTo do:\n- Contacts, companies, deals, notes, tasks and configurable pipeline stages.\n- Fast global search, duplicate detection and merging, CSV import and export.\n- Interaction timeline with manual entry of emails and meetings.\n- Saved views, filters, owner per deal, dashboard of next actions.\n- Access roles, immutable activity log, backups, recovery command.\n- A realistic demo space and documentation of field mapping for imports.\n- Local launch in one command, secrets in .env, no telemetry, tests, README.\n\nOut of scope: automatic mailbox reading, commercial enrichment databases, forecasts, enterprise compliance.",
+  "prix": {
+   "fr": "gratuit jusqu’à 3 utilisateurs (plans payants à partir de 14 €/mois par utilisateur)",
+   "en": "free for up to 3 users (paid plans from €14/month per user)"
+  }
  },
  "zoom-pro": {
   "description": "Video meetings and workspace; the Pro plan is Zoom's first paid plan.",
@@ -3496,7 +3592,11 @@
    "WebRTC room deployable as a Docker stack, with waiting room, whiteboard and recording; AGPL licence.",
    "Calls and chat built into Nextcloud; heavier calls need a TURN server and some network work."
   ],
-  "prompt": "Set up private, self-hosted video conferencing rooms, to replace Zoom Pro, for small meetings.\n\nStack: Docker Compose, Jitsi Meet (pinned images), dedicated TURN server, Next.js control panel with PostgreSQL.\n\nTo do:\n- Deploy Jitsi Meet and TURN, local launch in one documented command.\n- A panel to create rooms, issue signed invitation links that expire, enable the waiting room and limit participants.\n- A diagnostics page: camera, microphone, browser, bandwidth, TURN reachability.\n- Recording disabled by default; if enabled, visible on-screen consent for each participant.\n- Room metadata and audit log kept, no media without explicit activation.\n- Health checks, bandwidth dashboard, backup, restore, update, incident handling.\n- Secrets in .env, no telemetry, tests, README.\n\nOut of scope: worldwide media network, large-scale webinars, telephony, recording with regulatory value, guaranteed support."
+  "prompt": "Set up private, self-hosted video conferencing rooms, to replace Zoom Pro, for small meetings.\n\nStack: Docker Compose, Jitsi Meet (pinned images), dedicated TURN server, Next.js control panel with PostgreSQL.\n\nTo do:\n- Deploy Jitsi Meet and TURN, local launch in one documented command.\n- A panel to create rooms, issue signed invitation links that expire, enable the waiting room and limit participants.\n- A diagnostics page: camera, microphone, browser, bandwidth, TURN reachability.\n- Recording disabled by default; if enabled, visible on-screen consent for each participant.\n- Room metadata and audit log kept, no media without explicit activation.\n- Health checks, bandwidth dashboard, backup, restore, update, incident handling.\n- Secrets in .env, no telemetry, tests, README.\n\nOut of scope: worldwide media network, large-scale webinars, telephony, recording with regulatory value, guaranteed support.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 12,92 €/mois/utilisateur, facturés à l’année, converti de 14,16 $, cours du 27 nov. 2026)",
+   "en": "free (paid plans from €12.92/month/user, billed annually, converted from $14.16, rate of Nov 27, 2026)"
+  }
  },
  "github": {
   "description": "Code hosting and collaboration around Git: repositories, pull requests, issues, continuous integration (Actions) and the Copilot assistant. Free plan with unlimited private repositories and 2,000 CI minutes a month.",
@@ -3585,7 +3685,11 @@
   ],
   "alternatives": [
    "Free authentication library (MIT) for TypeScript: email, social sign-in, two-factor authentication, sessions."
-  ]
+  ],
+  "prix": {
+   "fr": "gratuit jusqu’à 50 000 utilisateurs actifs, puis plans payants",
+   "en": "free up to 50,000 active users, then paid plans"
+  }
  },
  "resend": {
   "description": "Email sending service by API or SMTP, for transactional and marketing messages. Free plan with 3,000 emails a month (100 a day); Pro at $20 a month.",
@@ -3702,7 +3806,11 @@
    "The no-logs policy audited by third parties",
    "The ability to choose the exit country",
    "The open-source, audited apps"
-  ]
+  ],
+  "prix": {
+   "fr": "gratuit (VPN Plus à 9,99 €/mois au tarif de base, moins cher avec engagement)",
+   "en": "free (VPN Plus at a base rate of €9.99/month, cheaper with a commitment)"
+  }
  },
  "plausible": {
   "description": "Lightweight, cookie-free audience measurement, hosted in the European Union; open code and self-hostable. From $9 a month for 10,000 pageviews, 30-day trial.",
@@ -3975,7 +4083,11 @@
    "Transfers and wallet between individuals",
    "Conversion in many currencies"
   ],
-  "alternatives": []
+  "alternatives": [],
+  "prix": {
+   "fr": "sans abonnement : 2,90 % + 0,35 € par transaction commerciale nationale",
+   "en": "no subscription: 2.90% + €0.35 per domestic commercial transaction"
+  }
  },
  "gandi": {
   "description": "French domain registrar and hosting provider: more than 750 extensions, SSL certificates, email and cloud. A .com renews at €38.38 a year and a .fr at €28.78.",
@@ -4133,7 +4245,11 @@
   ],
   "alternatives": [
    "Open-source ticketing system for events (GPL-3.0), self-hostable, with payment and check-in."
-  ]
+  ],
+  "prix": {
+   "fr": "gratuit pour les événements gratuits ; frais de billetterie sur les billets payants",
+   "en": "free for free events; ticketing fees on paid tickets"
+  }
  },
  "gitlab": {
   "description": "Git hosting and DevSecOps platform: repositories, merge requests, built-in CI/CD, security scanning and package registry. Free plan with 400 compute minutes a month; the Premium plan costs $29 per user a month billed annually.",
@@ -4256,7 +4372,11 @@
    "Features for several properties and chains.",
    "Compatibility with teams and providers already trained on OPERA."
   ],
-  "alternatives": []
+  "alternatives": [],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "duetto": {
   "description": "Pricing and revenue management suite for hotels, casinos and resorts: real-time pricing (GameChanger), forecasting and reporting (ScoreBoard), groups (BlockBuster), market signals and AI recommendations (Advance), profitability analysis (HotStats). The site is available in French; the acquisition of FLYR Hospitality is announced on the site. Pricing is not public.",
@@ -4266,7 +4386,11 @@
    "Forecasting models and price recommendations.",
    "The connection with the PMS and sales channels."
   ],
-  "alternatives": []
+  "alternatives": [],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "oaky": {
   "description": "Upselling software for hotels: offers before arrival (Pre-Stay Upsell), at the front desk (Front Desk Upsell) and during the stay (In-Stay Upsell, by QR code or messaging), with guest segmentation, reports, multi-property management and a library of more than 100 offers. Two-way connections with the PMS; pricing is not public.",
@@ -4278,7 +4402,11 @@
    "Management of several properties."
   ],
   "alternatives": [],
-  "prompt": "Build a small tool that emails my guests 5 days before arrival to offer extras, replacing an upselling software.\n\nContext: a 20-room hotel; I can export my reservations from the PMS as CSV (name, email, dates, room type, language).\n\nTo do:\n- Read the CSV and select arrivals in 5 days that have an email address and a recorded marketing consent.\n- Send an HTML email in the guest's language with 3 offers I define in an offres.json file (name, price, short text, Stripe payment link).\n- Log every send in a SQLite database so the same guest is never emailed twice.\n- List the clicked offers in a report, to post by hand on the bill.\n- An unsubscribe link in every email.\n\nOut of scope: automatic PMS reading, posting sales to the bill, offers during the stay.\n\nStack: Python, SQLite, sending through my provider's SMTP (credentials in .env, never in the repository). README: how to run, CSV format, and a reminder never to email guests without consent."
+  "prompt": "Build a small tool that emails my guests 5 days before arrival to offer extras, replacing an upselling software.\n\nContext: a 20-room hotel; I can export my reservations from the PMS as CSV (name, email, dates, room type, language).\n\nTo do:\n- Read the CSV and select arrivals in 5 days that have an email address and a recorded marketing consent.\n- Send an HTML email in the guest's language with 3 offers I define in an offres.json file (name, price, short text, Stripe payment link).\n- Log every send in a SQLite database so the same guest is never emailed twice.\n- List the clicked offers in a report, to post by hand on the bill.\n- An unsubscribe link in every email.\n\nOut of scope: automatic PMS reading, posting sales to the bill, offers during the stay.\n\nStack: Python, SQLite, sending through my provider's SMTP (credentials in .env, never in the repository). README: how to run, CSV format, and a reminder never to email guests without consent.",
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "trustyou": {
   "description": "Guest experience management platform for hotels and groups: review collection and analysis, surveys, AI-assisted replies, competitor benchmarking, unified guest profiles and an AI assistant for conversations (website, WhatsApp, email, SMS). Hosting in the European Union and access controls for large groups, according to the vendor. Pricing is not public.",
@@ -4329,7 +4457,11 @@
    "Business fibre and IP telephony.",
    "Audit and deployment of the access points."
   ],
-  "alternatives": []
+  "alternatives": [],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "extracadabra": {
   "description": "French platform matching venues (restaurants, hotels, events, retail, logistics) with temporary staff. Posting a shift is free; the worker can be an employee (extra-shift fixed-term contract) or self-employed, and the platform calculates pay and handles social and tax filings, according to the vendor. Venues in Île-de-France and Lyon; «more than 10,000 companies» as clients, a vendor figure. No public price list.",
@@ -4339,7 +4471,11 @@
    "The contract, pay and social filings.",
    "Fast replacement when someone is absent."
   ],
-  "alternatives": []
+  "alternatives": [],
+  "prix": {
+   "fr": "publication d’une mission gratuite ; tarifs non publiés pour le reste",
+   "en": "posting a shift is free; other pricing not published"
+  }
  },
  "lyra": {
   "description": "French payment provider: online payment (website, app, call centre), in-store payment (terminals, kiosks, Tap to Pay on iPhone with Lyra Nomad), omnichannel management and marketplaces. Data hosted in France; services certified every year by the compliance bodies, according to the vendor. Pricing is not shown on the home page.",
@@ -4475,7 +4611,11 @@
   ],
   "alternatives": [
    "Free and open-source digital painting software (GPL-3.0) for desktop, with a full brush engine; less suited to drawing by finger on a tablet."
-  ]
+  ],
+  "prix": {
+   "fr": "achat unique sur l’App Store, sans abonnement (prix selon le pays)",
+   "en": "one-time App Store purchase, no subscription (price varies by country)"
+  }
  },
  "prestashop": {
   "description": "Open-source e-commerce platform of French origin: free Classic edition to install yourself, or a hosted offer managed by the vendor. Marketplace of modules and themes, built-in payments (PrestaShop Checkout, Stripe, Alma, Klarna, Viva.com, Click to Pay). The vendor claims more than 250,000 merchants, a vendor figure; prices of the hosted offer and of modules are not recorded here.",
@@ -4552,7 +4692,7 @@
   "alternatives": []
  },
  "infomaniak": {
-  "description": "Swiss host: web hosting, domain names, professional email and cloud services. Prices vary by product and could not be recorded from the product pages when read.",
+  "description": "Swiss host: web hosting, domain names, professional email and cloud services. Each service has its own pricing.",
   "justification": "As with any host, there is no software to reproduce: you buy servers, a network, email that reaches the inbox and teams that intervene. The choice is made on the country where data is hosted, price, support quality and how easy it is to leave with your data. Always keep a backup of your sites and emails outside the host.",
   "perdez": [
    "Servers and network.",
@@ -4560,7 +4700,11 @@
    "Domain names and their management.",
    "Support and operations."
   ],
-  "alternatives": []
+  "alternatives": [],
+  "prix": {
+   "fr": "kSuite Pro à partir de 1,58 €/mois par utilisateur ; autres services au tarif de chaque offre",
+   "en": "kSuite Pro from €1.58/month per user; other services priced separately"
+  }
  },
  "evoliz": {
   "description": "French online invoicing and management software: quotes, invoices, deposits, purchases and expense reports, bank account sync, automatic reminders, dashboards. The vendor says an approved platform is included for the e-invoicing reform. Essentielle at €29 excl. VAT per month (€290 a year) and Avancée at €49 excl. VAT per month (€490 a year), extra user at €9 excl. VAT per month, 15-day trial.",
@@ -4637,7 +4781,11 @@
    "Tax certification of the till (NF525 in France).",
    "Stock management tied to sales."
   ],
-  "alternatives": []
+  "alternatives": [],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "hotela": {
   "description": "French-language hotel management software aimed at West Africa (Abidjan, Dakar, Lomé, Cotonou…): reservations and stays, room planning, website with booking engine, restaurant and bar till, stock and recipe cards, CRM, PDF invoicing, rooms and events, multi-hotel, guest and staff apps, API keys. Prices in CFA francs: Starter 19,900 a month (about €30), Business 49,900, Corporate 89,900; 10% commission on bookings made online through the app or the Hotela network. 14-day trial, payment by Mobile Money.",
@@ -4664,7 +4812,11 @@
   ],
   "alternatives": [
    "Open-source hotel booking system (OSL-3.0) built on PrestaShop: booking engine and room management; connections to online travel agencies are up to you."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "backbar": {
   "description": "Inventory app for bars and restaurants: bottle counting, cocktail and dish recipes, cost and selling price calculation, supplier orders. Free Basic plan (a single venue, 10 recipes, 6 months of history); Essential at $79 per month per venue billed annually ($99 monthly), Professional at $129 billed annually ($149 monthly) with purchase orders, invoice capture by photo and cost-change alerts. One-month trial. Interface in English, languages not stated.",
@@ -4863,7 +5015,11 @@
   "alternatives": [
    "Open-source hotel booking system (OSL-3.0) built on PrestaShop: booking engine and room management; connections to online travel agencies are up to you."
   ],
-  "prompt": "Build a small room planning board for my hotel, replacing a desktop hotel management software.\n\nContext: 18 rooms, a front desk of 2 people, reservations by phone, email and website.\n\nTo do:\n- Rooms and room types with rates, capacities and statuses (free, occupied, to clean, out of service).\n- A visual 30-day planner per room, with drag-and-drop booking and conflict detection.\n- Guest records with stay history.\n- A stay bill with extras and a PDF invoice.\n- A list for the day: arrivals, departures, rooms to prepare, available to housekeeping on a phone.\n\nOut of scope: channel manager, booking by agencies, connected door locks.\n\nStack: web app, PostgreSQL. README: how to run, backup, tourist tax and police registration form to plan."
+  "prompt": "Build a small room planning board for my hotel, replacing a desktop hotel management software.\n\nContext: 18 rooms, a front desk of 2 people, reservations by phone, email and website.\n\nTo do:\n- Rooms and room types with rates, capacities and statuses (free, occupied, to clean, out of service).\n- A visual 30-day planner per room, with drag-and-drop booking and conflict detection.\n- Guest records with stay history.\n- A stay bill with extras and a PDF invoice.\n- A list for the day: arrivals, departures, rooms to prepare, available to housekeeping on a phone.\n\nOut of scope: channel manager, booking by agencies, connected door locks.\n\nStack: web app, PostgreSQL. README: how to run, backup, tourist tax and police registration form to plan.",
+  "prix": {
+   "fr": "version gratuite KWHotel Free ; version Pro au tarif non publié",
+   "en": "free KWHotel Free edition; Pro edition pricing not published"
+  }
  },
  "mealie": {
   "description": "Open-source app to host yourself to manage recipes and plan meals: recipe import from compatible sites, from an HTML or JSON fragment or by hand, editor with Markdown, meal plan on a calendar (breakfast, lunch, dinner, snacks), shopping lists from ingredients, accounts and sharing per household, full backups, webhooks and REST API, migration from Paprika, Tandoor, Recipe Keeper and Copy Me That. SQLite by default (about 20 users), PostgreSQL recommended beyond that. Community translations on Crowdin; a hosted offer from the same creator exists (Recipinned).",
@@ -4956,7 +5112,11 @@
    "The integrations between scheduling, stock and purchasing already built.",
    "Support and training for groups."
   ],
-  "alternatives": []
+  "alternatives": [],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "chatwoot": {
   "description": "Customer engagement platform that brings website live chat, email and messaging apps into one inbox, with the Captain AI assistant, a help centre, teams and automations. Cloud (data hosted at AWS in the United States): free Hacker (2 agents, 500 conversations a month, chat only), Startups at $19 per agent per month, Business at $39, Enterprise at $99 with SSO and audit logs; the Startups plan is free for open-source projects. Self-hosting possible; the code is open apart from an «enterprise» folder under a commercial licence.",
@@ -5232,6 +5392,10 @@
   ],
   "alternatives": [
    "NF525-certified till software, free basic version and paid options, usable in restaurants."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  }
 }
