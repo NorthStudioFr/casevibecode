@@ -16,7 +16,7 @@ import { DEFAULT_LANG, type Lang } from './i18n/config';
 // Pendant le build, plusieurs processus lisent la base en même temps : une lecture peut dépasser le
 // délai du rôle public (code 57014, « statement timeout ») ou échouer sur le réseau, alors qu'elle
 // réussit une seconde plus tard. On la retente quelques fois avant de faire échouer le build.
-const ERREURS_PASSAGERES = /57014|statement timeout|fetch failed|ECONNRESET|ETIMEDOUT|502|503|504/i;
+const ERREURS_PASSAGERES = /57014|statement timeout|fetch failed|ECONNRESET|ETIMEDOUT|upstream connect error|connection termination|502|503|504/i;
 
 async function avecReprise<T>(
   lecture: () => PromiseLike<{ data: T; error: { code?: string; message?: string } | null }>,

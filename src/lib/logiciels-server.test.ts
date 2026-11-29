@@ -61,6 +61,18 @@ describe('logiciels-server', () => {
     vi.useRealTimers();
   });
 
+  it('relit aussi après une coupure de connexion (« upstream connect error »)', async () => {
+    vi.useFakeTimers();
+    orderMock
+      .mockResolvedValueOnce({ data: null, error: { message: 'upstream connect error or disconnect/reset before headers. reset reason: connection termination' } })
+      .mockResolvedValueOnce({ data: [row('zenchef')], error: null });
+    const { getLogiciels } = await import('./logiciels-server');
+    const attente = getLogiciels();
+    await vi.runAllTimersAsync();
+    expect((await attente).map((l) => l.slug)).toEqual(['zenchef']);
+    vi.useRealTimers();
+  });
+
   it("ne retente pas une erreur définitive (droits refusés) : l'erreur remonte aussitôt", async () => {
     orderMock.mockResolvedValue({ data: null, error: { code: '42501', message: 'permission denied' } });
     const { getLogiciels } = await import('./logiciels-server');
