@@ -17,7 +17,7 @@
   "prompt": "Build me a local, encrypted password vault, command line first, to replace 1Password. It does not fill in forms.\n\nStack: a single Go binary, with filippo.io/age for encryption and Argon2id (golang.org/x/crypto) to derive the key from my passphrase. Use these libraries exactly as documented, without inventing any cryptography.\n\nTo do:\n- A single encrypted file ~/.vault/vault.age containing JSON entries: name, username, password, URL, notes, update date.\n- Commands: add, get <name> (copies to the clipboard and clears it after 20 seconds), ls, gen (random 32-character password), edit, rm.\n- Fuzzy search on the name for `get`; never display a password on screen without --show.\n- `vault backup` writes a dated encrypted copy to a folder defined in .env: already encrypted, it can be synced by any storage.\n- Import from a 1Password CSV export to migrate in one command.\n- Everything local: no server, no accounts, no telemetry.\n\nOut of scope: autofill, passkeys, sharing. If I need them, the honest solution is KeePassXC or Bitwarden: say so as is in the README.\n\nREADME: a five-line threat model, how the key derivation works, and a clear warning: losing the passphrase means losing everything."
  },
  "5stelle": {
-  "description": "Cloud hotel management software to track bookings, invoices and arrivals.",
+  "description": "Zucchetti's cloud property management system: booking planner (online agencies, GDS, website, phone, walk-ins), personalised quotes, online check-in, bar, restaurant and spa extras with a mobile point of sale, billing and guest satisfaction follow-up.",
   "justification": "A cloud PMS handles arrivals, invoicing and bookings while rooms are being sold in parallel on other channels: a sync error means a room sold twice. A dashboard or arrival emails can be built around 5stelle; the core of the PMS cannot.",
   "alternatives": [
    "Open-source hotel PMS and booking engine (PHP, OSL-3.0 licence), self-hostable, active repository.",
@@ -25,6 +25,12 @@
    "Free PMS with no room limit (planning, bookings, invoicing), in French; paid channel manager from €25/month.",
    "Spanish vendor with a free PMS version (reservations, calendar, invoicing); channel manager as a paid option.",
    "French PMS for hotels and restaurants with built-in channel manager, 45-day free trial."
+  ],
+  "perdez": [
+   "The booking planner connected to online travel agencies and the booking engine.",
+   "Online check-in and the mobile point of sale linked to the guest's folio.",
+   "Billing, receipts and merging or splitting bills.",
+   "Hosting and updates handled by the vendor."
   ]
  },
  "adobe-creative-cloud": {
@@ -102,6 +108,12 @@
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "French NF525-certified till with floor plan and kitchen screen, free up to 100 receipts a month.",
    "NF525-certified online cash register, free with paid options, restaurant version."
+  ],
+  "perdez": [
+   "The NF525 certification of the till.",
+   "Tamper-proof receipts and closings.",
+   "Support for food trades, hotels and campsites.",
+   "Regulatory maintenance handled by the vendor."
   ]
  },
  "airtable": {
@@ -134,7 +146,7 @@
   ]
  },
  "amenitiz": {
-  "description": "Management suite for independent hotels, with PMS, booking engine and channel management.",
+  "description": "Management suite for independent hotels: PMS, booking engine, channel manager (more than 150 online agencies announced), AmenitizPay payments, unified messaging, dynamic pricing (PriceAdvisor, optional) and website builder. Quote-based price depending on the number of rooms, with no commission on direct bookings.",
   "justification": "Amenitiz bundles PMS, booking engine, channel manager and payments in a single subscription, with no commission on direct bookings; its built-in payment, AmenitizPay, charges 1.5% + €0.25 per transaction. It targets small hotels without an IT person: the value is in the whole package already wired to the booking platforms. A direct-booking site can be built; the PMS and distribution stay with the vendor.",
   "alternatives": [
    "Open-source hotel PMS and booking engine (PHP, OSL-3.0 licence), self-hostable, active repository.",
@@ -142,6 +154,12 @@
    "Spanish vendor with a free PMS version (reservations, calendar, invoicing); channel manager as a paid option.",
    "PMS and channel manager priced per unit, from €15.50/month, no commission on bookings.",
    "French PMS for hotels and restaurants with built-in channel manager, 45-day free trial."
+  ],
+  "perdez": [
+   "The channel manager connected to booking platforms.",
+   "Integrated payment (AmenitizPay).",
+   "Unified guest messaging and charging the restaurant bill to the room.",
+   "The website and direct booking engine already wired in."
   ]
  },
  "apaleo": {
@@ -158,16 +176,28 @@
  },
  "apicbase": {
   "description": "Recipe, purchasing, stock and menu management for restaurant groups and central kitchens.",
-  "justification": "Designed for central kitchens and multi-site groups, consolidating data at this scale goes well beyond an in-house development project.",
+  "justification": "Apicbase targets central kitchens and multi-site groups: recipes, purchasing, stock and menus must stay consistent across every site. Consolidating that data at this scale, with access rights and connections to tills and suppliers, goes well beyond an in-house build.",
   "alternatives": [
    "Recipe cards, stock, inventories and supplier orders for kitchens, modules from €49 excl. VAT/month, free trial.",
    "French vendor of recipe cards, stock and margin tracking for restaurants, from €80/month, 14-day trial.",
    "HACCP, stock, recipes and supplier orders suite for restaurants, from €19.90 excl. VAT/month, limited free plan."
+  ],
+  "perdez": [
+   "Recipe cards and product data shared across the group.",
+   "Purchasing and stock consolidation across sites.",
+   "The link between recipe development and production.",
+   "Maintenance and updates handled by the vendor."
   ]
  },
  "ariane-systems": {
   "description": "Kiosks and online check-in to automate guest arrival and departure at hotels.",
-  "justification": "Ariane Systems supplies check-in kiosks and online check-in so guests can arrive and leave without going through reception. The kiosk software is only one part: there is also the hardware, the payment, the link with the PMS and handing over a key or an access code. It is an integration project, not an app to develop."
+  "justification": "Ariane Systems supplies check-in kiosks and online check-in so guests can arrive and leave without going through reception. The kiosk software is only one part: there is also the hardware, the payment, the link with the PMS and handing over a key or an access code. It is an integration project, not an app to develop.",
+  "perdez": [
+   "The kiosk hardware and its installation.",
+   "Payment and handing over a key or access code.",
+   "Maintained connections with your PMS.",
+   "Support when something breaks at guest arrival."
+  ]
  },
  "asana": {
   "description": "Team project management: projects, tasks, owners, dependencies and progress updates.",
@@ -189,7 +219,7 @@
   "prompt": "Build me a project tracking tool for a small team, to replace Asana.\n\nStack: Next.js, TypeScript, Tailwind, PostgreSQL with Drizzle, Docker Compose.\n\nTo do:\n- Organisations, projects, members, issues with labels, cycles and milestones.\n- List, kanban and simple timeline views, on a single issue model; dependencies between issues.\n- Comments, mentions, assignments, watchers, progress updates, full activity log.\n- Owner, member and viewer roles, with a test for each change.\n- Search, CSV import and export, email notifications, daily backups.\n- Local launch in one command, sample data, health checks, migrations, administrator recovery command.\n- Secrets in .env, no telemetry, tests, README.\n\nOut of scope: hundreds of integrations, enterprise portfolio planning, SSO, native mobile apps."
  },
  "asterio": {
-  "description": "Cloud PMS for hotels, restaurants and spas, with multi-activity management and built-in point of sale.",
+  "description": "Web-based hotel PMS for properties with or without restaurant and spa: accommodation, point of sale, restaurant software, spa module, distribution, statistics and reports, for one or several properties.",
   "justification": "Asterio brings accommodation, dining and spa into a single PMS, with an integrated point of sale. The hard part is not the screen but cross-billing (one bill mixing room, meals and treatments) and payment collection: an integrated till has to follow French rules on cash-register software, with a certificate or an attestation from the vendor. An in-house tool ticks neither box.",
   "alternatives": [
    "Open-source hotel PMS and booking engine (PHP, OSL-3.0 licence), self-hostable, active repository.",
@@ -197,6 +227,12 @@
    "French PMS for hotels and restaurants with built-in channel manager, 45-day free trial.",
    "French PMS for small hotels and guesthouses, installed locally, 60-day trial, version certified for France.",
    "PMS and channel manager priced per unit, from €15.50/month, no commission on bookings."
+  ],
+  "perdez": [
+   "Combined billing across room, restaurant and spa.",
+   "The point of sale built into the PMS.",
+   "Managing one or several properties in the same tool.",
+   "Built-in statistics and reports (BI, pricing)."
   ]
  },
  "axonaut": {
@@ -279,7 +315,13 @@
  },
  "booking-com-extranet": {
   "description": "Extranet to manage listings, rates and availability on the number-one OTA for French hotels.",
-  "justification": "The Booking.com extranet is the free tool through which a hotel manages its listings, rates and availability; Booking is paid through a commission on each reservation. What has value is the platform's audience, which no in-house tool can reproduce. If you sell on several platforms, a channel manager saves you from updating each extranet by hand."
+  "justification": "The Booking.com extranet is the free tool through which a hotel manages its listings, rates and availability; Booking is paid through a commission on each reservation. What has value is the platform's audience, which no in-house tool can reproduce. If you sell on several platforms, a channel manager saves you from updating each extranet by hand.",
+  "perdez": [
+   "Your hotel's visibility to travellers searching on Booking.com.",
+   "The official tool to set your rates and availability on the platform.",
+   "Receiving the platform's bookings.",
+   "Updates made by Booking.com."
+  ]
  },
  "booking-shake": {
   "description": "French software to manage groups and events: requests, quotes, invoices, schedules and function sheets, for hotels, restaurant-bars and event venues.",
@@ -314,8 +356,14 @@
   "prompt": "Build me a low-volume newsletter tool to replace Brevo.\n\nStack: Next.js, TypeScript, PostgreSQL with Drizzle, Amazon SES.\n\nTo do:\n- Subscriber collection with double opt-in, one-click unsubscribe, suppression list, tags and timestamped proof of consent (GDPR).\n- Subscriber import, full export, deletion of a contact on request.\n- Campaign editor in Markdown with HTML and text previews.\n- Queued sending through SES: retries, rate limits, idempotency, resumable batches.\n- Delivery, bounce, complaint, open and click webhooks handled without logging message content.\n- Public archive of issues and a preferences page for subscribers.\n- Test send, DNS configuration tips (SPF, DKIM, DMARC), exports, backups.\n- Local launch in one command, secrets in .env, no telemetry, tests, README.\n\nOut of scope: recommendation marketplace, advertising, complex automations, enterprise deliverability support."
  },
  "brigad": {
-  "description": "French platform matching hospitality businesses with qualified temporary staff.",
-  "justification": "It is a two-sided marketplace: the value comes from the pool of extras available on demand, not from the matching app, which cannot be rebuilt without the network."
+  "description": "French platform matching hospitality and care establishments with independent professionals for one-off shifts.",
+  "justification": "Brigad is a two-sided marketplace: its value comes from the pool of professionals available on demand and the trust built with venues, not from the matching app. The app can be coded; the network cannot be rebuilt.",
+  "perdez": [
+   "Access to a pool of professionals available on demand.",
+   "Quick matching for a one-off shift.",
+   "Tracking of profiles and shifts on the platform.",
+   "An app designed for both venues and temporary staff."
+  ]
  },
  "buffer": {
   "description": "Social media post scheduling, with queues and calendar, to publish on several channels.",
@@ -373,12 +421,18 @@
   "prompt": "Build me a small visual editor to replace Canva Pro, for my own use.\n\nStack: Fabric.js on a canvas element with plain JavaScript, and a tiny Express server for saving and export. Script tags only, no build step.\n\nTo do:\n- Preset formats: Instagram post 1080x1080, story 1080x1920, X banner 1500x500, A4 poster, plus a custom format.\n- Editing: text with my local fonts, image import, rectangles and lines, reorderable layer list, snap guides at the centre of the canvas.\n- A brand panel read from brand.json: my 4 colours and my 2 fonts as clickable swatches.\n- Each visual is saved in designs/<name>.json and reopens identically; duplicating a visual serves as the template system. Provide 3 starter visuals.\n- PNG export at 1x and 2x, and PDF by printing the canvas page with Playwright.\n- Everything local, with no accounts or telemetry.\n\nOut of scope: stock photos, AI image tools, collaboration. I bring my own images.\n\nREADME: adding fonts, where the visuals are stored on disk."
  },
  "cashpad": {
-  "description": "Touchscreen till for restaurants, with mobile order taking, kitchen screen and central management.",
-  "justification": "A kitchen screen and real-time multi-terminal sync need reliable infrastructure; added to NF525 certification, this is not a weekend project.",
+  "description": "Touchscreen till for independent restaurants, franchises and groups: ordering and payment on one terminal or a smartphone, kitchen display (KDS), central menu and price management, analytics and accounting export, loyalty, kiosk and click-and-collect integrations. LNE certificate No. 36612-3 shown on the site. No figures shown on the plans page.",
+  "justification": "The kitchen screen and real-time synchronisation of several terminals need reliable infrastructure during service. Above all, till software must be certified in France, and a custom tool is not. Keep the till and build what you are missing around it.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "French NF525-certified till with floor plan and kitchen screen, free up to 100 receipts a month.",
    "NF525-certified online cash register, free with paid options, restaurant version."
+  ],
+  "perdez": [
+   "The certified till and its regulatory upkeep.",
+   "Ordering on a smartphone with payment without a card terminal.",
+   "The kitchen screen synchronised with the floor.",
+   "Centralised menus, prices and reports across restaurants."
   ]
  },
  "caves-explorer": {
@@ -399,6 +453,12 @@
   "justification": "Cegid provides accounting (Quadra, Loop) and payroll to firms and businesses, including hospitality. The risk is regulatory, not technical: chart of accounts, returns, DSN, exchange formats with the authorities. An in-house tool would have to follow each of these texts. It is not ground for a custom build.",
   "alternatives": [
    "Free ERP/CRM of French origin (GPL-3.0) with invoicing and accounting, very active repository."
+  ],
+  "perdez": [
+   "Up-to-date social and tax filings and formats.",
+   "Accounting and payroll adapted to French rules.",
+   "Exchanges with your accounting firm.",
+   "Regulatory maintenance handled by the vendor."
   ]
  },
  "chatgpt": {
@@ -421,13 +481,19 @@
   "prompt": "Build me a personal chat client connected to the OpenAI and Anthropic APIs, to replace the text side of ChatGPT Plus.\n\nStack: Node, Express, better-sqlite3. A single local web page: conversation sidebar, streaming reply area (SSE), model selector.\n\nTo do:\n- OpenAI and Anthropic keys in .env. Editable system prompt for each conversation.\n- Conversations stored in SQLite with full-text search (FTS5), and export of any conversation as Markdown.\n- Import of text and PDF files (pdf-parse): the content is added directly to the context, with no vector database.\n- A footer counter: tokens and estimated cost per conversation and per month, calculated from the usage field of the API responses. I want to compare my actual spend with the fixed subscription.\n- Localhost only, no account or telemetry. Only API calls leave my machine.\n\nOut of scope: images, voice, web browsing, memory, mobile apps. That gap is precisely what the subscription pays for.\n\nREADME: where to create each key, links to per-token pricing, and a clear reminder that this tool only replaces text chat."
  },
  "chloe-my-groom-service": {
-  "description": "Multi-activity PMS (hotel, restaurant, bar, spa, seminars), installed locally.",
+  "description": "On-premise PMS for hotels and multi-activity venues (restaurant, bar, spa, meetings), with a booking planner and two-way connections to channel managers (D-Edge, Reservit, Roomcloud among others). The My Groom Service agency is part of it.",
   "justification": "Chloë is an on-premise PMS for properties that mix hotel, restaurant, bar, spa and seminars. A local installation means backups, updates and remote access that you are responsible for, on top of the usual PMS risks. Maintaining it in-house takes real IT skills that few properties have.",
   "alternatives": [
    "Open-source hotel PMS and booking engine (PHP, OSL-3.0 licence), self-hostable, active repository.",
    "Free PMS (GPL-3.0) for small hotels and guesthouses, German and English interface, active repository.",
    "French PMS for hotels and restaurants with built-in channel manager, 45-day free trial.",
    "French PMS for small hotels and guesthouses, installed locally, 60-day trial, version certified for France."
+  ],
+  "perdez": [
+   "The booking planner for the hotel and its activities.",
+   "Two-way connection with established channel managers.",
+   "Restaurant, spa and meeting-room modules in the same software.",
+   "The vendor's yearly updates."
   ]
  },
  "chr365": {
@@ -472,7 +538,7 @@
   "prompt": "Build me a task management tool for a small team, to replace ClickUp.\n\nStack: Next.js, TypeScript, Tailwind, PostgreSQL with Drizzle, Docker Compose.\n\nTo do:\n- Organisations, projects, members, issues with labels, cycles and milestones.\n- List, kanban and simple timeline views, on a single issue model.\n- Comments, mentions, assignments, watchers, full activity log.\n- Owner, member and viewer roles, with a test for each change.\n- Search, CSV import and export, email notifications, daily backup.\n- Simple Markdown documents and goals linked to issues.\n- Local launch in one command, demo data, health checks, migrations, administrator recovery command.\n- Secrets in .env, no telemetry, tests, README.\n\nOut of scope: hundreds of integrations, enterprise portfolio planning, SSO, native mobile apps."
  },
  "cloudbeds": {
-  "description": "Hotel platform combining PMS, reservations, payments and distribution on online channels.",
+  "description": "Hotel management platform combining PMS, bookings, payments, online distribution, guest messaging and online check-in, with AI features announced by the vendor.",
   "justification": "Cloudbeds brings together PMS, payments and distribution on online channels: three areas where a defect costs real money (rooms sold twice, payments badly reconciled). It is not a project a hotel runs in-house. Keep the tool and build around it (reports, messages to guests) if needed.",
   "alternatives": [
    "Open-source hotel PMS and booking engine (PHP, OSL-3.0 licence), self-hostable, active repository.",
@@ -480,15 +546,27 @@
    "Spanish vendor with a free PMS version (reservations, calendar, invoicing); channel manager as a paid option.",
    "PMS and channel manager priced per unit, from €15.50/month, no commission on bookings.",
    "PMS, channel manager and booking engine, no commission on direct sales, 14-day trial."
+  ],
+  "perdez": [
+   "PMS, payments and distribution working together.",
+   "Guest messaging and online check-in.",
+   "The partner and integration network.",
+   "Maintenance of the sales-channel connections."
   ]
  },
  "clyo-systems": {
-  "description": "Modular till and point-of-sale management for restaurants, bars and nightclubs.",
-  "justification": "A till + stock + online ordering bundle certified NF525 means several regulatory building blocks to maintain, not a single simple tool to rebuild.",
+  "description": "Modular till and point-of-sale management for restaurants, bars and shops: NF525-certified software, ordering kiosks, online and table ordering, kitchen screen, stock and loyalty, hardware bought or rented. Till plan from €49 a month (hardware excluded), Gold plan from €129 with one module of your choice; Stock and Loyalty option €30 a month (read on 29 November 2026).",
+  "justification": "A till, stock, online ordering and kiosk set certified NF525 means several pieces to maintain, one of them subject to tax rules. Rebuilding it and keeping it compliant costs far more than the subscription for a restaurant.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "French NF525-certified till with floor plan and kitchen screen, free up to 100 receipts a month.",
    "NF525-certified online cash register, free with paid options, restaurant version."
+  ],
+  "perdez": [
+   "The NF525-certified till, its updates and support.",
+   "Kiosk, online ordering, table ordering and kitchen screen modules.",
+   "Till hardware, bought or rented.",
+   "Stock and loyalty management linked to sales."
   ]
  },
  "combo": {
@@ -523,12 +601,18 @@
   "prompt": "Build me a reservation, floor management and customer relationship tool, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Graphical floor plan with tables and table groups.\n- Online reservation and phone reservation entered at the desk.\n- Customer record with history, preferences and allergies entered by the team.\n\nRequirements:\n- Reservation form embeddable in my site: date, time, number of covers, contact details, remarks.\n- Capacity per slot and per service, meal duration by group size, blocked dates, waiting list.\n- Confirmation and reminder by email, with a cancellation link; no-show tracking.\n- Customer file with GDPR consent, export and deletion on request; spam protection.\n- Daily view for service: arrivals, tables, notes.\n\nOut of scope: multi-venue management and platform integrations.\n\nREADME: installation, SMTP configuration, GDPR reminder, and a reminder that syncing with Google, TheFork or other platforms is out of scope."
  },
  "crisalid": {
-  "description": "Till software for restaurants, brasseries, bakeries and other food businesses.",
-  "justification": "A certified till for several food trades implies ongoing regulatory maintenance that few small businesses have any interest in taking in-house.",
+  "description": "NF525-certified touchscreen till software for bakeries, restaurants, grocers, butchers and other food shops: order management, statistics, scales, cash recycler, ordering kiosk and label printer, with branches across France.",
+  "justification": "A certified till for several food trades means ongoing regulatory maintenance, on top of the hardware (scales, cash recyclers, printers). Few small businesses benefit from carrying that themselves.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "French NF525-certified till with floor plan and kitchen screen, free up to 100 receipts a month.",
    "NF525-certified online cash register, free with paid options, restaurant version."
+  ],
+  "perdez": [
+   "The NF525-certified till adapted to food trades.",
+   "Supported scales, cash recyclers and label printers.",
+   "Automatic, secure data archiving.",
+   "Support and local branches."
   ]
  },
  "crisp": {
@@ -570,6 +654,12 @@
    "PMS and channel manager priced per unit, from €15.50/month, no commission on bookings.",
    "Italian vendor of PMS, channel manager and booking engine for hotels, B&Bs and small chains.",
    "PMS, channel manager and booking engine, no commission on direct sales, 14-day trial."
+  ],
+  "perdez": [
+   "The CRS feeding several hotels.",
+   "The channel manager and booking engine.",
+   "Payment built into distribution.",
+   "Maintenance of the sales-channel connections."
   ]
  },
  "dashlane": {
@@ -615,15 +705,27 @@
   "prompt": "Build me a translation editor for the strings of my site or app, connected to the translation API of my choice. It does not replace DeepL for translating free text.\n\nStack: Next.js, TypeScript, PostgreSQL with Drizzle.\n\nTo do:\n- Projects, languages, keys, namespaces, descriptions, screenshots, translations and review statuses.\n- JSON, YAML, PO and XLIFF import and export, preserving variables and plural forms.\n- Glossary check, filter for missing strings, translation memory, comments, reviewer assignment.\n- Machine translation only applies to the strings I select; it shows the provider, the estimated cost and the source text before my approval.\n- Pull and push endpoints by token for CI, with an immutable change log.\n- Backups, safeguards against deleting a language, pseudo-localisation preview.\n- Local launch in one command, secrets in .env, no telemetry, tests, README.\n\nOut of scope: translator marketplace, website translation proxy, enterprise integrations, legal guarantee."
  },
  "deliverect": {
-  "description": "Aggregator that centralises orders and menus from delivery platforms and direct sales.",
-  "justification": "The real work is keeping integrations up to date with each delivery platform (APIs that change regularly): an ongoing maintenance project, not a tool you code once.",
+  "description": "Aggregator centralising orders and menus from delivery platforms and direct sales (delivery, dine-in, takeaway, drive-through) and sending them to the till; branded website and app, table QR codes. Quote-based pricing depending on location, volume and number of venues.",
+  "justification": "The real work is keeping integrations with each delivery platform and till up to date, as their interfaces change regularly. It is continuous maintenance, not a tool you code once.",
   "alternatives": [
    "Integration hub between tills and ordering platforms, €35/month per point of sale, no per-order fees."
+  ],
+  "perdez": [
+   "Maintained connections with delivery platforms and tills.",
+   "Receiving every order on a single screen.",
+   "Menu synchronisation across platforms.",
+   "Store monitoring and automations."
   ]
  },
  "deliveroo-restaurant-hub": {
   "description": "Back office to manage delivery orders through Deliveroo.",
-  "justification": "Deliveroo Restaurant Hub is the back office that receives and manages your orders placed on Deliveroo. Its value is visibility to the platform's customers, not the management screen. A home-made tool would not bring in any orders. To reduce dependence, build your own online ordering instead, without claiming to replace the marketplace."
+  "justification": "Deliveroo Restaurant Hub is the back office that receives and manages your orders placed on Deliveroo. Its value is visibility to the platform's customers, not the management screen. A home-made tool would not bring in any orders. To reduce dependence, build your own online ordering instead, without claiming to replace the marketplace.",
+  "perdez": [
+   "Your restaurant's visibility to the platform's customers.",
+   "Receiving and tracking Deliveroo orders.",
+   "Delivery handled by the platform, depending on your plan.",
+   "Updates made by Deliveroo."
+  ]
  },
  "doctolib": {
   "description": "French online appointment booking platform and practice management software (diary, teleconsultation) for health professionals.",
@@ -653,11 +755,17 @@
   "prompt": "Build me a small document signing tool for low-stakes exchanges, with no pretence of legal value. It replaces the informal use of DocuSign between people who trust each other.\n\nStack: Next.js, TypeScript, FastAPI (Python 3.12), pikepdf, PostgreSQL. No other stack.\n\nTo do:\n- I upload a PDF, place the fields to fill in (signature, date, text), invite the signers by email.\n- Each signer opens a unique link, explicitly consents, signs, and receives a copy.\n- The original stays intact: each step produces a new version, never an in-place edit.\n- An append-only event log (timestamp, SHA-256 fingerprint of the document, email delivery result). The fingerprint of the final PDF is sealed.\n- Expiry, download and deletion of files, simple backup.\n- A clearly visible warning in the interface and in the emails: low-stakes use, no legal guarantee.\n- Data stored at my place, simple export. Secrets in .env. No telemetry.\n- A few tests on signing and sealing, and an end-to-end test.\n\nOut of scope: qualified electronic signature, identity verification, enterprise document governance.\n\nREADME: installation, architecture, data location, backup."
  },
  "dood": {
-  "description": "On-site and online ordering platform, QR code payment and customer journey tools for restaurants.",
+  "description": "Customer-journey digitisation platform for restaurants, contract catering, travel retail and shopping centres: dine-in and online ordering, QR-code payment, integration API with business tools, marketing automation and data analytics, with an offer for chains.",
   "justification": "A menu with order taking can be built, but as soon as the customer pays from their phone, the sale must flow into the restaurant's certified till with the right VAT lines. That integration and reliability during service are the real work. The option to build yourself is the menu and ordering without payment.",
   "alternatives": [
    "Online ordering, table reservations and menu management, free software (MIT), self-hosted, no commission.",
    "QR menu with table ordering, free up to 20 orders/month without online payment, 0% commission."
+  ],
+  "perdez": [
+   "Dine-in and online ordering with QR-code payment.",
+   "The interface connected to business tools including the till.",
+   "Consolidated sales and customer-journey data.",
+   "Marketing tools and the solution for chains."
   ]
  },
  "dougs": {
@@ -689,12 +797,18 @@
   "prompt": "Build me an encrypted backup tool with version history, to replace the backup use of Dropbox. It does not do real-time sync between devices.\n\nStack: Tauri 2 desktop client, Next.js server, PostgreSQL for metadata, MinIO as object storage.\n\nTo do:\n- The client only watches the folders I choose, with configurable exclusion patterns.\n- Chunking, fingerprints, compression and client-side encryption before any upload.\n- PostgreSQL keeps the versions, deletion markers, device identifiers and integrity checks.\n- Upload and restore queues with pause, resume, retries and bandwidth limit.\n- Per-file history, restore to a given date, key export, storage usage and a scheduled restore test.\n- Document clearly that this setup does not replace a backup on a second medium.\n- Local launch in one command, secrets in .env, no telemetry, tests, README.\n\nOut of scope: folder sharing, mobile apps, ransomware guarantee."
  },
  "easilys-fb": {
-  "description": "Restaurant management suite to track menus, purchasing, stock and operations across multiple sites.",
-  "justification": "A suite covering menus, purchasing, stock and multi-site consolidation all at once is too broad to be rebuilt and maintained by a single business.",
+  "description": "MAPAL software for contract catering: menus, food purchasing, suppliers and prices, orders, stock, production and meal-cost tracking, for one or several sites.",
+  "justification": "A suite covering menus, purchasing, stock, production and multi-site consolidation at once is too broad to be rebuilt and maintained by a single organisation. A complementary dashboard remains feasible.",
   "alternatives": [
    "Recipe cards, stock, inventories and supplier orders for kitchens, modules from €49 excl. VAT/month, free trial.",
    "French vendor of recipe cards, stock and margin tracking for restaurants, from €80/month, 14-day trial.",
    "HACCP, stock, recipes and supplier orders suite for restaurants, from €19.90 excl. VAT/month, limited free plan."
+  ],
+  "perdez": [
+   "Consolidated purchasing, stock and meal costs across sites.",
+   "Menu and production planning.",
+   "Centralised suppliers, products and prices.",
+   "Updates and integration with the MAPAL suite."
   ]
  },
  "eat-app": {
@@ -748,9 +862,15 @@
  },
  "ebp": {
   "description": "Accounting and payroll software for very small and small businesses, common in small hospitality venues.",
-  "justification": "Accounting and tax obligations remain the textbook case of software that is better bought certified than rebuilt yourself.",
+  "justification": "Accounting, payroll and e-invoicing are governed by rules that change often: the textbook case of software better bought and maintained than rebuilt. A dashboard on top of your exports remains a good side project.",
   "alternatives": [
    "Free ERP/CRM of French origin (GPL-3.0) with invoicing and accounting, very active repository."
+  ],
+  "perdez": [
+   "Compliant accounting and payroll.",
+   "Preparation for e-invoicing.",
+   "The formats your accountant and the administration expect.",
+   "The vendor's regulatory updates."
   ]
  },
  "elloha": {

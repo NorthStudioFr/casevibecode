@@ -1,0 +1,205 @@
+[
+ {
+  "slug": "5stelle",
+  "ce_que_vous_perdez": [
+   "Le planning des réservations relié aux agences en ligne et au moteur de réservation",
+   "L'enregistrement en ligne et le point de vente mobile reliés à la note du client",
+   "La facturation, les reçus et la fusion ou la séparation des notes",
+   "L'hébergement et les mises à jour assurés par l'éditeur"
+  ],
+  "description": "Logiciel de gestion hôtelière (PMS) cloud de Zucchetti : planning des réservations (agences en ligne, GDS, site, téléphone, passage), devis personnalisés, enregistrement en ligne, extras du bar, du restaurant et du spa avec point de vente mobile, facturation et suivi de la satisfaction."
+ },
+ {
+  "slug": "airkitchen",
+  "ce_que_vous_perdez": [
+   "La certification NF525 de la caisse",
+   "Les tickets et les clôtures infalsifiables",
+   "La prise en charge des métiers de bouche, des hôtels et des campings",
+   "La maintenance réglementaire assurée par l'éditeur"
+  ]
+ },
+ {
+  "slug": "amenitiz",
+  "ce_que_vous_perdez": [
+   "Le channel manager connecté aux plateformes de réservation",
+   "Le paiement intégré (AmenitizPay)",
+   "La messagerie unifiée avec les clients et le report de l'addition du restaurant sur la chambre",
+   "Le site web et le moteur de réservation directe déjà branchés"
+  ],
+  "description": "Suite de gestion pour hôtels indépendants : PMS, moteur de réservation, channel manager (plus de 150 agences en ligne annoncées), paiement AmenitizPay, messagerie unifiée, tarification dynamique (PriceAdvisor, en option) et création de site. Tarif sur devis, calculé selon le nombre de chambres, sans commission sur les réservations directes.",
+  "prix": "sur devis"
+ },
+ {
+  "slug": "apicbase",
+  "ce_que_vous_perdez": [
+   "Les fiches recettes et les données produits partagées à l'échelle du groupe",
+   "La consolidation des achats et des stocks entre sites",
+   "Le lien entre développement des recettes et production",
+   "La maintenance et les évolutions assurées par l'éditeur"
+  ],
+  "justification_editeur": "Apicbase vise les cuisines centrales et les groupes multi-sites : recettes, achats, stocks et menus doivent rester cohérents entre tous les sites. Consolider ces données à cette échelle, avec les droits d'accès et les connexions aux caisses et aux fournisseurs, dépasse largement un développement interne."
+ },
+ {
+  "slug": "ariane-systems",
+  "ce_que_vous_perdez": [
+   "Le matériel des bornes et leur installation",
+   "Le paiement et la remise de clé ou de code d'accès",
+   "Les connexions maintenues avec votre PMS",
+   "Le support en cas de panne à l'arrivée des clients"
+  ]
+ },
+ {
+  "slug": "asterio",
+  "ce_que_vous_perdez": [
+   "La facturation croisée chambre, restaurant et spa",
+   "Le point de vente intégré au PMS",
+   "La gestion d'un ou plusieurs établissements dans le même outil",
+   "Les statistiques et rapports (BI, tarification) intégrés"
+  ],
+  "description": "PMS hôtelier web pour hôtels avec ou sans restaurant et spa : hébergement, point de vente, logiciel de restauration, module spa, commercialisation, statistiques et rapports, pour un ou plusieurs établissements."
+ },
+ {
+  "slug": "booking-com-extranet",
+  "ce_que_vous_perdez": [
+   "La visibilité de votre hôtel auprès des voyageurs qui cherchent sur Booking.com",
+   "L'outil officiel pour fixer vos tarifs et disponibilités sur la plateforme",
+   "La réception des réservations de la plateforme",
+   "Les mises à jour de l'outil par Booking.com"
+  ]
+ },
+ {
+  "slug": "brigad",
+  "ce_que_vous_perdez": [
+   "L'accès à un vivier de professionnels disponibles à la demande",
+   "La mise en relation rapide pour une mission ponctuelle",
+   "Le suivi des profils et des missions sur la plateforme",
+   "L'application pensée pour les établissements et les extras"
+  ],
+  "description": "Plateforme française qui met en relation établissements de l'hôtellerie-restauration et du soin avec des professionnels indépendants pour des missions ponctuelles.",
+  "justification_editeur": "Brigad est une place de marché à deux faces : sa valeur vient du vivier de professionnels disponibles à la demande et de la confiance bâtie avec les établissements, pas de l'application de mise en relation. Cette application se code ; le réseau, lui, ne se reconstruit pas."
+ },
+ {
+  "slug": "cashpad",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée et son suivi réglementaire",
+   "La prise de commande sur smartphone avec paiement sans terminal",
+   "L'écran cuisine synchronisé avec la salle",
+   "La centralisation des cartes, des prix et des rapports entre restaurants"
+  ],
+  "description": "Caisse tactile pour restaurants indépendants, franchises et groupes : prise de commande et encaissement sur un même terminal ou sur smartphone, écran cuisine (KDS), gestion centralisée des cartes et des prix, analyses et export comptable, intégrations fidélité, bornes et click and collect. Certificat LNE n° 36612-3 affiché sur le site. Aucun tarif chiffré affiché sur la page des offres.",
+  "justification_editeur": "L'écran cuisine et la synchronisation de plusieurs terminaux en temps réel demandent une infrastructure fiable en plein service. Surtout, le logiciel de caisse doit être certifié en France, et un outil maison ne l'est pas. Gardez la caisse et développez à côté ce qui vous manque."
+ },
+ {
+  "slug": "cegid",
+  "ce_que_vous_perdez": [
+   "Les formats et déclarations sociales et fiscales tenus à jour",
+   "La comptabilité et la paie adaptées à la réglementation française",
+   "Les échanges avec votre cabinet comptable",
+   "La maintenance réglementaire assurée par l'éditeur"
+  ]
+ },
+ {
+  "slug": "chloe-my-groom-service",
+  "ce_que_vous_perdez": [
+   "Le planning des réservations pour l'hôtel et ses activités",
+   "La connexion à double sens avec des channel managers du marché",
+   "Les modules restaurant, spa et séminaires dans le même logiciel",
+   "Les mises à jour annuelles de l'éditeur"
+  ],
+  "description": "PMS installé sur place pour hôtels et établissements multi-activités (restaurant, bar, spa, séminaires), avec planning de réservations et connexion à double sens à des channel managers (D-Edge, Reservit, Roomcloud notamment). L'agence My Groom Service y est intégrée."
+ },
+ {
+  "slug": "cloudbeds",
+  "ce_que_vous_perdez": [
+   "Le PMS, les paiements et la distribution reliés entre eux",
+   "La communication avec les clients et l'enregistrement en ligne",
+   "Le réseau de partenaires et d'intégrations",
+   "La maintenance des connexions aux canaux de vente"
+  ],
+  "description": "Plateforme de gestion hôtelière réunissant PMS, réservations, paiements, distribution sur les canaux en ligne, communication avec les clients et enregistrement en ligne, avec des fonctions d'IA annoncées par l'éditeur."
+ },
+ {
+  "slug": "clyo-systems",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée NF525, ses mises à jour et l'assistance",
+   "Les modules bornes, commande en ligne, commande à table et écran cuisine",
+   "Le matériel de caisse en achat ou en location",
+   "La gestion des stocks et de la fidélité reliée aux ventes"
+  ],
+  "description": "Caisse et gestion de point de vente modulaire pour restaurants, bars et commerces : logiciel certifié NF525, bornes de commande, commande en ligne et à table, écran cuisine, stocks et fidélité, matériel en achat ou en location. Offre caisse à partir de 49 € par mois (hors matériel), offre Gold à partir de 129 € avec un module au choix ; option Stock et Fidélité à 30 € par mois (relevé le 29 novembre 2026).",
+  "justification_editeur": "Un ensemble caisse, stocks, commande en ligne et bornes certifié NF525 représente plusieurs briques à maintenir, dont une soumise à des règles fiscales. Le recoder et le garder conforme coûte bien plus que l'abonnement pour un restaurant.",
+  "prix": "à partir de 49 €/mois, hors matériel"
+ },
+ {
+  "slug": "crisalid",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée NF525 adaptée aux métiers de bouche",
+   "Les balances, monnayeurs et imprimantes d'étiquettes pris en charge",
+   "L'archivage automatique et sécurisé des données",
+   "L'assistance et les agences de proximité"
+  ],
+  "description": "Logiciel de caisse tactile certifié NF525 pour boulangeries, restaurants, épiceries, boucheries et autres commerces de bouche : gestion des commandes, statistiques, balances, monnayeur, borne de commande et imprimante d'étiquettes, avec des agences en France.",
+  "justification_editeur": "Une caisse certifiée pour plusieurs métiers de bouche implique une maintenance réglementaire continue, en plus du matériel (balances, monnayeurs, imprimantes). Peu de petites structures ont intérêt à porter cela elles-mêmes."
+ },
+ {
+  "slug": "d-edge",
+  "ce_que_vous_perdez": [
+   "Le CRS qui alimente plusieurs hôtels",
+   "Le channel manager et le moteur de réservation",
+   "Le paiement intégré à la distribution",
+   "La maintenance des connexions aux canaux de vente"
+  ]
+ },
+ {
+  "slug": "deliverect",
+  "ce_que_vous_perdez": [
+   "Les connexions maintenues avec les plateformes de livraison et les caisses",
+   "La réception de toutes les commandes sur un seul écran",
+   "La synchronisation des menus entre les plateformes",
+   "La surveillance des établissements et les automatisations"
+  ],
+  "description": "Agrégateur qui centralise les commandes et les menus des plateformes de livraison et de la vente directe (livraison, sur place, à emporter, drive) et les envoie dans la caisse ; site et application de marque, QR codes sur place. Tarif sur devis selon le lieu, le volume et le nombre d'établissements.",
+  "justification_editeur": "Le vrai travail est de maintenir à jour les intégrations avec chaque plateforme de livraison et chaque caisse, dont les interfaces changent régulièrement. C'est une maintenance continue, pas un outil que l'on code une fois.",
+  "prix": "sur devis"
+ },
+ {
+  "slug": "deliveroo-restaurant-hub",
+  "ce_que_vous_perdez": [
+   "La visibilité de votre restaurant auprès des clients de la plateforme",
+   "La réception des commandes Deliveroo et leur suivi",
+   "La livraison assurée par la plateforme selon votre formule",
+   "Les mises à jour de l'outil par Deliveroo"
+  ]
+ },
+ {
+  "slug": "dood",
+  "ce_que_vous_perdez": [
+   "La commande sur place et en ligne avec paiement par QR code",
+   "L'interface reliée aux outils métiers dont la caisse",
+   "Les données de ventes et de parcours clients consolidées",
+   "Les outils marketing et la solution pour les réseaux"
+  ],
+  "description": "Plateforme de digitalisation des parcours clients pour la restauration, la restauration collective, le travel retail et les centres commerciaux : commande sur place et en ligne, paiement par QR code, interface de connexion à des outils métiers, marketing automatisé et analyses de données, avec une offre pour les réseaux."
+ },
+ {
+  "slug": "easilys-fb",
+  "ce_que_vous_perdez": [
+   "La consolidation des achats, stocks et coûts de repas entre sites",
+   "La planification des menus et de la production",
+   "Les listes de fournisseurs, produits et tarifs centralisés",
+   "Les évolutions et l'intégration à la suite MAPAL"
+  ],
+  "description": "Logiciel de MAPAL pour la restauration collective : menus, achats alimentaires, fournisseurs et tarifs, commandes, stocks, production et suivi du coût des repas, pour un ou plusieurs sites.",
+  "justification_editeur": "Une suite qui couvre à la fois les menus, les achats, les stocks, la production et la consolidation de plusieurs sites est trop large pour être recodée et maintenue par une seule structure. Un tableau de bord complémentaire reste en revanche faisable."
+ },
+ {
+  "slug": "ebp",
+  "ce_que_vous_perdez": [
+   "La comptabilité et la paie tenues conformes",
+   "La préparation à la facturation électronique",
+   "Les formats attendus par votre expert-comptable et l'administration",
+   "Les mises à jour réglementaires de l'éditeur"
+  ],
+  "justification_editeur": "Comptabilité, paie et facturation électronique sont encadrées par des textes qui changent souvent : c'est le cas type du logiciel qu'il vaut mieux acheter maintenu que recoder. Un tableau de bord sur vos exports reste un bon projet à côté."
+ }
+]
