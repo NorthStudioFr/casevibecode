@@ -1,0 +1,205 @@
+[
+ {
+  "slug": "onetip",
+  "ce_que_vous_perdez": [
+   "L'encaissement du pourboire par carte ou sans contact",
+   "Le reversement direct à chaque collaborateur",
+   "Les supports QR code ou sans contact prêts à poser",
+   "Le cadre juridique et l'assistance gérés par l'éditeur"
+  ]
+ },
+ {
+  "slug": "opentable",
+  "ce_que_vous_perdez": [
+   "La visibilité auprès des clients qui réservent sur la plateforme",
+   "La gestion des réservations et des tables",
+   "Les outils de relation client",
+   "Les mises à jour de la plateforme"
+  ]
+ },
+ {
+  "slug": "otter",
+  "ce_que_vous_perdez": [
+   "La réception des commandes de plusieurs plateformes au même endroit",
+   "Les alertes en cas de panne d'une intégration",
+   "La caisse, la commande en ligne et les bornes reliées",
+   "Les analyses et la récupération de revenus annoncées"
+  ],
+  "description": "Plateforme pour restaurants réunissant caisse, commande par QR code, bornes, commande en ligne, traiteur, gestion des menus et des ruptures sur tous les canaux, fidélité, avis et analyses. Offres affichées en dollars, à partir de 79 $ par mois et par établissement (caisse, hors frais de paiement et matériel ; relevé le 29 novembre 2026).",
+  "justification_editeur": "Centraliser plusieurs plateformes de commande de façon fiable, avec des alertes quand une intégration tombe, est un travail d'infrastructure continu bien plus qu'un développement ponctuel. Un tableau de bord sur vos ventes reste faisable à côté.",
+  "prix": "à partir de 79 $/mois par établissement"
+ },
+ {
+  "slug": "partoo",
+  "ce_que_vous_perdez": [
+   "La mise à jour des fiches sur de nombreuses plateformes",
+   "La centralisation des avis et des messages",
+   "Le pilotage d'un réseau de points de vente",
+   "La maintenance des connexions par l'éditeur"
+  ],
+  "prix": "sur devis"
+ },
+ {
+  "slug": "payfit",
+  "ce_que_vous_perdez": [
+   "Le calcul de la paie et la déclaration sociale nominative",
+   "La prise en compte de la convention HCR",
+   "Les mises à jour légales et conventionnelles",
+   "L'accompagnement de l'éditeur"
+  ],
+  "prix": "à partir de 20 € HT par collaborateur et par mois, plus 49 € d'abonnement mensuel"
+ },
+ {
+  "slug": "paygreen-lunch-kit",
+  "ce_que_vous_perdez": [
+   "L'acceptation en ligne des titres-restaurant dématérialisés",
+   "Les accords avec les émetteurs de titres",
+   "La page de paiement et les modules prêts à intégrer",
+   "La conformité d'un prestataire de paiement"
+  ],
+  "justification_editeur": "Accepter des titres-restaurant dématérialisés suppose des contrats et des intégrations techniques avec chaque émetteur (Swile, Edenred, Up…) et un cadre de paiement réglementé : impossible à recoder sans ces accords commerciaux.",
+  "prix": "à partir de 1,2 % + 0,25 € par transaction, sans abonnement"
+ },
+ {
+  "slug": "payplug",
+  "ce_que_vous_perdez": [
+   "L'agrément de prestataire de paiement",
+   "La sécurité des paiements (PCI DSS)",
+   "Le paiement en ligne et en magasin réunis",
+   "Le suivi de l'activité et le support"
+  ]
+ },
+ {
+  "slug": "pennylane",
+  "ce_que_vous_perdez": [
+   "La comptabilité et la facturation tenues à jour",
+   "La plateforme agréée pour la facturation électronique",
+   "L'accès partagé avec l'expert-comptable",
+   "Les rapprochements entre dépenses, banque et comptabilité"
+  ],
+  "justification_editeur": "Une suite comptable avec obligations légales, facturation électronique et lien direct avec l'expert-comptable n'est pas un bon candidat au sur-mesure : le risque d'une erreur est réglementaire, pas seulement fonctionnel. Un tableau de bord à côté reste un bon projet."
+ },
+ {
+  "slug": "popina",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée et ses clôtures",
+   "La prise de commande et l'encaissement rapides sur iPad",
+   "La liaison avec les réservations et la facturation hôtelière",
+   "Le support et les mises à jour réglementaires"
+  ]
+ },
+ {
+  "slug": "pourdebon",
+  "ce_que_vous_perdez": [
+   "Le réseau de producteurs référencés",
+   "La commande groupée auprès de plusieurs producteurs",
+   "La livraison organisée par la plateforme",
+   "La gestion des paiements et des litiges"
+  ],
+  "justification_editeur": "La valeur est le réseau de producteurs et la logistique de livraison, pas le logiciel : impossible à répliquer sans ce réseau. Un simple tableau de suivi de vos achats, lui, se développe facilement."
+ },
+ {
+  "slug": "reservit",
+  "ce_que_vous_perdez": [
+   "Le moteur de réservation directe",
+   "La distribution vers plusieurs sites de réservation",
+   "La veille tarifaire sur la concurrence",
+   "La maintenance des connexions"
+  ]
+ },
+ {
+  "slug": "restopilot",
+  "ce_que_vous_perdez": [
+   "Les fiches techniques mises à jour automatiquement",
+   "La mercuriale connectée aux prix fournisseurs",
+   "L'aide par IA annoncée",
+   "La maintenance assurée par l'éditeur"
+  ],
+  "justification_editeur": "La couche qui met automatiquement à jour les fiches techniques à partir des prix des fournisseurs est un développement bien plus lourd qu'un outil de stock. Des fiches techniques simples dans un tableur restent faisables."
+ },
+ {
+  "slug": "revo",
+  "ce_que_vous_perdez": [
+   "La caisse et la prise de commande",
+   "La borne d'auto-commande et son matériel",
+   "La conformité fiscale du pays d'exploitation",
+   "Le support et les évolutions"
+  ],
+  "description": "Écosystème de caisse et de prise de commande, avec borne d'auto-commande (Revo Kiosk) ; l'adresse revo.works renvoie aujourd'hui vers le logiciel de caisse restauration de Cegid en Espagne (lu le 29 novembre 2026).",
+  "justification_editeur": "Une caisse et des bornes matérielles forment un ensemble de logiciel et de matériel, soumis aux règles fiscales du pays, trop lourd à recoder pour une petite structure. Vérifiez que le produit est bien proposé et certifié en France avant de le choisir."
+ },
+ {
+  "slug": "roomraccoon",
+  "ce_que_vous_perdez": [
+   "Les disponibilités en temps réel et le planning",
+   "La facturation intégrée",
+   "Les connexions aux canaux de vente",
+   "La prise en main et le support"
+  ]
+ },
+ {
+  "slug": "rungismarket",
+  "ce_que_vous_perdez": [
+   "L'accès au catalogue des grossistes de Rungis",
+   "La commande unique et la facture unique",
+   "La livraison partout en France",
+   "Les prix négociés par la plateforme"
+  ]
+ },
+ {
+  "slug": "sage",
+  "ce_que_vous_perdez": [
+   "La comptabilité conforme (FEC, TVA, liasse)",
+   "La paie et les déclarations",
+   "La facturation électronique",
+   "Le lien avec les experts-comptables et les mises à jour"
+  ],
+  "justification_editeur": "Une comptabilité complète avec ses obligations légales (fichier des écritures comptables, TVA, liasse fiscale) n'est pas un bon candidat au sur-mesure : une erreur coûte plus cher que l'abonnement. Des rapports complémentaires, eux, se développent."
+ },
+ {
+  "slug": "salto-ks",
+  "ce_que_vous_perdez": [
+   "La gestion des accès à distance et en temps réel",
+   "L'application mobile d'ouverture et de blocage",
+   "Le matériel (serrures) et son firmware",
+   "La sécurité maintenue par l'éditeur"
+  ],
+  "justification_editeur": "Le contrôle d'accès touche à la sécurité physique du bâtiment et dépend de serrures et de micrologiciels propriétaires : c'est un système fermé par conception, pas un logiciel que l'on recode. Gardez-le et construisez à côté vos propres rapports."
+ },
+ {
+  "slug": "sequoiasoft",
+  "ce_que_vous_perdez": [
+   "La gestion de l'hôtel, du camping et du bien-être au même endroit",
+   "La facturation et les règles propres à chaque activité",
+   "Les connexions de distribution",
+   "Le support d'un éditeur spécialisé"
+  ],
+  "description": "Suite logicielle pour hôtels, hôtellerie de plein air et centres de bien-être ; le site sequoiasoft.com renvoie aujourd'hui vers l'offre hôtellerie de Septeo (hôtels, campings, résidences et spas, lu le 29 novembre 2026)."
+ },
+ {
+  "slug": "sevenrooms",
+  "ce_que_vous_perdez": [
+   "Les réservations depuis votre site et des partenaires comme Google ou Instagram",
+   "La gestion des tables et le fichier client",
+   "Les automatisations marketing",
+   "L'assistant vocal annoncé et le support"
+  ],
+  "description": "Plateforme de réservation, de gestion des tables, de relation client et de marketing automatisé pour restaurants et groupes, avec réservations depuis le site, DoorDash, Deliveroo, Google, Instagram et Yelp, et un assistant vocal annoncé.",
+  "justification_editeur": "Pensé pour des groupes à plusieurs établissements, avec relation client, automatisations marketing et connexions à des partenaires de réservation : une orchestration trop large pour une seule structure. Un formulaire de réservation simple, lui, se développe."
+ },
+ {
+  "slug": "silae",
+  "ce_que_vous_perdez": [
+   "Le calcul des bulletins et la déclaration sociale nominative",
+   "Les mises à jour réglementaires",
+   "La conservation sécurisée des bulletins",
+   "La gestion des variables et des documents du personnel"
+  ],
+  "justification_editeur": "La paie et les déclarations sociales sont un terrain réglementaire mouvant (cotisations, déclaration sociale nominative) : une erreur coûte bien plus cher que l'abonnement, ce n'est pas un projet à mener soi-même."
+ },
+ {
+  "slug": "airkitchen",
+  "description": "Caisse tactile NF525 pour la restauration et les métiers de bouche, y compris hôtels et campings. Offres Standard à 45 € HT par mois (vendeurs illimités, zones de production, commandes à table, fidélité, stock, menus et recettes, moyens de paiement supplémentaires) et Plus à 75 € HT par mois (assistance renforcée, devis, connexion au système d'information, fidélité avancée, RFID, articles et ventes illimités, tous moyens de paiement, statistiques détaillées), facturation mensuelle (tarifs relevés sur airkitchen.fr le 29 novembre 2026).",
+  "prix": "Standard 45 € HT/mois, Plus 75 € HT/mois"
+ }
+]

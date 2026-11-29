@@ -102,7 +102,7 @@
   "prompt": "Build me a daily rank tracker and a site auditor for my own domain, the only part of Ahrefs worth building solo.\n\nStack: Python, httpx, SQLite, Flask and Chart.js for a local dashboard.\n\nTo do:\n- My keywords are in keywords.txt (up to 50). Fetch positions through a search results API (Serper.dev or SerpAPI, key in .env; the free plans are enough). Do not scrape Google directly: it ends up blocked.\n- Store keyword, position, ranked URL and date in SQLite, run daily by cron.\n- Dashboard on localhost: one curve per keyword and the list of the week's biggest movements.\n- An audit crawler for my domain: broken links, missing or duplicate titles and descriptions, redirect chains, pages under 200 words; results in audit.md.\n- Clicks and impressions per query through the Google Search Console API, displayed next to the positions.\n- Everything local, with no accounts or telemetry.\n\nOut of scope: backlinks, keyword volume and difficulty, competitor analysis. Do not try to simulate them by scraping; that dataset is the subscription.\n\nREADME: API keys, Search Console connection steps (allow an hour for OAuth in Google Cloud), and a reminder that Ahrefs is a proprietary index of the web."
  },
  "airkitchen": {
-  "description": "NF525 touchscreen till for restaurants and food businesses, including hotels and campsites.",
+  "description": "NF525 touchscreen till for restaurants and food trades, including hotels and campsites. Standard plan at €45 excl. VAT a month (unlimited sellers, production areas, table orders, loyalty, stock, menus and recipes, extra payment methods) and Plus at €75 excl. VAT a month (enhanced support, quotes, information-system connection, advanced loyalty, RFID, unlimited items and sales, all payment methods, detailed statistics), billed monthly (prices read on airkitchen.fr on 29 November 2026).",
   "justification": "In France, till software must be NF525-certified or covered by a certificate of compliance (article 286 of the French tax code): an in-house till has neither, with a fine of €7,500 per non-compliant system. AirKitchen is a touchscreen till for restaurants and food businesses, including hotels and campsites: takings, receipts and closings must remain tamper-proof. Go with the vendor; keep custom work for the extras (menu, reservations).",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
@@ -2019,6 +2019,12 @@
   "alternatives": [
    "Card tipping by QR code or NFC, no terminal, 6% commission when funds are withdrawn.",
    "Tipping by QR code, Google reviews and digital menu for restaurants and hotels (French vendor), one-month trial."
+  ],
+  "perdez": [
+   "Card or contactless tip collection.",
+   "Direct payout to each team member.",
+   "Ready-to-place QR or contactless tags.",
+   "Legal framework and support handled by the vendor."
   ]
  },
  "onrush": {
@@ -2044,6 +2050,12 @@
    "Reservation management with a free plan (25 reservations/month), then fixed plans from €23/month with no commission.",
    "Online table reservations, available in French, fixed monthly subscription with no per-customer fee.",
    "Table reservations with customer book (Guestbook), plans from €67/month, no commitment."
+  ],
+  "perdez": [
+   "Visibility to diners booking on the platform.",
+   "Reservation and table management.",
+   "Guest relationship tools.",
+   "Platform updates."
   ]
  },
  "ordrafood": {
@@ -2060,10 +2072,16 @@
   "prompt": "Build me online ordering with no commission for an independent restaurateur, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Menu, basket, pickup slot or delivery.\n- Order notification to the kitchen, status visible to the customer.\n- Payment through Stripe Checkout (test mode) or on site.\n\nRequirements:\n- Menu editable online: categories, dishes, photos, prices incl. VAT and service, dish of the day, instant publishing.\n- Allergens: the 14 allergens ticked per dish, visible to the customer (decree 2015-447); origin of meats and the “homemade” label only if it is true.\n- Printable QR code per table or for the whole venue.\n- Mobile first, very fast, no customer account, works on a poor connection.\n- An order paid online must be recorded in my NF525-certified till: export the day's orders as CSV.\n\nOut of scope: the delivery fleet and integration with the till.\n\nREADME: installation and a reminder that the QR code does not replace the display of prices visible from outside (order of 27 March 1987); every paid order must be recorded in my certified till."
  },
  "otter": {
-  "description": "Tool to centralise delivery, takeaway and click & collect orders.",
-  "justification": "Centralising several ordering platforms reliably, with alerts when an integration breaks, is ongoing infrastructure work more than a one-off development.",
+  "description": "Restaurant platform combining point of sale, QR ordering, kiosks, online ordering, catering, menu and sold-out management across channels, loyalty, reviews and analytics. Plans shown in US dollars, from $79 a month per location (point of sale, excluding processing fees and hardware; read on 29 November 2026).",
+  "justification": "Reliably centralising several ordering platforms, with alerts when an integration fails, is continuous infrastructure work far more than a one-off build. A dashboard on your sales remains feasible alongside.",
   "alternatives": [
    "Integration platform linking tills, delivery platforms and online ordering tools, 40+ compatible tills."
+  ],
+  "perdez": [
+   "Orders from several platforms in one place.",
+   "Alerts when an integration goes down.",
+   "Connected point of sale, online ordering and kiosks.",
+   "Analytics and the announced revenue recovery."
   ]
  },
  "overfull": {
@@ -2088,6 +2106,12 @@
   "alternatives": [
    "Free Google tool to manage Maps and Search listings, reply to reviews and manage several venues.",
    "Local presence management (Google, Apple Maps), reviews and rank tracking for networks, pricing on demo."
+  ],
+  "perdez": [
+   "Updating listings across many platforms.",
+   "Centralised reviews and messages.",
+   "Managing a network of locations.",
+   "Connections maintained by the vendor."
   ]
  },
  "payfit": {
@@ -2097,21 +2121,45 @@
    "Scheduling, time clocking, contracts and payroll preparation for restaurants, hotels and shops, 7-day trial.",
    "Online payslips with no subscription, from €3.90 to €9.90 excl. VAT per payslip, with DSN and accounting exports.",
    "French HR platform with payroll done by dedicated managers, aimed at very small and small businesses."
+  ],
+  "perdez": [
+   "Payroll calculation and French social declarations (DSN).",
+   "Handling of the hospitality collective agreement.",
+   "Legal and collective-agreement updates.",
+   "Vendor support."
   ]
  },
  "paygreen-lunch-kit": {
   "description": "Online payment solution suited to restaurants, notably for accepting digital meal vouchers.",
-  "justification": "Accepting digital meal vouchers requires contracts and technical integrations with each issuer (Swile, Edenred, Up…): impossible to rebuild without those commercial agreements."
+  "justification": "Accepting digital meal vouchers requires contracts and technical integrations with each issuer (Swile, Edenred, Up…) within a regulated payment framework: impossible to rebuild without those commercial agreements.",
+  "perdez": [
+   "Accepting digital meal vouchers online.",
+   "Agreements with voucher issuers.",
+   "Payment page and ready-made modules.",
+   "A payment provider's compliance."
+  ]
  },
  "payplug": {
   "description": "Omnichannel payment platform for businesses, usable for orders and sales at hospitality venues.",
-  "justification": "A payment provider is a licensed institution subject to PCI-DSS regulation and card networks: out of reach of an in-house development, whatever the size of the venue."
+  "justification": "A payment provider is a licensed institution subject to PCI-DSS regulation and card networks: out of reach of an in-house development, whatever the size of the venue.",
+  "perdez": [
+   "A payment provider's licence.",
+   "Payment security (PCI DSS).",
+   "Online and in-store payments together.",
+   "Activity tracking and support."
+  ]
  },
  "pennylane": {
   "description": "Online accounting and financial management, with accountant access.",
-  "justification": "A full accounting suite with legal obligations and a direct link to the accountant is not a good DIY candidate: the risk in case of error is regulatory, not just functional.",
+  "justification": "An accounting suite with legal obligations, e-invoicing and a direct link to your accountant is not a good candidate for custom work: the risk of an error is regulatory, not just functional. A side dashboard remains a good project.",
   "alternatives": [
    "Open-source ERP/CRM of French origin (GPL): quotes, invoicing, accounting, stock and purchasing."
+  ],
+  "perdez": [
+   "Up-to-date accounting and invoicing.",
+   "The approved e-invoicing platform.",
+   "Shared access with your accountant.",
+   "Reconciliation of spending, banking and accounts."
   ]
  },
  "pipedrive": {
@@ -2200,13 +2248,25 @@
    "Open-source touchscreen till for restaurants and cafés (Java), tables and kitchen. No NF525 certification announced: check before using it as a till in France.",
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "NF525-certified till software, free basic version and paid options, usable in restaurants."
+  ],
+  "perdez": [
+   "The certified till and its closings.",
+   "Fast ordering and payment on iPad.",
+   "The link with reservations and hotel billing.",
+   "Support and regulatory updates."
   ]
  },
  "pourdebon": {
   "description": "Direct producer-to-professional marketplace (30-day payment, grouped orders) for restaurateurs and delicatessens.",
-  "justification": "The value is the network of producers and the grouped delivery logistics, not software: impossible to replicate without the network itself.",
+  "justification": "The value is the producer network and delivery logistics, not the software: impossible to replicate without the network. A simple purchase-tracking dashboard, however, is easy to build.",
   "alternatives": [
    "Open-source software (AGPL) linking producers, wholesalers and buyers for direct sales of local produce."
+  ],
+  "perdez": [
+   "The network of listed producers.",
+   "Grouped ordering from several producers.",
+   "Delivery organised by the platform.",
+   "Payment and dispute handling."
   ]
  },
  "qare": {
@@ -2253,23 +2313,41 @@
    "PMS, booking engine and website for hotels, open source (OSL 3.0 licence), to host yourself.",
    "PMS, channel manager and booking engine for accommodation, from €15.50/month with no commitment.",
    "PMS, channel manager and booking engine designed for independent hotels, pricing on quote."
+  ],
+  "perdez": [
+   "The direct booking engine.",
+   "Distribution to several booking sites.",
+   "Competitor rate monitoring.",
+   "Connection maintenance."
   ]
  },
  "restopilot": {
   "description": "Dynamic recipe cards and connected price list assisted by AI.",
-  "justification": "The AI layer that automatically keeps recipe cards up to date from supplier prices is a far heavier development than a simple stock tool.",
+  "justification": "The layer that automatically updates recipe cards from supplier prices is far heavier to build than a stock tool. Simple recipe cards in a spreadsheet remain feasible.",
   "alternatives": [
    "Free food-cost calculation, import of menus and delivery notes, alerts when ingredient prices rise.",
    "Permanent free plan: recipe cards, cost per ingredient, margin rate, allergens and stock valuation."
+  ],
+  "perdez": [
+   "Automatically updated recipe cards.",
+   "A price list connected to supplier prices.",
+   "The announced AI assistance.",
+   "Maintenance by the vendor."
   ]
  },
  "revo": {
-  "description": "Till and order-taking ecosystem, with a self-order kiosk module (Revo Kiosk).",
-  "justification": "A certified till and hardware kiosks make a software-and-hardware package too heavy for a small business to rebuild.",
+  "description": "Point-of-sale and ordering ecosystem with a self-order kiosk (Revo Kiosk); the revo.works address now leads to Cegid's restaurant point-of-sale software in Spain (read on 29 November 2026).",
+  "justification": "A till and hardware kiosks form a software and hardware set, subject to local tax rules, too heavy for a small business to rebuild. Check the product is offered and certified in France before choosing it.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "Open-source touchscreen till for restaurants and cafés (Java), tables and kitchen. No NF525 certification announced: check before using it as a till in France.",
    "NF525-certified till software, free basic version and paid options, usable in restaurants."
+  ],
+  "perdez": [
+   "The point of sale and order taking.",
+   "The self-order kiosk and its hardware.",
+   "Fiscal compliance in your country.",
+   "Support and updates."
   ]
  },
  "roomraccoon": {
@@ -2279,17 +2357,35 @@
    "PMS, booking engine and website for hotels, open source (OSL 3.0 licence), to host yourself.",
    "PMS, channel manager and booking engine for accommodation, from €15.50/month with no commitment.",
    "PMS, channel manager and booking engine designed for independent hotels, pricing on quote."
+  ],
+  "perdez": [
+   "Real-time availability and planner.",
+   "Built-in billing.",
+   "Sales-channel connections.",
+   "Onboarding and support."
   ]
  },
  "rungismarket": {
   "description": "B2B marketplace for fresh produce from the Rungis market, with several thousand wholesaler listings.",
-  "justification": "RungisMarket gives online access to several thousand wholesaler listings from the Rungis market. What you pay for is the catalogue, the prices negotiated with wholesalers and the logistics of delivering fresh produce. A home-made ordering interface replaces none of that. Use the platform to buy, and build your own purchase-tracking tools in-house."
+  "justification": "RungisMarket gives online access to several thousand wholesaler listings from the Rungis market. What you pay for is the catalogue, the prices negotiated with wholesalers and the logistics of delivering fresh produce. A home-made ordering interface replaces none of that. Use the platform to buy, and build your own purchase-tracking tools in-house.",
+  "perdez": [
+   "Access to Rungis wholesalers' catalogue.",
+   "One order, one invoice.",
+   "Delivery across France.",
+   "Prices negotiated by the platform."
+  ]
  },
  "sage": {
   "description": "Accounting and payroll widely used in France, often through accountants, including for hospitality.",
-  "justification": "Full accounting with legal obligations (FEC, VAT, tax return pack) is not a good DIY candidate: a mistake costs more than the subscription.",
+  "justification": "Full accounting with its legal obligations (accounting entry file, VAT, tax return) is not a good candidate for custom work: an error costs more than the subscription. Extra reports can be built.",
   "alternatives": [
    "Open-source ERP/CRM of French origin (GPL): quotes, invoicing, accounting, stock and purchasing."
+  ],
+  "perdez": [
+   "Compliant accounting (FEC, VAT, tax return).",
+   "Payroll and filings.",
+   "E-invoicing.",
+   "The accountant link and updates."
   ]
  },
  "salesforce": {
@@ -2306,7 +2402,13 @@
  },
  "salto-ks": {
   "description": "Cloud access-control platform to remotely manage access to a venue's doors and spaces.",
-  "justification": "Access control touches the building's physical security and depends on proprietary locks and firmware: it is not software you rebuild, it is a closed system by design."
+  "justification": "Access control touches the building's physical security and relies on proprietary locks and firmware: a closed system by design, not software you rebuild. Keep it and build your own reports alongside.",
+  "perdez": [
+   "Remote, real-time access management.",
+   "The mobile app to unlock and block.",
+   "The lock hardware and firmware.",
+   "Security maintained by the vendor."
+  ]
  },
  "sellsy": {
   "description": "French sales management platform (TeamSystem group): CRM, quotes, invoicing, electronic signature and pre-accounting, with electronic invoicing through an approved platform according to the vendor.",
@@ -2363,22 +2465,34 @@
   ]
  },
  "sequoiasoft": {
-  "description": "Software suite for managing hotels, outdoor accommodation and wellness centres.",
+  "description": "Software suite for hotels, campsites and wellness centres; sequoiasoft.com now leads to Septeo's hospitality offer (hotels, campsites, residences and spas, read on 29 November 2026).",
   "justification": "Sequoiasoft covers three trades in one piece of software: the hotel, outdoor hospitality and the wellness centre. Outdoor hospitality adds its own rules (pitches, lengths of stay, tourist tax) that differ from a hotel's. Making them coexist with shared invoicing is too wide a scope for custom work; pick the vendor that knows your trade.",
   "alternatives": [
    "PMS, booking engine and website for hotels, open source (OSL 3.0 licence), to host yourself.",
    "Management suite for outdoor hospitality: reservations, invoicing, till and access, demo on request.",
    "Campsite management software (reservations, pitch plan, invoicing), licence at €750 excl. VAT."
+  ],
+  "perdez": [
+   "Hotel, campsite and wellness management in one place.",
+   "Billing and rules specific to each activity.",
+   "Distribution connections.",
+   "Support from a specialist vendor."
   ]
  },
  "sevenrooms": {
-  "description": "Reservations, table management and CRM for restaurants and hotel groups.",
-  "justification": "Designed for multi-venue groups with CRM and advanced marketing automation, this is an orchestration too broad to be rebuilt by a single business.",
+  "description": "Reservation, table management, guest relationship and marketing automation platform for restaurants and groups, with bookings from your site, DoorDash, Deliveroo, Google, Instagram and Yelp, and an announced voice assistant.",
+  "justification": "Designed for multi-venue groups, with guest relationship, marketing automation and booking-partner connections: too broad an orchestration for one business. A simple booking form can be built.",
   "alternatives": [
    "Open-source table reservation system (MIT), self-hosted with Docker, no per-cover fee.",
    "Reservation management with a free plan (25 reservations/month), then fixed plans from €23/month with no commission.",
    "Table reservations with customer book (Guestbook), plans from €67/month, no commitment.",
    "Online table reservations, available in French, fixed monthly subscription with no per-customer fee."
+  ],
+  "perdez": [
+   "Bookings from your site and partners such as Google or Instagram.",
+   "Table management and guest database.",
+   "Marketing automation.",
+   "The announced voice assistant and support."
   ]
  },
  "shine": {
@@ -2412,9 +2526,15 @@
  },
  "silae": {
   "description": "SaaS payroll and social declaration platform, used by companies and accounting firms.",
-  "justification": "Payroll and social declarations are shifting regulatory ground (DSN, contributions): a mistake costs far more than the subscription, so this is not a DIY project.",
+  "justification": "Payroll and social declarations are a fast-changing regulatory field (contributions, DSN): an error costs far more than the subscription, not a do-it-yourself project.",
   "alternatives": [
    "Online payslips with no subscription, from €3.90 to €9.90 excl. VAT per payslip, with DSN and accounting exports."
+  ],
+  "perdez": [
+   "Payslip calculation and social declarations (DSN).",
+   "Regulatory updates.",
+   "Secure payslip storage.",
+   "Variable pay and staff document management."
   ]
  },
  "siteminder": {
