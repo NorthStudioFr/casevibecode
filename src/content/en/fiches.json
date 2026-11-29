@@ -2543,16 +2543,28 @@
   "alternatives": [
    "PMS, channel manager and booking engine for accommodation, from €15.50/month with no commitment.",
    "Channel manager, cloud PMS and booking engine, monthly with no commitment and no commission on direct sales."
+  ],
+  "perdez": [
+   "Rate and availability sync with channels.",
+   "Bookings from every channel.",
+   "The booking engine, depending on the plan.",
+   "Connections maintained by the vendor."
   ]
  },
  "skeat": {
-  "description": "Instant mobile ordering and payment, with no app, for restaurants, bars and party venues.",
+  "description": "QR-code mobile ordering and payment with no app: table ordering, bill settlement and in-room dining, linked to the till, hotel software and loyalty. The site (skeathq.com) now targets hotels and hotel groups (read on 29 November 2026).",
   "justification": "Ordering and paying without an app requires every payment to be recorded in the restaurant's certified till, with the right VAT lines, including at peak times. The menu and ordering without payment are within your reach; mobile payment linked to the till is not.",
   "alternatives": [
    "Open-source platform (MIT, Laravel) for online ordering, table reservation and restaurant management.",
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "French online ordering and QR menu with no commission, free starter plan limited to 20 orders/month.",
    "Click & collect, table ordering by QR code and loyalty, subscription with no commission on turnover."
+  ],
+  "perdez": [
+   "Ordering and payment by QR code with no app.",
+   "In-room dining and bill settlement.",
+   "Links to your till, hotel software and loyalty.",
+   "Menu management per outlet."
   ]
  },
  "skello": {
@@ -2619,6 +2631,12 @@
    "NF525-compliant online cash register, offered free with optional paid extras, restaurant mode included.",
    "NF525-certified iPad till for restaurants and bars, with click & collect, reservations and pay-at-table.",
    "Certified till software for restaurants, bars and shops, with floor plan, stock and customer accounts."
+  ],
+  "perdez": [
+   "Integrated point of sale and card terminal.",
+   "Announced compliance with French anti-VAT-fraud rules.",
+   "Online shop and team management.",
+   "Updates and support."
   ]
  },
  "squarespace": {
@@ -2641,11 +2659,17 @@
   "prompt": "Build me my personal site (portfolio, blog, contact form), to replace Squarespace.\n\nStack: static site Eleventy, Nunjucks, Markdown.\n\nTo do:\n- Home, about, project grid and blog. Content lives in content/ as Markdown files with frontmatter (title, date, tags).\n- A base layout and partials for the header, footer and cards; system fonts; responsive images with @11ty/eleventy-img; no CSS framework.\n- Tag pages and RSS feed generated at build time.\n- The contact form POSTs to a small Express server: it emails me (SMTP in .env) and appends each message to data/messages.jsonl. Honeypot field against spam, no captcha.\n- `npm run build` produces dist/; `npm run deploy` syncs it by rsync to my VPS, served by Caddy with automatic HTTPS.\n- No accounts, no telemetry, no database: the content is in git.\n\nOut of scope: drag-and-drop editor, e-commerce, interchangeable themes.\n\nREADME: DNS to configure, Caddyfile excerpt, SMTP configuration of the form."
  },
  "staff-and-go": {
-  "description": "HRIS to manage schedules, working time, absences and payroll variables for teams.",
-  "justification": "As soon as a tool touches payroll variables, the risk becomes legal and social: an error on a payslip costs far more than an HRIS subscription.",
+  "description": "HR software for teams: rotas, clocking and hours tracking, absences, payroll variables, hiring, document signing and storage, recruitment and performance follow-up, from €3.50 per employee a month.",
+  "justification": "Once a tool touches payroll variables, working time and employee records, the risk becomes legal and social: an error costs far more than a subscription. A very simple rota remains feasible.",
   "alternatives": [
    "French vendor (formerly Snapshift) of scheduling, time clocking and payroll preparation for hospitality.",
    "Team scheduling and time clocking for restaurants, per-venue flat rate from €29 excl. VAT/month."
+  ],
+  "perdez": [
+   "Rotas, time clocking and absences.",
+   "Collection of payroll variables.",
+   "Document signing and storage.",
+   "Employment-law compliance followed by the vendor."
   ]
  },
  "stripe": {
@@ -2659,21 +2683,33 @@
   ]
  },
  "stuart": {
-  "description": "On-demand delivery platform letting restaurants organise their local deliveries.",
-  "justification": "It is not only software: it is a network of couriers. No code sheet replaces a fleet of delivery riders available on demand.",
+  "description": "On-demand delivery platform connecting shops to a courier network, with express or scheduled deliveries and real-time tracking. The site announces Stuart's acquisition by Quiver (read on 29 November 2026).",
+  "justification": "It is not just software: it is a courier network available on demand. No code replaces couriers. For a few deliveries a day with your own staff, simple tracking is enough.",
   "alternatives": [
    "Open-source logistics platform (AGPL) for fleet tracking and dispatch, to organise your own delivery rounds.",
    "Federation of bicycle-delivery cooperatives, some of which in France deliver meals for restaurants."
+  ],
+  "perdez": [
+   "Access to an on-demand courier network.",
+   "Real-time delivery tracking.",
+   "Several transport options.",
+   "Help when a delivery goes wrong."
   ]
  },
  "sumup": {
   "description": "Till system and mobile payment terminal for cafés and restaurants, with sending to the kitchen.",
-  "justification": "Tied to a certified physical payment terminal, this is not only software: hardware, certification and payment reliability rule out a home-made solution outright.",
+  "justification": "Paired with a physical card terminal, this is more than software: hardware, certification and payment reliability rule out a home-made solution. Your extra reports can be built.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "NF525-compliant online cash register, offered free with optional paid extras, restaurant mode included.",
    "NF525-certified iPad till for restaurants and bars, with click & collect, reservations and pay-at-table.",
    "Certified touchscreen cash register on iPad, used by restaurants and local shops."
+  ],
+  "perdez": [
+   "The card terminal and payment processing.",
+   "The certified till and kitchen printing.",
+   "Hardware and maintenance.",
+   "Support and updates."
   ]
  },
  "sunday": {
@@ -2683,6 +2719,12 @@
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "Ordering and payment by QR code with no till to connect and no commission, subscription from €19.90/month excluding Stripe fees.",
    "Digital menu and order-and-pay by QR code at the table, subscription from €29/month plus transaction fees."
+  ],
+  "perdez": [
+   "Pay-at-table by QR code.",
+   "The link with the certified till.",
+   "Bill splitting and tips.",
+   "Payment compliance."
   ]
  },
  "supabase": {
@@ -2729,11 +2771,17 @@
   ]
  },
  "tabesto": {
-  "description": "Ordering kiosks, table tablets and integrated touchscreen till for fast food and table service.",
-  "justification": "The package of hardware kiosks + payment + sync with the till and kitchen is an integration project far heavier than a simple digital menu.",
+  "description": "Self-service ordering kiosks, table tablets and touchscreen till for restaurants: dine-in or takeaway ordering, payment, online ordering and click and collect, central menu and order management.",
+  "justification": "Kiosks, payment and synchronisation with till and kitchen make an integration project far heavier than a digital menu. A browsable mobile menu, however, is easy to build.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "French specialist in ordering kiosks, with touchscreen tills, kitchen screens and management software for restaurants."
+  ],
+  "perdez": [
+   "Ordering kiosks and hardware.",
+   "Online ordering and click and collect.",
+   "Central menu and order management.",
+   "Synchronisation with the till and kitchen."
   ]
  },
  "tactill": {
@@ -2744,6 +2792,12 @@
    "NF525-compliant online cash register, offered free with optional paid extras, restaurant mode included.",
    "NF525-certified iPad till for restaurants and bars, with click & collect, reservations and pay-at-table.",
    "Certified till software for restaurants, bars and shops, with floor plan, stock and customer accounts."
+  ],
+  "perdez": [
+   "The certified till on iPad or iPhone.",
+   "Payments and results tracking.",
+   "Compatibility with till hardware.",
+   "Support and updates."
   ]
  },
  "tally": {
@@ -2779,23 +2833,35 @@
   "prompt": "Build me an interactive digital menu with online ordering and click & collect, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Online menu with options (cooking, side dish) and extras.\n- Click & collect order with a pickup slot and a limit of orders per slot.\n- Online payment through Stripe Checkout (test mode to start with) or payment on pickup.\n\nRequirements:\n- Menu editable online: categories, dishes, photos, prices incl. VAT and service, dish of the day, instant publishing.\n- Allergens: the 14 allergens ticked per dish, visible to the customer (decree 2015-447); origin of meats and the “homemade” label only if it is true.\n- Printable QR code per table or for the whole venue.\n- Mobile first, very fast, no customer account, works on a poor connection.\n- An order paid online must be recorded in my NF525-certified till: export the day's orders as CSV for entry or import.\n\nOut of scope: delivery and integration with the till.\n\nREADME: installation and a reminder that the QR code does not replace the display of prices visible from outside (order of 27 March 1987); every paid order must be recorded in my certified till."
  },
  "thais-soft": {
-  "description": "SaaS hotel management software for independent hotels and holiday residences.",
+  "description": "French online hotel management software (PMS and point of sale) for hoteliers, hotel-restaurants and groups, with support services.",
   "justification": "Thaïs-Soft is SaaS hotel management software for independent hotels and holiday residences. Residences add long stays, variable rates and more complex invoicing than a hotel. A calculation or sync error shows up straight away with the customer. A vendor that follows the trade is better than an in-house tool.",
   "alternatives": [
    "Open-source (OSL-3.0) hotel management and booking software, with booking engine and room management.",
    "PMS for small hotels with a free basic version: bookings, calendar, arrivals/departures and invoicing.",
    "French PMS for independent hoteliers, 60-day trial, with connection to booking platforms."
+  ],
+  "perdez": [
+   "Booking and billing management.",
+   "Restaurant point of sale integrated with the hotel.",
+   "Support and dedicated services.",
+   "Vendor updates."
   ]
  },
  "thefork-manager": {
   "description": "Reservation management back office for restaurants listed on TheFork.",
-  "justification": "Most of the value comes from the audience volume of the TheFork marketplace, not from the management tool itself: hard to replace without losing access to that traffic.",
+  "justification": "Most of the value comes from TheFork's marketplace audience, not the management tool: replacing it would lose that traffic. Direct booking from your site can be built alongside.",
   "alternatives": [
    "Open-source (MIT) table reservation management, self-hostable, multi-restaurant.",
    "Open-source (MIT) online ordering and table reservation system for restaurants, no commission.",
    "Table reservations with no commission, free plan limited to 25 reservations a month, interface available in French.",
    "Restaurant reservation software with no per-cover commission, from €39/month, 14-day trial.",
    "French reservation software hosted in France, €60 excl. VAT/month, no per-cover commission."
+  ],
+  "perdez": [
+   "Visibility to TheFork diners.",
+   "Reservation and table management.",
+   "Tools to attract and retain guests.",
+   "Vendor support."
   ]
  },
  "tiime": {
@@ -2831,6 +2897,12 @@
    "NF525-compliant online cash register, offered free with optional paid extras, restaurant mode included.",
    "NF525-certified iPad till for restaurants and bars, with click & collect, reservations and pay-at-table.",
    "Certified till software for restaurants, bars and shops, with floor plan, stock and customer accounts."
+  ],
+  "perdez": [
+   "The certified mobile till.",
+   "Order-to-delivery management.",
+   "Reservations and sales data.",
+   "The ecosystem and support."
   ]
  },
  "tip-go": {
@@ -2840,15 +2912,27 @@
    "Digital tipping app by QR code, advertised with no subscription, with a split between front and back of house.",
    "Tipping by QR code, Google reviews and digital menu for restaurants and hotels (French vendor), one-month trial.",
    "Collection and sharing of tips by terminal, QR code or cash, with no account-creation fee."
+  ],
+  "perdez": [
+   "Card or QR-code tip collection.",
+   "Distribution and payout to staff.",
+   "Tracking of amounts per venue and person.",
+   "The payment framework handled by the vendor."
   ]
  },
  "tipgo": {
   "description": "App that centralises and shares out tips paid by card, QR code or cash.",
-  "justification": "Paying money out to individual employees touches payment-services regulation: it is not only a question of interface.",
+  "justification": "Paying money out to individual employees touches payment-services regulation: not just an interface question. Keep the vendor, or have a lawyer validate your set-up.",
   "alternatives": [
    "Digital tipping app by QR code, advertised with no subscription, with a split between front and back of house.",
    "Tipping by QR code, Google reviews and digital menu for restaurants and hotels (French vendor), one-month trial.",
    "Cashless tipping by QR code, free for the venue, 2.5% fee when tips are withdrawn."
+  ],
+  "perdez": [
+   "Card or QR-code tip collection.",
+   "Distribution and payout to staff.",
+   "Tracking of amounts per venue and person.",
+   "The payment framework handled by the vendor."
   ]
  },
  "tipjaar": {
@@ -2859,25 +2943,43 @@
    "Tipping by QR code, Google reviews and digital menu for restaurants and hotels (French vendor), one-month trial.",
    "Collection and sharing of tips by terminal, QR code or cash, with no account-creation fee.",
    "Cashless tipping by QR code, free for the venue, 2.5% fee when tips are withdrawn."
+  ],
+  "perdez": [
+   "Card or QR-code tip collection.",
+   "Distribution and payout to staff.",
+   "Tracking of amounts per venue and person.",
+   "The payment framework handled by the vendor."
   ]
  },
  "tipsi": {
-  "description": "French app letting customers leave digital tips via QR code.",
+  "description": "French app collecting and managing tips directly on the merchant's card terminal (compatible with many models, including Ingenico).",
   "justification": "Tipsi lets customers leave a digital tip by QR code. As with the other tipping apps, the QR code takes an hour to make; the payment, then the split between team members, engage the compliance of whoever holds the money. An in-house tool would have to settle this point before the interface.",
   "alternatives": [
    "Digital tipping app by QR code, advertised with no subscription, with a split between front and back of house.",
    "Tipping by QR code, Google reviews and digital menu for restaurants and hotels (French vendor), one-month trial.",
    "Collection and sharing of tips by terminal, QR code or cash, with no account-creation fee.",
    "Cashless tipping by QR code, free for the venue, 2.5% fee when tips are withdrawn."
+  ],
+  "perdez": [
+   "Tip collection on your card terminal.",
+   "Compatibility with many terminals.",
+   "Tip management and tracking.",
+   "Adviser support."
   ]
  },
  "tipsyou": {
-  "description": "Free digital tipping app by QR code, with front/back-of-house split.",
-  "justification": "Free for the venue or not, the constraint is the same: distributing funds to employees is a regulatory subject, not a simple in-house development.",
+  "description": "Digital tipping by QR code, announced as free with no subscription, with Apple Pay, Google Pay or card payment through Stripe and front/back-of-house split.",
+  "justification": "Free or not, distributing funds to employees remains a regulated matter, not a simple build. A redirecting QR code is easy to make; the payment flow is not.",
   "alternatives": [
    "Tipping by QR code, Google reviews and digital menu for restaurants and hotels (French vendor), one-month trial.",
    "Collection and sharing of tips by terminal, QR code or cash, with no account-creation fee.",
    "Cashless tipping by QR code, free for the venue, 2.5% fee when tips are withdrawn."
+  ],
+  "perdez": [
+   "Card or QR-code tip collection.",
+   "Distribution and payout to staff.",
+   "Tracking of amounts per venue and person.",
+   "The payment framework handled by the vendor."
   ]
  },
  "todoist": {
@@ -2961,13 +3063,19 @@
   "prompt": "Build me a private-event management tool for a restaurant, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Requests, proposals and contracts with signing by ticking a box, with date.\n- Event order (BEO) as PDF with menu, times and plan.\n- Floor plan per event drawn on a grid.\n\nRequirements:\n- Online request form (date, number of people, type of event, budget, contact) that creates a record in a tracking board: new, quote sent, accepted, deposit received, done.\n- Quote then invoice as PDF: continuous numbering with no gaps, mandatory mentions, VAT per line, deposit. To be validated by my accountant.\n- Function sheet as PDF to brief the teams (times, menu, floor plan, contacts).\n- Event calendar with room-conflict detection.\n\nOut of scope: online payment and connection to a booking site.\n\nREADME: installation, backup, and a reminder that the tool produces documents but does not replace the approved platform that electronic invoicing reform will eventually require, which remains out of scope."
  },
  "trivec": {
-  "description": "Till and operations management system for restaurants, bars and hotels.",
-  "justification": "A multi-venue till system with regulatory obligations remains, like the others, safer to buy than to rebuild.",
+  "description": "Point-of-sale and management system for restaurants, bars and hotels: till, ordering and payment pads, drink dispensers and beer taps, hotel software and customer analytics.",
+  "justification": "A till system with certification obligations (LNE or NF525) and connected hardware is safer to buy than rebuild. Your own dashboards can be built.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "NF525-compliant online cash register, offered free with optional paid extras, restaurant mode included.",
    "NF525-certified iPad till for restaurants and bars, with click & collect, reservations and pay-at-table.",
    "Certified till software for restaurants, bars and shops, with floor plan, stock and customer accounts."
+  ],
+  "perdez": [
+   "The certified till and its closings.",
+   "Handheld ordering and payment pads.",
+   "Connected dispensers and bar hardware.",
+   "Customer analytics and support."
   ]
  },
  "typeform": {
@@ -2994,6 +3102,12 @@
   "alternatives": [
    "Open-source (MIT) online ordering and table reservation system for restaurants, no commission.",
    "Online ordering for French restaurants, 0% commission, free Starter plan, hosted in France."
+  ],
+  "perdez": [
+   "Visibility to the app's customers.",
+   "Receiving Uber Eats orders.",
+   "Managing hours and menu on the platform.",
+   "Tool updates."
   ]
  },
  "ubiliz": {
@@ -3019,6 +3133,12 @@
    "Open-source (OSL-3.0) hotel management and booking software, with booking engine and room management.",
    "PMS for small hotels with a free basic version: bookings, calendar, arrivals/departures and invoicing.",
    "French PMS for independent hoteliers, 60-day trial, with connection to booking platforms."
+  ],
+  "perdez": [
+   "Multi-property PMS and planning.",
+   "Booking engine, channel manager and CRS.",
+   "Payment reconciliation.",
+   "Maintenance and connections by Septeo."
   ]
  },
  "vercel": {
@@ -3124,12 +3244,18 @@
  },
  "yavin": {
   "description": "Takings and payment tracking solution by terminal, with features designed for restaurateurs.",
-  "justification": "A certified payment terminal follows the same logic as NF525 tills: the hardware and certification weigh more than the software.",
+  "justification": "A certified card terminal follows the same logic as certified tills: hardware, banking agreements and certification weigh far more than the software.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "NF525-compliant online cash register, offered free with optional paid extras, restaurant mode included.",
    "NF525-certified iPad till for restaurants and bars, with click & collect, reservations and pay-at-table.",
    "Certified till software for restaurants, bars and shops, with floor plan, stock and customer accounts."
+  ],
+  "perdez": [
+   "The card terminal and acquiring.",
+   "Built-in till closing.",
+   "Tracking features for restaurateurs.",
+   "Payment compliance."
   ]
  },
  "yokitup": {
@@ -3164,13 +3290,19 @@
   "prompt": "Build me a small personal automation runner to replace Zapier, limited to the few flows I really use.\n\nStack: a single Node process on my VPS. Express for incoming webhooks, node-cron for scheduled tasks.\n\nTo do:\n- A flow = a JS file in pipelines/ that exports its trigger (cron expression or webhook path) and an async run(payload) function.\n- The steps are code: fetch() calls to the APIs I want, keys in .env. Adding an integration means writing about twenty lines.\n- Each run is logged in SQLite: flow, payload, status, duration, error. On failure, 3 retries with increasing wait (p-retry).\n- A /runs page, reachable locally, with the last 100 runs, the detail of the payload or error, and a button to rerun.\n- After the last failure, send me a notification on an ntfy topic defined in .env.\n- Each webhook URL contains a secret token specific to the flow; everything else is rejected.\n- Two examples: a daily 8 am cron flow (weather, then ntfy) and a webhook flow (POST received, row added to a CSV).\n\nOut of scope: visual interface, connector catalogue, third-party OAuth (token APIs only). Each service that requires OAuth costs an afternoon, to be written in the README.\n\nREADME: systemd unit, adding a flow, .env variables."
  },
  "zatyoo": {
-  "description": "Certified till for restaurants and bars, with floor plan, stock and customer accounts.",
-  "justification": "NF525 certification is explicitly highlighted: that is the classic signal that it is better to pay a vendor than rebuild it yourself.",
+  "description": "Till for restaurants, bars and shops, LNE-certified and compliant with French anti-VAT-fraud law: floor plan, stock, customer accounts, with announced support for e-invoicing.",
+  "justification": "The vendor highlights its till certification: a sign it is better to pay a maintained vendor than rebuild. Your dashboards remain a good side project.",
   "alternatives": [
    "Open-source ERP (LGPL) whose Point of Sale app handles floor plan, kitchen and QR code. NF525 certification not confirmed for the Community edition: check with the vendor before using it as a till in France.",
    "NF525-compliant online cash register, offered free with optional paid extras, restaurant mode included.",
    "NF525-certified iPad till for restaurants and bars, with click & collect, reservations and pay-at-table.",
    "Certified touchscreen cash register on iPad, used by restaurants and local shops."
+  ],
+  "perdez": [
+   "The LNE-certified till.",
+   "Floor plan, stock and customer accounts.",
+   "Preparation for e-invoicing.",
+   "Support and updates."
   ]
  },
  "zelty": {
@@ -3182,6 +3314,12 @@
    "NF525-certified iPad till for restaurants and bars, with click & collect, reservations and pay-at-table.",
    "Certified till software for restaurants, bars and shops, with floor plan, stock and customer accounts.",
    "Certified touchscreen cash register on iPad, used by restaurants and local shops."
+  ],
+  "perdez": [
+   "The certified till and delivery-platform management.",
+   "Kitchen screen, kiosks and click and collect.",
+   "Location and margin management.",
+   "Support and integrations."
   ]
  },
  "zenchef": {

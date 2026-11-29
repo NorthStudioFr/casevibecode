@@ -1,0 +1,228 @@
+[
+ {
+  "slug": "siteminder",
+  "ce_que_vous_perdez": [
+   "La synchronisation des tarifs et disponibilités avec les canaux",
+   "La réception des réservations de tous les canaux",
+   "Le moteur de réservation selon la formule",
+   "La maintenance des connexions par l'éditeur"
+  ]
+ },
+ {
+  "slug": "skeat",
+  "ce_que_vous_perdez": [
+   "La commande et le paiement par QR code sans application",
+   "Le service en chambre et le règlement de l'addition",
+   "Les connexions à la caisse, au logiciel hôtelier et à la fidélité",
+   "La gestion de vos menus par point de vente"
+  ],
+  "description": "Commande et paiement par QR code sur mobile, sans application : commande à table, règlement de l'addition et service en chambre, reliés à la caisse, au logiciel hôtelier et à la fidélité. Le site (skeathq.com) vise aujourd'hui les hôtels et groupes hôteliers (lu le 29 novembre 2026)."
+ },
+ {
+  "slug": "square",
+  "ce_que_vous_perdez": [
+   "La caisse et le terminal de paiement intégrés",
+   "La conformité à la loi anti-fraude à la TVA annoncée",
+   "La boutique en ligne et la gestion de l'équipe",
+   "Les mises à jour et le support"
+  ]
+ },
+ {
+  "slug": "staff-and-go",
+  "ce_que_vous_perdez": [
+   "Les plannings, le pointage et les absences",
+   "La collecte des variables de paie",
+   "La signature et le stockage des documents",
+   "La conformité sociale suivie par l'éditeur"
+  ],
+  "description": "SIRH pour les équipes : plannings, pointage et suivi des heures, absences, variables de paie, embauche, signature et stockage de documents, recrutement et suivi de la performance, à partir de 3,50 € par salarié et par mois.",
+  "justification_editeur": "Dès qu'un outil touche aux variables de paie, au temps de travail et aux documents des salariés, le risque devient juridique et social : une erreur coûte bien plus cher qu'un abonnement. Un planning très simple reste faisable."
+ },
+ {
+  "slug": "stuart",
+  "ce_que_vous_perdez": [
+   "L'accès à un réseau de coursiers à la demande",
+   "Le suivi des livraisons en temps réel",
+   "Plusieurs moyens de transport",
+   "L'assistance en cas de problème de course"
+  ],
+  "description": "Plateforme de livraison à la demande reliant les commerces à un réseau de coursiers, avec livraisons rapides ou programmées et suivi en temps réel. Le site annonce le rachat de Stuart par Quiver (lu le 29 novembre 2026).",
+  "justification_editeur": "Ce n'est pas qu'un logiciel : c'est un réseau de coursiers disponible à la demande. Aucun code ne remplace des livreurs. Pour quelques livraisons par jour avec votre équipe, un simple suivi suffit."
+ },
+ {
+  "slug": "sumup",
+  "ce_que_vous_perdez": [
+   "Le terminal de paiement et son encaissement",
+   "La caisse certifiée et l'envoi en cuisine",
+   "Le matériel et sa maintenance",
+   "Le support et les mises à jour"
+  ],
+  "justification_editeur": "Associé à un terminal de paiement physique, ce n'est pas qu'un logiciel : matériel, certification et fiabilité des paiements écartent la solution maison. Vos rapports complémentaires, eux, se développent."
+ },
+ {
+  "slug": "sunday",
+  "ce_que_vous_perdez": [
+   "Le paiement à table par QR code",
+   "La liaison avec la caisse certifiée",
+   "Le partage de l'addition et les pourboires",
+   "La conformité des paiements"
+  ]
+ },
+ {
+  "slug": "tabesto",
+  "ce_que_vous_perdez": [
+   "Les bornes de commande et leur matériel",
+   "La commande en ligne et le click and collect",
+   "La centralisation des menus et des commandes",
+   "La synchronisation avec la caisse et la cuisine"
+  ],
+  "description": "Bornes de commande en libre-service, tablettes à table et caisse tactile pour la restauration : commande sur place ou à emporter, paiement, commande en ligne et click and collect, gestion centralisée des menus et commandes.",
+  "justification_editeur": "Bornes, paiement et synchronisation avec la caisse et la cuisine forment un projet d'intégration bien plus lourd qu'un menu numérique. Le menu consultable sur mobile, lui, se développe facilement."
+ },
+ {
+  "slug": "tactill",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée sur iPad ou iPhone",
+   "L'encaissement et le suivi des résultats",
+   "La compatibilité avec le matériel d'encaissement",
+   "Le support et les mises à jour"
+  ]
+ },
+ {
+  "slug": "thais-soft",
+  "ce_que_vous_perdez": [
+   "La gestion des réservations et de la facturation",
+   "La caisse restaurant intégrée à l'hôtel",
+   "L'accompagnement et les services dédiés",
+   "Les mises à jour de l'éditeur"
+  ],
+  "description": "Logiciel français de gestion hôtelière en ligne (PMS et caisse) pour hôteliers, hôteliers-restaurateurs et groupes, avec des services d'accompagnement."
+ },
+ {
+  "slug": "thefork-manager",
+  "ce_que_vous_perdez": [
+   "La visibilité auprès des clients de TheFork",
+   "La gestion des réservations et des tables",
+   "Les outils pour attirer et fidéliser",
+   "L'accompagnement de l'éditeur"
+  ],
+  "justification_editeur": "L'essentiel de la valeur vient de l'audience de la place de marché TheFork, pas de l'outil de gestion : le remplacer ferait perdre ce trafic. La réservation directe depuis votre site, elle, peut se développer à côté."
+ },
+ {
+  "slug": "tiller",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée mobile",
+   "La gestion de la commande à la livraison",
+   "Les réservations et les données de vente",
+   "L'écosystème et le support"
+  ]
+ },
+ {
+  "slug": "tip-go",
+  "ce_que_vous_perdez": [
+   "L'encaissement des pourboires par carte ou QR code",
+   "La répartition et le reversement aux salariés",
+   "Le suivi des montants par établissement et par personne",
+   "Le cadre de paiement géré par l'éditeur"
+  ]
+ },
+ {
+  "slug": "tipgo",
+  "ce_que_vous_perdez": [
+   "L'encaissement des pourboires par carte ou QR code",
+   "La répartition et le reversement aux salariés",
+   "Le suivi des montants par établissement et par personne",
+   "Le cadre de paiement géré par l'éditeur"
+  ],
+  "justification_editeur": "Reverser de l'argent à des salariés individuellement touche à la réglementation des services de paiement : ce n'est pas une simple question d'interface. Gardez l'éditeur, ou faites valider le montage par un juriste."
+ },
+ {
+  "slug": "tipjaar",
+  "ce_que_vous_perdez": [
+   "L'encaissement des pourboires par carte ou QR code",
+   "La répartition et le reversement aux salariés",
+   "Le suivi des montants par établissement et par personne",
+   "Le cadre de paiement géré par l'éditeur"
+  ]
+ },
+ {
+  "slug": "tipsi",
+  "ce_que_vous_perdez": [
+   "La collecte du pourboire sur votre terminal de paiement",
+   "La compatibilité avec de nombreux terminaux",
+   "La gestion et le suivi des pourboires",
+   "Le support d'un conseiller"
+  ],
+  "description": "Application française qui collecte et gère les pourboires directement sur le terminal de paiement du commerçant (compatible avec de nombreux modèles, notamment Ingenico)."
+ },
+ {
+  "slug": "tipsyou",
+  "ce_que_vous_perdez": [
+   "L'encaissement des pourboires par carte ou QR code",
+   "La répartition et le reversement aux salariés",
+   "Le suivi des montants par établissement et par personne",
+   "Le cadre de paiement géré par l'éditeur"
+  ],
+  "description": "Service de pourboire dématérialisé par QR code, annoncé gratuit et sans abonnement, avec paiement par Apple Pay, Google Pay ou carte via Stripe et répartition entre salle et cuisine.",
+  "justification_editeur": "Que l'outil soit gratuit ou non, distribuer des fonds à des salariés reste un sujet réglementé, pas un simple développement. Un QR code de redirection se fabrique, mais pas le circuit de paiement."
+ },
+ {
+  "slug": "trivec",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée et ses clôtures",
+   "Les pads de commande et de paiement",
+   "Les doseurs et le matériel de débit connectés",
+   "Les analyses clients et le support"
+  ],
+  "description": "Système de caisse et de gestion pour restaurants, bars et hôtels : caisse, pads de commande et de paiement, doseurs et distribution de bière, logiciel hôtelier et analyses clients.",
+  "justification_editeur": "Un système de caisse avec obligations de certification (LNE ou NF525) et matériel connecté reste plus sûr à acheter qu'à recoder. Vos propres tableaux de bord, eux, se développent."
+ },
+ {
+  "slug": "uber-eats-manager",
+  "ce_que_vous_perdez": [
+   "La visibilité auprès des clients de l'application",
+   "La réception des commandes Uber Eats",
+   "La gestion des horaires et du menu sur la plateforme",
+   "Les mises à jour de l'outil"
+  ]
+ },
+ {
+  "slug": "ulyses-suite-hotel",
+  "ce_que_vous_perdez": [
+   "Le PMS et la planification multi-établissements",
+   "Le moteur de réservation, le channel manager et le CRS",
+   "La réconciliation des paiements",
+   "La maintenance et les connexions de Septeo"
+  ]
+ },
+ {
+  "slug": "yavin",
+  "ce_que_vous_perdez": [
+   "Le terminal de paiement et l'acquisition",
+   "La clôture de caisse intégrée",
+   "Les fonctions de suivi pour les restaurateurs",
+   "La conformité des paiements"
+  ],
+  "justification_editeur": "Un terminal de paiement certifié relève de la même logique que les caisses certifiées : le matériel, les accords bancaires et la certification pèsent bien plus que le logiciel."
+ },
+ {
+  "slug": "zatyoo",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée LNE",
+   "Le plan de salle, les stocks et les comptes clients",
+   "La préparation à la facturation électronique",
+   "Le support et les mises à jour"
+  ],
+  "description": "Caisse pour restaurants, bars et commerces, certifiée LNE et conforme à la loi anti-fraude à la TVA : plan de salle, stocks, comptes clients, avec accompagnement annoncé pour la facturation électronique.",
+  "justification_editeur": "La certification de caisse est explicitement mise en avant par l'éditeur : c'est le signe qu'il vaut mieux payer un éditeur maintenu que recoder soi-même. Vos tableaux de bord restent un bon projet à côté."
+ },
+ {
+  "slug": "zelty",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée et la gestion des plateformes de livraison",
+   "L'écran cuisine, les bornes et le click and collect",
+   "Le pilotage des points de vente et des marges",
+   "Le support et les intégrations"
+  ]
+ }
+]
