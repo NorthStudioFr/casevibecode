@@ -49,7 +49,12 @@
   "prix": {
    "fr": "Creative Cloud Pro à 78,65 € TTC/mois (engagement annuel)",
    "en": "Creative Cloud Pro at €78.65/month incl. VAT (annual commitment)"
-  }
+  },
+  "alternatives": [
+   "Open-source image editor, an alternative to Photoshop for everyday work.",
+   "Open-source vector drawing for Linux, macOS and Windows.",
+   "Open-source digital painting and illustration."
+  ]
  },
  "agendrix": {
   "description": "Scheduling, time clocking and availability software for restaurant and hotel teams.",
@@ -115,7 +120,10 @@
   "prix": {
    "fr": "à partir de 119 €/mois (hors taxes)",
    "en": "from €119/month (excl. tax)"
-  }
+  },
+  "alternatives": [
+   "SEO and marketing toolkit: keywords, competitors, backlinks."
+  ]
  },
  "airkitchen": {
   "description": "NF525 touchscreen till for restaurants and food trades, including hotels and campsites. Standard plan at €45 excl. VAT a month (unlimited sellers, production areas, table orders, loyalty, stock, menus and recipes, extra payment methods) and Plus at €75 excl. VAT a month (enhanced support, quotes, information-system connection, advanced loyalty, RFID, unlimited items and sales, all payment methods, detailed statistics), billed monthly (prices read on airkitchen.fr on 29 November 2026).",
@@ -357,7 +365,11 @@
   "prix": {
    "fr": "extranet gratuit ; commission sur chaque réservation",
    "en": "free extranet; commission on each booking"
-  }
+  },
+  "alternatives": [
+   "Extranet of the Expedia and Hotels.com online travel agency.",
+   "Direct booking engine and multichannel distribution for hotels."
+  ]
  },
  "booking-shake": {
   "description": "French software to manage groups and events: requests, quotes, invoices, schedules and function sheets, for hotels, restaurant-bars and event venues.",
@@ -403,6 +415,9 @@
    "Quick matching for a one-off shift.",
    "Tracking of profiles and shifts on the platform.",
    "An app designed for both venues and temporary staff."
+  ],
+  "alternatives": [
+   "French platform matching venues with temporary staff."
   ]
  },
  "buffer": {
@@ -555,6 +570,10 @@
    "The NF525 certification of the till",
    "PMS, till and restaurant integrated in a single tool",
    "Staff (housekeeping) and guest apps"
+  ],
+  "alternatives": [
+   "French online hotel management software, with point of sale.",
+   "PMS and point of sale for independent French hotels, cloud or on-premise."
   ]
  },
  "clickeat": {
@@ -755,7 +774,10 @@
   "prix": {
    "fr": "à partir de 44,72 €/mois par prestataire (converti de 49 $, cours du 27 nov. 2026)",
    "en": "from €44.72/month per contractor (converted from $49, rate of Nov 27, 2026)"
-  }
+  },
+  "alternatives": [
+   "Global employment, payroll and contractor platform."
+  ]
  },
  "deepl-pro": {
   "description": "Machine translation service by subscription, with document translation and privacy options.",
@@ -793,6 +815,10 @@
    "Receiving and tracking Deliveroo orders.",
    "Delivery handled by the platform, depending on your plan.",
    "Updates made by Deliveroo."
+  ],
+  "alternatives": [
+   "Meal delivery platform and its restaurant back office.",
+   "Direct online ordering for restaurants, without a marketplace."
   ]
  },
  "doctolib": {
@@ -807,7 +833,10 @@
   "prix": {
    "fr": "formules à partir de 229 € TTC/mois par soignant",
    "en": "bundles from €229/month incl. VAT per practitioner"
-  }
+  },
+  "alternatives": [
+   "French medical teleconsultation platform."
+  ]
  },
  "docusign": {
   "description": "Electronic signature service: sending a document to sign, tracking and archiving the proof of signature.",
@@ -852,6 +881,9 @@
    "Tax and social returns filed for you",
    "The approved electronic invoicing platform (according to the vendor)",
    "Payroll and company formation"
+  ],
+  "alternatives": [
+   "Invoicing, accounting and tax filings for freelancers."
   ]
  },
  "dropbox-plus": {
@@ -1007,6 +1039,9 @@
    "The DPAE and contracts generated for each extra",
    "One-click export of payroll data",
    "The mobile app for teams in the field"
+  ],
+  "alternatives": [
+   "French software for group and event management: enquiries, quotes, invoices, schedules."
   ]
  },
  "evernote": {
@@ -1054,6 +1089,10 @@
    "The official tool for your rates, availability and listings.",
    "Receiving bookings and virtual card details.",
    "Extranet updates made by Expedia."
+  ],
+  "alternatives": [
+   "Extranet of the Booking.com online travel agency.",
+   "Direct booking engine and multichannel distribution for hotels."
   ]
  },
  "factorial": {
@@ -1208,7 +1247,11 @@
    "Sharing with people who already have a Google account, with detailed permissions.",
    "Search in PDFs and images, and the mobile scanner."
   ],
-  "prompt": "Build me a self-hosted personal file vault, a single Node service, to replace Google Drive's storage. It is not a backup.\n\nStack: Node 20, Fastify, TypeScript; SQLite (better-sqlite3) for metadata; files on local disk under DATA_DIR, spread by the first two characters of their fingerprint; pages rendered with Nunjucks and a little plain JavaScript, no React; a single administrator, password hash in .env, cookie session.\n\nTo do:\n- Upload by drag and drop, in chunks, resumable after interruption, files up to 5 GB (tus protocol or a simple chunk endpoint).\n- Content-addressed storage: fingerprint on upload, deduplication of identical bytes, all versions of a path kept.\n- Browsing the folder tree, renaming, moving, soft deletion with a 30-day trash and a purge command.\n- Search by name, extension, size and date, entirely from SQLite.\n- Share links: random 22-character token, optional expiry, download limit and password, read-only serving with correct Content-Type and byte-range support.\n- Thumbnails of images and of the first page of PDFs (sharp, pdftoppm if present).\n- `vault backup` (rsync of DATA_DIR and export of the database) and `vault verify` (recomputes all fingerprints, reports discrepancies).\n\nOut of scope: desktop or mobile sync clients, multi-user, document editing, cloud service, telemetry.\n\nConfiguration in .env: PORT, DATA_DIR, ADMIN_PASSWORD_HASH, SESSION_SECRET, PUBLIC_BASE_URL. docker-compose.yml with one service and one volume. Integration tests: chunked upload, resume, deduplication, link expiry, trash purge.\n\nREADME: say bluntly that this is a single disk and not a backup, with the restore exercise to redo every quarter."
+  "prompt": "Build me a self-hosted personal file vault, a single Node service, to replace Google Drive's storage. It is not a backup.\n\nStack: Node 20, Fastify, TypeScript; SQLite (better-sqlite3) for metadata; files on local disk under DATA_DIR, spread by the first two characters of their fingerprint; pages rendered with Nunjucks and a little plain JavaScript, no React; a single administrator, password hash in .env, cookie session.\n\nTo do:\n- Upload by drag and drop, in chunks, resumable after interruption, files up to 5 GB (tus protocol or a simple chunk endpoint).\n- Content-addressed storage: fingerprint on upload, deduplication of identical bytes, all versions of a path kept.\n- Browsing the folder tree, renaming, moving, soft deletion with a 30-day trash and a purge command.\n- Search by name, extension, size and date, entirely from SQLite.\n- Share links: random 22-character token, optional expiry, download limit and password, read-only serving with correct Content-Type and byte-range support.\n- Thumbnails of images and of the first page of PDFs (sharp, pdftoppm if present).\n- `vault backup` (rsync of DATA_DIR and export of the database) and `vault verify` (recomputes all fingerprints, reports discrepancies).\n\nOut of scope: desktop or mobile sync clients, multi-user, document editing, cloud service, telemetry.\n\nConfiguration in .env: PORT, DATA_DIR, ADMIN_PASSWORD_HASH, SESSION_SECRET, PUBLIC_BASE_URL. docker-compose.yml with one service and one volume. Integration tests: chunked upload, resume, deduplication, link expiry, trash purge.\n\nREADME: say bluntly that this is a single disk and not a backup, with the restore exercise to redo every quarter.",
+  "alternatives": [
+   "File storage, sync and sharing on your own server.",
+   "Self-hosted file sync and sharing."
+  ]
  },
  "google-workspace-business-starter": {
   "description": "Google Workspace entry plan: business email, Meet video conferencing, Drive storage and collaborative documents.",
@@ -1337,6 +1380,9 @@
    "Order centralisation.",
    "Product and stock synchronisation.",
    "Support when a partner changes its interface."
+  ],
+  "alternatives": [
+   "Centralises orders and menus from delivery platforms and direct sales."
   ]
  },
  "hubspot": {
@@ -1450,6 +1496,10 @@
    "Automated supplier orders.",
    "Recipe cards, price lists and inventories.",
    "Margin management across several sites."
+  ],
+  "alternatives": [
+   "Stock, recipe costing and ordering for restaurants.",
+   "Stock and food cost management for restaurants."
   ]
  },
  "intercom": {
@@ -1521,6 +1571,11 @@
    "Receiving platform orders.",
    "Managing your menu on the platform.",
    "Extranet updates."
+  ],
+  "alternatives": [
+   "Meal delivery platform and its restaurant back office.",
+   "Meal delivery platform and its restaurant back office.",
+   "Direct online ordering for restaurants, without a marketplace."
   ]
  },
  "ke-booking": {
@@ -1694,6 +1749,9 @@
    "Mapping of product categories per channel",
    "Price monitoring and brand protection",
    "Updates to the formats required by each channel"
+  ],
+  "alternatives": [
+   "Product feed management for marketplaces."
   ]
  },
  "lightspeed-restaurant": {
@@ -2285,6 +2343,10 @@
    "Agreements with voucher issuers.",
    "Payment page and ready-made modules.",
    "A payment provider's compliance."
+  ],
+  "alternatives": [
+   "Online and in-store payments for merchants.",
+   "Online card payments, subscriptions and invoicing."
   ]
  },
  "payplug": {
@@ -2295,6 +2357,10 @@
    "Payment security (PCI DSS).",
    "Online and in-store payments together.",
    "Activity tracking and support."
+  ],
+  "alternatives": [
+   "French provider of online and in-store payments.",
+   "Online card payments, subscriptions and invoicing."
   ]
  },
  "pennylane": {
@@ -2425,6 +2491,9 @@
    "Prescriptions and sick notes",
    "Reimbursement by the national health insurance (Assurance maladie)",
    "Hosting and protection of health data"
+  ],
+  "alternatives": [
+   "Online medical appointment booking, with teleconsultation."
   ]
  },
  "qonto": {
@@ -2435,6 +2504,9 @@
    "Secure transfers and direct debits",
    "Fraud prevention",
    "Invoicing and receipts linked to payments"
+  ],
+  "alternatives": [
+   "Online business account for freelancers and small companies."
   ]
  },
  "resdiary": {
@@ -2525,6 +2597,10 @@
    "One order, one invoice.",
    "Delivery across France.",
    "Prices negotiated by the platform."
+  ],
+  "alternatives": [
+   "Marketplace selling direct from producers to buyers.",
+   "Ordering platform between restaurants and food distributors."
   ]
  },
  "sage": {
@@ -2550,7 +2626,12 @@
    "The ecosystem: consultants, AppExchange and a pool of people who know it.",
    "The history of your data and its traceability."
   ],
-  "prompt": "Build me a personal single-user CRM that runs locally. No accounts, no cloud, no telemetry.\n\nStack: Next.js (App Router), TypeScript, SQLite (better-sqlite3, file ./data/crm.db), Drizzle ORM, Tailwind with no component library. Starts with `npm run dev`.\n\nData model:\n- companies: name, domain, notes\n- contacts: company (optional), name, email, phone, job title, notes\n- deals: title, company, contact (optional), amount in cents, currency (EUR by default), stage, expected close date, outcome (won, lost, empty)\n- activities: type (call, email, meeting, note), subject, content, date, contact, deal\n- tasks: title, due date, done, contact, deal\n- The stages are a fixed list in the code: prospect, qualified, proposal, negotiation, closed.\n\nScreens:\n1. /pipeline: kanban, one column per stage, cards showing title, company and amount. Drag and drop saves the stage; headers show the number of deals and the total amount.\n2. /contacts and /companies: tables with search, then a record with linked deals, activity timeline and open tasks.\n3. /deals/[id]: edit fields inline, log an activity, mark won or lost.\n4. /today: tasks due today or overdue, and deals with no activity for 14 days, flagged “cooling down”.\n\nAlso: global search (cmd+K) with SQLite LIKE and no AI; full JSON export (/api/export); contact CSV import with column mapping before confirmation; a seed script (about 20 fictional contacts, 8 companies, 12 deals).\n\nOut of scope: sending or syncing emails, OAuth, multi-user, automations, reports beyond pipeline totals, mobile app, third-party APIs.\n\nREADME: installation in under five commands and a paragraph on backing up the SQLite file."
+  "prompt": "Build me a personal single-user CRM that runs locally. No accounts, no cloud, no telemetry.\n\nStack: Next.js (App Router), TypeScript, SQLite (better-sqlite3, file ./data/crm.db), Drizzle ORM, Tailwind with no component library. Starts with `npm run dev`.\n\nData model:\n- companies: name, domain, notes\n- contacts: company (optional), name, email, phone, job title, notes\n- deals: title, company, contact (optional), amount in cents, currency (EUR by default), stage, expected close date, outcome (won, lost, empty)\n- activities: type (call, email, meeting, note), subject, content, date, contact, deal\n- tasks: title, due date, done, contact, deal\n- The stages are a fixed list in the code: prospect, qualified, proposal, negotiation, closed.\n\nScreens:\n1. /pipeline: kanban, one column per stage, cards showing title, company and amount. Drag and drop saves the stage; headers show the number of deals and the total amount.\n2. /contacts and /companies: tables with search, then a record with linked deals, activity timeline and open tasks.\n3. /deals/[id]: edit fields inline, log an activity, mark won or lost.\n4. /today: tasks due today or overdue, and deals with no activity for 14 days, flagged “cooling down”.\n\nAlso: global search (cmd+K) with SQLite LIKE and no AI; full JSON export (/api/export); contact CSV import with column mapping before confirmation; a seed script (about 20 fictional contacts, 8 companies, 12 deals).\n\nOut of scope: sending or syncing emails, OAuth, multi-user, automations, reports beyond pipeline totals, mobile app, third-party APIs.\n\nREADME: installation in under five commands and a paragraph on backing up the SQLite file.",
+  "alternatives": [
+   "CRM with a free plan and paid modules.",
+   "Open-source CRM with custom objects and views; much narrower in scope than Salesforce.",
+   "Open-source CRM with an adaptable data model; much narrower in scope than Salesforce."
+  ]
  },
  "salto-ks": {
   "description": "Cloud access-control platform to remotely manage access to a venue's doors and spaces.",
@@ -2592,7 +2673,10 @@
    "Visibility data in AI answers.",
    "Reports, integrations and data freshness."
   ],
-  "prompt": "Build me a rank and technical health tracker for the sites I own. It covers the part of Semrush that you can collect yourself.\n\nStack: a Node CLI run nightly by cron, better-sqlite3 for history, a static HTML report regenerated on each run.\n\nTo do:\n- Track 20 to 50 keywords through a search results API (Serper or DataForSEO, key in .env): position per keyword and per day, with small evolution charts in the report.\n- Fetch clicks, impressions and average position per query from the Google Search Console API, for my own sites (OAuth credentials in .env).\n- A technical crawl of my site with crawlee: broken links, missing titles and descriptions, redirect chains, slow pages, in a table in the report.\n- A weekly email via Resend (key in .env), sent only if something moved: change of more than 3 places or new 404 errors.\n- No accounts, no telemetry, everything in a SQLite file.\n\nOut of scope: keyword gaps with competitors, backlinks and traffic estimates for sites that do not belong to me. No scraping or estimating of third-party data.\n\nREADME: the cheapest API plan for daily checks, the Search Console OAuth steps, and a reminder that Semrush's advantage is years of data that a solo tool cannot gather."
+  "prompt": "Build me a rank and technical health tracker for the sites I own. It covers the part of Semrush that you can collect yourself.\n\nStack: a Node CLI run nightly by cron, better-sqlite3 for history, a static HTML report regenerated on each run.\n\nTo do:\n- Track 20 to 50 keywords through a search results API (Serper or DataForSEO, key in .env): position per keyword and per day, with small evolution charts in the report.\n- Fetch clicks, impressions and average position per query from the Google Search Console API, for my own sites (OAuth credentials in .env).\n- A technical crawl of my site with crawlee: broken links, missing titles and descriptions, redirect chains, slow pages, in a table in the report.\n- A weekly email via Resend (key in .env), sent only if something moved: change of more than 3 places or new 404 errors.\n- No accounts, no telemetry, everything in a SQLite file.\n\nOut of scope: keyword gaps with competitors, backlinks and traffic estimates for sites that do not belong to me. No scraping or estimating of third-party data.\n\nREADME: the cheapest API plan for daily checks, the Search Console OAuth steps, and a reminder that Semrush's advantage is years of data that a solo tool cannot gather.",
+  "alternatives": [
+   "SEO platform: backlinks, keywords and competitor analysis."
+  ]
  },
  "sendcloud": {
   "description": "European shipping platform for online shops: label creation, tracking and returns, with more than 170 carriers including Colissimo and Mondial Relay according to the vendor.",
@@ -2602,6 +2686,9 @@
    "Connections to more than 170 carriers claimed by the vendor",
    "Parcel tracking and automated returns",
    "Integrations with online shops"
+  ],
+  "alternatives": [
+   "Carrier comparison and parcel shipping for online shops."
   ]
  },
  "sentry": {
@@ -2663,6 +2750,9 @@
    "Instant transfers and cash deposits",
    "Built-in electronic invoicing",
    "Automated accounting linked to payments"
+  ],
+  "alternatives": [
+   "Online business account with management tools."
   ]
  },
  "shopify": {
@@ -2785,7 +2875,11 @@
   "prix": {
    "fr": "sur devis",
    "en": "on request"
-  }
+  },
+  "alternatives": [
+   "Supplier invoice management and payment.",
+   "Online business account with management tools."
+  ]
  },
  "square": {
   "description": "Till and ordering solution for restaurants and bars, linked to payments and online sales.",
@@ -2848,7 +2942,12 @@
   "prix": {
    "fr": "sans abonnement : 1,5 % + 0,25 € par paiement (cartes standard de l’Espace économique européen)",
    "en": "no subscription: 1.5% + €0.25 per payment (standard EEA cards)"
-  }
+  },
+  "alternatives": [
+   "Online and in-store payments for merchants.",
+   "French provider of online and in-store payments.",
+   "Online payments and digital wallet."
+  ]
  },
  "stuart": {
   "description": "On-demand delivery platform connecting shops to a courier network, with express or scheduled deliveries and real-time tracking. The site announces Stuart's acquisition by Quiver (read on 29 November 2026).",
@@ -2919,6 +3018,9 @@
    "The network of merchants that accept the card",
    "The mobile app and budget tracking",
    "Administrative management on the employer side"
+  ],
+  "alternatives": [
+   "Meal vouchers (Ticket Restaurant) and employee benefits."
   ]
  },
  "systeme-io": {
@@ -3059,6 +3161,10 @@
    "The NF525 certification of the till (claimed by the vendor on its site)",
    "Connections to delivery platforms and accounting",
    "The app on phone, tablet and computer, synced in real time"
+  ],
+  "alternatives": [
+   "Point of sale on iPad or iPhone for food shops and restaurants.",
+   "Point-of-sale and management software for restaurants and bars."
   ]
  },
  "tiller": {
@@ -3397,7 +3503,11 @@
    "The option to order professional translations.",
    "Integrations with publishing tools."
   ],
-  "prompt": "Build me a translation system for a small static site, to replace Weglot.\n\nStack: Next.js, TypeScript, PostgreSQL with Drizzle, an optional machine translation API.\n\nTo do:\n- Projects, languages, keys, namespaces, descriptions, screenshots, translations and review statuses.\n- JSON, YAML, PO and XLIFF import and export, preserving variables and plural forms.\n- Generation of localised routes (/fr/, /en/…) at deployment, with hreflang tags and a sitemap per language.\n- Glossary, filter for missing strings, translation memory, comments, reviewers.\n- Machine translation only applies to the strings I select, with provider, cost and source text visible before approval.\n- Pull and push endpoints by token for CI, immutable change log, backups.\n- Local launch in one command, secrets in .env, no telemetry, tests, README.\n\nOut of scope: translator marketplace, website translation proxy, enterprise integrations."
+  "prompt": "Build me a translation system for a small static site, to replace Weglot.\n\nStack: Next.js, TypeScript, PostgreSQL with Drizzle, an optional machine translation API.\n\nTo do:\n- Projects, languages, keys, namespaces, descriptions, screenshots, translations and review statuses.\n- JSON, YAML, PO and XLIFF import and export, preserving variables and plural forms.\n- Generation of localised routes (/fr/, /en/…) at deployment, with hreflang tags and a sitemap per language.\n- Glossary, filter for missing strings, translation memory, comments, reviewers.\n- Machine translation only applies to the strings I select, with provider, cost and source text visible before approval.\n- Pull and push endpoints by token for CI, immutable change log, backups.\n- Local launch in one command, secrets in .env, no telemetry, tests, README.\n\nOut of scope: translator marketplace, website translation proxy, enterprise integrations.",
+  "alternatives": [
+   "Free WordPress plugin for several languages; you write the translations yourself.",
+   "WordPress plugin for visual translation, with a free version."
+  ]
  },
  "wix": {
   "description": "Website builder with templates, AI tools, online shop, bookings and apps.",
@@ -3699,6 +3809,10 @@
    "Handling of bounces and complaints",
    "Sending infrastructure at scale",
    "Webhooks and delivery tracking"
+  ],
+  "alternatives": [
+   "Self-hosted email delivery platform (MIT); you handle server reputation and deliverability yourself.",
+   "Transactional email by API, with a limited free plan."
   ]
  },
  "cursor": {
@@ -3709,6 +3823,10 @@
    "Agents that edit several files",
    "Deep integration in the editor",
    "AI-assisted code review"
+  ],
+  "alternatives": [
+   "Open-source coding agent for the editor or the command line; the AI model is paid separately.",
+   "Fast code editor with public source code, AI features and collaboration."
   ]
  },
  "algolia": {
@@ -3760,7 +3878,10 @@
   "prix": {
    "fr": "gratuit (plans payants à partir de 18,25 €/mois, facturés à l’année, converti de 20 $, cours du 27 nov. 2026)",
    "en": "free (paid plans from €18.25/month, billed annually, converted from $20, rate of Nov 27, 2026)"
-  }
+  },
+  "alternatives": [
+   "Content delivery network, storage and DNS, usage-based."
+  ]
  },
  "tailscale": {
   "description": "Mesh virtual private network built on WireGuard: connects your devices and servers without complex network configuration. Free Personal plan up to 6 users; Standard at $8 per user per month.",
@@ -3810,7 +3931,11 @@
   "prix": {
    "fr": "gratuit (VPN Plus à 9,99 €/mois au tarif de base, moins cher avec engagement)",
    "en": "free (VPN Plus at a base rate of €9.99/month, cheaper with a commitment)"
-  }
+  },
+  "alternatives": [
+   "Open-source VPN protocol and software to run your own server; not a turnkey privacy service.",
+   "Paid VPN service focused on privacy."
+  ]
  },
  "plausible": {
   "description": "Lightweight, cookie-free audience measurement, hosted in the European Union; open code and self-hostable. From $9 a month for 10,000 pageviews, 30-day trial.",
@@ -3840,7 +3965,11 @@
   "prix": {
    "fr": "gratuit dans la limite de quotas mensuels, puis facturation à l’usage",
    "en": "free within monthly quotas, then usage-based billing"
-  }
+  },
+  "alternatives": [
+   "Product analytics: events, funnels and retention.",
+   "Lightweight cookie-free web analytics (AGPL), self-hostable version."
+  ]
  },
  "kit": {
   "description": "Email platform for creators: sign-up pages, newsletters, sequences, digital product sales and paid subscriptions. Free plan up to 10,000 subscribers; Creator at $33 a month.",
@@ -3935,7 +4064,11 @@
   "prix": {
    "fr": "5 % + 0,50 $ par vente (fin du service annoncée au 31 mars 2027)",
    "en": "5% + $0.50 per sale (service shutdown announced for March 31, 2027)"
-  }
+  },
+  "alternatives": [
+   "Sales of digital products; the platform acts as merchant of record.",
+   "Billing and digital product sales platform (Apache-2.0 code), also a merchant of record in its hosted version, at a lower commission."
+  ]
  },
  "freebe": {
   "description": "Simplified invoicing and accounting for French freelancers: unlimited quotes and invoices, bank synchronization, time tracking, URSSAF (social contribution) declarations and online payment through Stripe. Every feature is included in the single subscription.",
@@ -4010,7 +4143,9 @@
    "Delivery quality and compliance of messages",
    "Numbers, WhatsApp and calls behind a single API"
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Open-source SMS gateway to self-host; you still need a carrier or wholesaler contract."
+  ],
   "prix": {
    "fr": "facturation à l’usage (SMS à partir de 0,0083 $ par message)",
    "en": "usage-based (SMS from $0.0083 per message)"
@@ -4083,7 +4218,10 @@
    "Transfers and wallet between individuals",
    "Conversion in many currencies"
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Online card payments, subscriptions and invoicing.",
+   "Online and in-store payments for merchants."
+  ],
   "prix": {
    "fr": "sans abonnement : 2,90 % + 0,35 € par transaction commerciale nationale",
    "en": "no subscription: 2.90% + €0.35 per domestic commercial transaction"
@@ -4098,7 +4236,10 @@
    "DNS, SSL certificates and email in one place",
    "A French provider with a long track record"
   ],
-  "alternatives": [],
+  "alternatives": [
+   "French host: servers, storage and domain names.",
+   "Swiss host: web, domain names, email and cloud."
+  ],
   "prix": {
    "fr": "selon le service (serveurs VPS à partir de 6 € TTC/mois)",
    "en": "depends on the service (VPS from €6/month incl. VAT)"
@@ -4169,7 +4310,10 @@
    "A free domain for the first year",
    "Weekly backups included"
   ],
-  "alternatives": []
+  "alternatives": [
+   "French host: servers, storage and domain names.",
+   "Swiss host: web, domain names, email and cloud."
+  ]
  },
  "bitly": {
   "description": "Link shortener and QR code generator with click analytics. Free plan limited to 5 links a month; the Core plan costs $10 a month (annual billing only) for 100 links, and a custom domain only comes with the Growth plan at $29 a month.",
@@ -4372,7 +4516,11 @@
    "Features for several properties and chains.",
    "Compatibility with teams and providers already trained on OPERA."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Online hotel management platform: PMS, bookings, payments.",
+   "Open, API-first hotel PMS.",
+   "Online hotel management: PMS, bookings, payments, distribution."
+  ],
   "prix": {
    "fr": "sur devis",
    "en": "on request"
@@ -4417,7 +4565,10 @@
    "Unified guest profiles.",
    "The assistant that answers guests across several channels."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Free Google profile to follow and answer Google reviews; does not gather other platforms.",
+   "Customer review collection and management."
+  ],
   "prompt": "Build a small tool to collect my guests' feedback after their stay and track their comments, replacing a review management platform.\n\nContext: an independent hotel; I send a link by email the day after departure.\n\nTo do:\n- A short web form: overall score out of 10, 4 criteria (welcome, cleanliness, room, breakfast), a free comment, detected language.\n- An automatic send of the link the day after departure from a CSV export of my departures, with an unsubscribe option.\n- A dashboard: 30-day rolling average, trend per criterion, comments sorted from lowest to highest score.\n- An email alert for any score below 6.\n- A CSV export of the answers.\n\nOut of scope: pulling reviews published on other sites, competitor benchmarking, automatic AI replies.\n\nStack: Python (Flask), SQLite. No made-up score or review: only real answers are shown. README: how to run, and a reminder not to filter negative reviews before publishing them.",
   "prix": {
    "fr": "à partir de 75 €/mois par établissement (facturé à l’année)",
@@ -4433,7 +4584,9 @@
    "Connectable temperature sensors.",
    "Reports ready for an inspection."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Temperature monitoring and hygiene records."
+  ],
   "prompt": "Build a small digital hygiene log for my kitchen, replacing HACCP tracking software.\n\nContext: a 40-seat restaurant; a cook enters the readings on a tablet.\n\nTo do:\n- Daily checklists that I define in a file (opening, closing, goods receipt, cleaning).\n- Temperature readings (fridges, freezers, hot dishes) with value, time, operator name and an alert threshold per appliance.\n- A visible alert when a temperature is out of range, with a mandatory «corrective action» field.\n- Optional photos for goods receipt (label, use-by date).\n- A time-stamped PDF export per day and per month, locked once the day is closed.\n\nOut of scope: writing the HACCP plan itself (to be done with a professional), automatic sensors.\n\nStack: offline-capable web app (PWA) with local storage and sync, SQLite on the server. README: backup, how long to keep the logs, and a reminder that the software does not replace the manager's responsibility."
  },
  "mitti": {
@@ -4445,7 +4598,9 @@
    "Access rights and single sign-on (SSO).",
    "The built-in AI features."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Food safety software: guided HACCP plan and monitoring tasks."
+  ],
   "prompt": "Build a checklist app for phones for my property, replacing an inspection tool.\n\nContext: a hotel-restaurant; the head waiter and the housekeeper fill in inspections at opening and closing.\n\nTo do:\n- Checklist templates (checkboxes, numeric answers, text field, photo) that I create in a modeles.json file.\n- Filling in on a phone, including offline, with sync on reconnection.\n- An issue report attached to a line of the checklist, with an owner and a due date.\n- A dashboard: completed checklists, open issues, compliance rate per week.\n- A time-stamped PDF export of an inspection.\n\nOut of scope: ready-made template library, multi-site analytics, integrations.\n\nStack: PWA, SQLite. README: how to run, backup and how long to keep the inspections."
  },
  "wifirst": {
@@ -4471,7 +4626,9 @@
    "The contract, pay and social filings.",
    "Fast replacement when someone is absent."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Platform matching venues with freelance professionals for shifts."
+  ],
   "prix": {
    "fr": "publication d’une mission gratuite ; tarifs non publiés pour le reste",
    "en": "posting a shift is free; other pricing not published"
@@ -4485,7 +4642,10 @@
    "Payment terminals and Tap to Pay.",
    "Transaction monitoring and reconciliation."
   ],
-  "alternatives": []
+  "alternatives": [
+   "Online and in-store payments for merchants.",
+   "Online card payments, subscriptions and invoicing."
+  ]
  },
  "mypos": {
   "description": "Payment terminals and collection services for businesses: myPOS Go 2, Flex, Ultra (Android with printer), Glass (Tap to Pay on a smartphone) and Sigma (kiosks). Payment and e-money services are provided by myPOS Ltd, an e-money institution licensed in Ireland and regulated by the Central Bank of Ireland. Pay-as-you-go or monthly plan; pricing is on a dedicated page, not recorded.",
@@ -4495,7 +4655,11 @@
    "Card acceptance by a regulated institution.",
    "Tap to Pay on a smartphone."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Point of sale and mobile card reader for cafés and restaurants.",
+   "Point of sale and ordering for restaurants and bars, linked to payments.",
+   "Card terminal payments and tracking."
+  ],
   "prix": {
    "fr": "gratuit (formules à 19 € et 39 €/mois), commissions par transaction en plus",
    "en": "free (plans at €19 and €39/month), per-transaction fees extra"
@@ -4509,7 +4673,10 @@
    "Automatic entry of orders sent by voice, text or photo.",
    "Supplier catalogues kept up to date."
   ],
-  "alternatives": []
+  "alternatives": [
+   "Trade marketplace for fresh produce from Rungis wholesalers.",
+   "Marketplace selling direct from producers to buyers."
+  ]
  },
  "attio": {
   "description": "Customisable CRM for sales teams and young companies: contacts, companies and deals, email and calendar sync, automatic record enrichment, reports. Free plan (up to 3 users, 200 emails a month), Plus at €31 per user per month billed annually (€39 monthly), Pro at €74 billed annually. Euro prices read from the pricing page.",
@@ -4689,7 +4856,10 @@
    "Hosting in France and Europe.",
    "Support and operation of the infrastructure."
   ],
-  "alternatives": []
+  "alternatives": [
+   "French host: servers, storage and domain names.",
+   "Virtual servers, managed databases and storage."
+  ]
  },
  "infomaniak": {
   "description": "Swiss host: web hosting, domain names, professional email and cloud services. Each service has its own pricing.",
@@ -4700,7 +4870,10 @@
    "Domain names and their management.",
    "Support and operations."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "French host: servers, storage and domain names.",
+   "Domain registrar and host."
+  ],
   "prix": {
    "fr": "kSuite Pro à partir de 1,58 €/mois par utilisateur ; autres services au tarif de chaque offre",
    "en": "kSuite Pro from €1.58/month per user; other services priced separately"
@@ -4730,7 +4903,9 @@
    "Synchronisation with accounting.",
    "Payment cards and budget tracking."
   ],
-  "alternatives": []
+  "alternatives": [
+   "Business spend management: cards, expenses, supplier invoices."
+  ]
  },
  "mailmeteor": {
   "description": "Mail merge in Gmail and Google Sheets: personalised emails sent from your own Gmail account, scheduling and open tracking. Free plan (500 emails a month, 50 a day); Starter at $5.99 per user per month (5,000 a month, 250 a day), Premium at $17.99 (30,000 a month), Professional at $35.99. Prices shown in dollars by default.",
@@ -4755,7 +4930,11 @@
    "Online ordering, kitchen display and reports already linked together.",
    "The ecosystem of integrations and partner apps."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Cloud point of sale and management for restaurants and hotels.",
+   "Cloud point of sale for restaurants, with kitchen display and click & collect.",
+   "Point-of-sale and management software for restaurants and bars."
+  ],
   "prix": {
    "fr": "gratuit (plans payants à partir de 62,97 €/mois, tarifs américains, converti de 69 $, cours du 27 nov. 2026)",
    "en": "free (paid plans from €62.97/month, US pricing, converted from $69, rate of Nov 27, 2026)"
@@ -4770,7 +4949,10 @@
    "The app marketplace and integrations.",
    "Hardware support and maintenance."
   ],
-  "alternatives": []
+  "alternatives": [
+   "Point of sale and mobile card reader for cafés and restaurants.",
+   "Point of sale and ordering for restaurants and bars, linked to payments."
+  ]
  },
  "epos-now": {
   "description": "British vendor of tills and management software for restaurants, cafés and shops: hardware, stock management and integrated payments. Prices differ by country and are not detailed on the home page (third-party comparison sites quote about £58 per month per licence in the United Kingdom, a figure the vendor has not confirmed). No confirmed French offer.",
@@ -4781,7 +4963,10 @@
    "Tax certification of the till (NF525 in France).",
    "Stock management tied to sales."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Point of sale and ordering for restaurants and bars, linked to payments.",
+   "Cloud point of sale and management for restaurants and hotels."
+  ],
   "prix": {
    "fr": "sur devis",
    "en": "on request"
@@ -4842,7 +5027,9 @@
    "Vendor support for installation and migration (on quote).",
    "Extensions maintained by the community."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Hosted online ordering for restaurants, with a free plan."
+  ],
   "prompt": "Build a small online ordering site for my restaurant, replacing a commission-based ordering platform.\n\nContext: a 40-seat restaurant, takeaway only, 30 orders a day.\n\nTo do:\n- The menu in a database (categories, dishes, options such as doneness and sides, VAT-inclusive prices, availability).\n- A cart and a 3-step checkout: pickup slot, contact details, payment.\n- Payment through Stripe Checkout (keys in .env) with confirmation by webhook, and a confirmation email to the customer.\n- A back-office: today's orders with status changes (received, preparing, ready), preparation time, a sound alert when an order arrives.\n- Slots capped per time window so the kitchen is not overloaded.\n- The mandatory pages: legal notice, terms of sale, allergens, privacy policy.\n\nOut of scope: courier delivery, loyalty, mobile app.\n\nStack: Next.js, PostgreSQL. README: how to run, backup, updating dependencies, and a reminder that card payment stays with Stripe."
  },
  "sirvoy": {
@@ -5044,7 +5231,9 @@
    "Translations and AI menu analysis.",
    "Multi-site and diet management (Patients and Seniors plans)."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Menu templates to customise on the free plan; no allergen management or dish database."
+  ],
   "prompt": "Build a menu generator for my restaurant, replacing a menu design software.\n\nContext: a restaurant with a 25-dish menu that changes every week, in French and English.\n\nTo do:\n- A dish database with name, description, VAT-inclusive price, category, ingredients and allergens (the 14 regulatory ones) deduced from the ingredients.\n- A phone-friendly web menu with an allergen filter, reachable through a QR code.\n- A printable A4 version laid out by category with allergen icons.\n- A French and English translation entered by me, never machine-translated for allergens.\n- A «sold out» status and a history of published menus.\n\nOut of scope: AI dish ideas, nutrition values, multi-site.\n\nStack: Next.js, SQLite. README: how to run, backup, and a reminder that allergens must be rechecked each time a recipe changes.",
   "prix": {
    "fr": "à partir de 15 €/mois",
@@ -5060,7 +5249,10 @@
    "Cloud hosting and the vendor's support.",
    "The built-in restaurant till and front desk interface."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Open-source room and booking management software to self-host.",
+   "Open-source booking management for small accommodation providers."
+  ],
   "prompt": "Build a small management system for a residence of 10 apartments, replacing an open-source hotel software.\n\nContext: apartments rented by the night, a housekeeping team of 2, direct bookings.\n\nTo do:\n- Units with capacity, rates by season, amenities and photos.\n- A visual calendar with booking and date blocking, and conflict detection.\n- A booking request page on my site and a confirmation email.\n- A housekeeping schedule generated at each departure, with a per-apartment checklist on a phone and a «ready» status.\n- A PDF invoice with tourist tax calculated.\n\nOut of scope: channel manager, online payment, restaurant.\n\nStack: web app, PostgreSQL. README: how to run, backup, tourist tax, declaration of foreign travellers."
  },
  "resos": {
@@ -5086,7 +5278,10 @@
    "Real-time labour cost tracking (Premium and Business).",
    "The built-in team messaging."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Schedules, time clock and availability for restaurant and hotel teams.",
+   "Staff scheduling and time management for restaurants."
+  ],
   "prompt": "Build a team scheduling tool for my restaurant, replacing a scheduling app.\n\nContext: 14 employees (floor, kitchen, dishwashing), weekly schedules, 2 services a day.\n\nTo do:\n- Employees with role, contract, contractual hours and recurring unavailability.\n- A weekly grid per day and role, with drag-and-drop and copy of the previous week.\n- A count of hours per employee with an alert if the total exceeds the contract or if the rest between two services is under 11 hours.\n- A shift-swap board between employees, approved by the manager.\n- Publication of the schedule with email notification and a personal view on a phone.\n- A CSV export to prepare payroll.\n\nOut of scope: mobile time clock, legal payroll calculation.\n\nStack: web app, PostgreSQL. README: how to run, backup, and a reminder that the legal working-time count and collective agreements must be checked with your accountant."
  },
  "tandoor-recipes": {
@@ -5112,7 +5307,10 @@
    "The integrations between scheduling, stock and purchasing already built.",
    "Support and training for groups."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Scheduling, time tracking and team messaging for hospitality.",
+   "Staff scheduling and time management for restaurants."
+  ],
   "prix": {
    "fr": "tarif non publié",
    "en": "pricing not published"
@@ -5142,7 +5340,10 @@
    "The API, Zapier and webhooks.",
    "Support and the managed cloud."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Reusable document templates, several recipients, signing links, reminders and audit logs; installable with a single Docker command.",
+   "Signature request product with templates, sequential signing and audit trails, hostable with Docker."
+  ],
   "prompt": "Build a small tool for signing agreements for my business, replacing an e-signature subscription.\n\nContext: a freelancer who has 20 quotes and approvals a month signed by clients.\n\nTo do:\n- Uploading a PDF and defining the signature and date zones.\n- Sending a unique link by email to the signer, who draws or types their signature on their phone.\n- An audit log per document: dates, IP addresses, signer's email, file fingerprint.\n- A sealed final PDF with the signatures and a completion certificate page.\n- A table of documents (sent, opened, signed, declined) and an automatic reminder at D+3.\n\nOut of scope: advanced or qualified signature under eIDAS, identity verification.\n\nStack: web app, SQLite. README: how to run, backup, and a reminder that this tool produces a simple signature: for a contract that requires an advanced or qualified signature, you need a trust service provider."
  },
  "freescout": {
@@ -5197,7 +5398,10 @@
    "Row and column permissions and SSO (Pro plan).",
    "Support and the managed cloud."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "Open-source data exploration and dashboards to self-host.",
+   "Open-source SQL queries and dashboards."
+  ],
   "prompt": "Build a small management dashboard for my business, replacing a data analysis tool.\n\nContext: a restaurant whose till exports a CSV file of sales every night (date, time, item, quantity, amount, payment method).\n\nTo do:\n- An automatic import of the CSV every morning into a SQLite database.\n- A single page with: revenue for the day and the week compared with the same week a month earlier, sales by service (lunch, dinner), top 10 items, average basket, payment breakdown.\n- Filters by period and by item category.\n- A CSV export of each table.\n- A consistency check on import (duplicates, lines with no amount) with an email alert.\n\nOut of scope: user-built queries, several data sources, row-level permissions.\n\nStack: Python for the import, a simple web page, SQLite. README: how to run, daily scheduling, backup."
  },
  "node-red": {
@@ -5209,7 +5413,10 @@
    "Ready deployments for Raspberry Pi, Docker and the cloud.",
    "The community and foundation that maintain the project."
   ],
-  "alternatives": [],
+  "alternatives": [
+   "The most complete substitute, free to self-host under the Sustainable Use licence (source available, not a free licence).",
+   "MIT-licensed community edition, self-hostable with Docker, with no task counter."
+  ],
   "prompt": "Build a small automation script for my business, replacing a visual flow tool.\n\nContext: a hotel; I want (1) to be notified by email when a quote request arrives through the site form, (2) to file the reservations file exported by the software into a dated folder each morning, (3) to receive the number of requests received each week.\n\nTo do:\n- A small service that receives the form by webhook, stores the request in SQLite and sends a summary email.\n- A scheduled task that moves the export file to a \"YYYY-MM-DD\" folder and checks it is not empty.\n- A weekly summary sent by email.\n- A log of each run with a success or error code, and an email alert on error.\n\nOut of scope: visual editor, connectors to other services.\n\nStack: Python or Node.js, SQLite, system scheduled tasks. Credentials in .env, never in the repository. README: how to run, scheduling, backup."
  },
  "openproject": {

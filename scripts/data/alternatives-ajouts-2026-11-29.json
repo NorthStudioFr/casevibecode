@@ -1,0 +1,1247 @@
+{
+ "choco": [
+  [
+   {
+    "nom": "RungisMarket",
+    "url": "https://rungismarket.com",
+    "type": "concurrent",
+    "description": "Place de marché professionnelle de produits frais issus de grossistes de Rungis."
+   },
+   "Trade marketplace for fresh produce from Rungis wholesalers."
+  ],
+  [
+   {
+    "nom": "Pourdebon",
+    "url": "https://pourdebon.com",
+    "type": "concurrent",
+    "description": "Place de marché de vente directe entre producteurs et acheteurs."
+   },
+   "Marketplace selling direct from producers to buyers."
+  ]
+ ],
+ "rungismarket": [
+  [
+   {
+    "nom": "Pourdebon",
+    "url": "https://pourdebon.com",
+    "type": "concurrent",
+    "description": "Place de marché de vente directe entre producteurs et acheteurs."
+   },
+   "Marketplace selling direct from producers to buyers."
+  ],
+  [
+   {
+    "nom": "Choco",
+    "url": "https://choco.com",
+    "type": "concurrent",
+    "description": "Plateforme de prise de commandes entre restaurants et distributeurs alimentaires."
+   },
+   "Ordering platform between restaurants and food distributors."
+  ]
+ ],
+ "extracadabra": [
+  [
+   {
+    "nom": "Brigad",
+    "url": "https://brigad.co",
+    "type": "concurrent",
+    "description": "Plateforme de mise en relation entre établissements et professionnels indépendants pour des missions."
+   },
+   "Platform matching venues with freelance professionals for shifts."
+  ]
+ ],
+ "brigad": [
+  [
+   {
+    "nom": "Extracadabra",
+    "url": "https://extracadabra.com",
+    "type": "concurrent",
+    "description": "Plateforme française de mise en relation entre établissements et extras."
+   },
+   "French platform matching venues with temporary staff."
+  ]
+ ],
+ "fourth": [
+  [
+   {
+    "nom": "Planday",
+    "url": "https://planday.com",
+    "type": "concurrent",
+    "description": "Plannings, suivi du temps et communication d’équipe pour l’hôtellerie-restauration."
+   },
+   "Scheduling, time tracking and team messaging for hospitality."
+  ],
+  [
+   {
+    "nom": "Skello",
+    "url": "https://skello.io",
+    "type": "concurrent",
+    "description": "Plannings et gestion des temps pour la restauration."
+   },
+   "Staff scheduling and time management for restaurants."
+  ]
+ ],
+ "sling": [
+  [
+   {
+    "nom": "Agendrix",
+    "url": "https://agendrix.com",
+    "type": "concurrent",
+    "description": "Plannings, pointage et disponibilités pour les équipes de restaurants et d’hôtels."
+   },
+   "Schedules, time clock and availability for restaurant and hotel teams."
+  ],
+  [
+   {
+    "nom": "Skello",
+    "url": "https://skello.io",
+    "type": "concurrent",
+    "description": "Plannings et gestion des temps pour la restauration."
+   },
+   "Staff scheduling and time management for restaurants."
+  ]
+ ],
+ "menutech": [
+  [
+   {
+    "nom": "Canva (offre gratuite)",
+    "url": "https://www.canva.com",
+    "type": "gratuit",
+    "description": "Modèles de menus à personnaliser dans l’offre gratuite ; ni gestion des allergènes ni base de plats."
+   },
+   "Menu templates to customise on the free plan; no allergen management or dish database."
+  ]
+ ],
+ "trustyou": [
+  [
+   {
+    "description": "Fiche Google gratuite pour suivre et répondre aux avis Google ; ne regroupe pas les autres plateformes.",
+    "nom": "Google Business Profile",
+    "type": "gratuit",
+    "url": "https://business.google.com/fr/business-profile/"
+   },
+   "Free Google profile to follow and answer Google reviews; does not gather other platforms."
+  ],
+  [
+   {
+    "description": "Collecte et gestion des avis clients.",
+    "nom": "Guest Suite",
+    "type": "plus-petit",
+    "url": "https://www.guest-suite.com/"
+   },
+   "Customer review collection and management."
+  ]
+ ],
+ "chr365": [
+  [
+   {
+    "nom": "Thaïs-Soft",
+    "url": "https://thais-pms.com",
+    "type": "concurrent",
+    "description": "Logiciel français de gestion hôtelière en ligne, avec caisse."
+   },
+   "French online hotel management software, with point of sale."
+  ],
+  [
+   {
+    "nom": "Medialog",
+    "url": "https://medialog.fr",
+    "type": "concurrent",
+    "description": "PMS et caisse pour l’hôtellerie indépendante française, en cloud ou en local."
+   },
+   "PMS and point of sale for independent French hotels, cloud or on-premise."
+  ]
+ ],
+ "clover": [
+  [
+   {
+    "nom": "SumUp",
+    "url": "https://sumup.com",
+    "type": "concurrent",
+    "description": "Système de caisse et terminal de paiement mobile pour cafés et restaurants."
+   },
+   "Point of sale and mobile card reader for cafés and restaurants."
+  ],
+  [
+   {
+    "nom": "Square pour restaurants",
+    "url": "https://squareup.com",
+    "type": "concurrent",
+    "description": "Caisse et commande pour restaurants et bars, reliées aux paiements."
+   },
+   "Point of sale and ordering for restaurants and bars, linked to payments."
+  ]
+ ],
+ "epos-now": [
+  [
+   {
+    "nom": "Square pour restaurants",
+    "url": "https://squareup.com",
+    "type": "concurrent",
+    "description": "Caisse et commande pour restaurants et bars, reliées aux paiements."
+   },
+   "Point of sale and ordering for restaurants and bars, linked to payments."
+  ],
+  [
+   {
+    "nom": "Lightspeed Restaurant",
+    "url": "https://lightspeedhq.com",
+    "type": "concurrent",
+    "description": "Caisse et gestion cloud pour restaurants et hôtels."
+   },
+   "Cloud point of sale and management for restaurants and hotels."
+  ]
+ ],
+ "tilby": [
+  [
+   {
+    "nom": "Tactill",
+    "url": "https://tactill.com",
+    "type": "concurrent",
+    "description": "Caisse sur iPad ou iPhone pour commerces de bouche et restaurants."
+   },
+   "Point of sale on iPad or iPhone for food shops and restaurants."
+  ],
+  [
+   {
+    "nom": "L'Addition",
+    "url": "https://laddition.com",
+    "type": "concurrent",
+    "description": "Logiciel de caisse et de gestion pour restaurants et bars."
+   },
+   "Point-of-sale and management software for restaurants and bars."
+  ]
+ ],
+ "toast": [
+  [
+   {
+    "nom": "Lightspeed Restaurant",
+    "url": "https://lightspeedhq.com",
+    "type": "concurrent",
+    "description": "Caisse et gestion cloud pour restaurants et hôtels."
+   },
+   "Cloud point of sale and management for restaurants and hotels."
+  ],
+  [
+   {
+    "nom": "Zelty",
+    "url": "https://zelty.fr",
+    "type": "concurrent",
+    "description": "Caisse et gestion cloud pour restaurants, avec écran cuisine et click & collect."
+   },
+   "Cloud point of sale for restaurants, with kitchen display and click & collect."
+  ],
+  [
+   {
+    "nom": "L'Addition",
+    "url": "https://laddition.com",
+    "type": "concurrent",
+    "description": "Logiciel de caisse et de gestion pour restaurants et bars."
+   },
+   "Point-of-sale and management software for restaurants and bars."
+  ]
+ ],
+ "tastyigniter": [
+  [
+   {
+    "description": "Commande en ligne pour restaurateurs, hébergée, avec une formule gratuite.",
+    "nom": "OrdraFood",
+    "type": "gratuit",
+    "url": "https://www.ordrafood.fr/"
+   },
+   "Hosted online ordering for restaurants, with a free plan."
+  ]
+ ],
+ "eventsoft": [
+  [
+   {
+    "nom": "Booking Shake",
+    "url": "https://bookingshake.com",
+    "type": "concurrent",
+    "description": "Logiciel français de gestion des groupes et événements : demandes, devis, factures, plannings."
+   },
+   "French software for group and event management: enquiries, quotes, invoices, schedules."
+  ]
+ ],
+ "booking-com-extranet": [
+  [
+   {
+    "nom": "Expedia Partner Central",
+    "url": "https://expediapartnercentral.com",
+    "type": "concurrent",
+    "description": "Extranet de l’agence en ligne Expedia et Hotels.com."
+   },
+   "Extranet of the Expedia and Hotels.com online travel agency."
+  ],
+  [
+   {
+    "nom": "Reservit",
+    "url": "https://reservit.com",
+    "type": "concurrent",
+    "description": "Moteur de réservation directe et distribution multicanale pour hôtels."
+   },
+   "Direct booking engine and multichannel distribution for hotels."
+  ]
+ ],
+ "expedia-partner-central": [
+  [
+   {
+    "nom": "Booking.com (extranet)",
+    "url": "https://booking.com",
+    "type": "concurrent",
+    "description": "Extranet de l’agence en ligne Booking.com."
+   },
+   "Extranet of the Booking.com online travel agency."
+  ],
+  [
+   {
+    "nom": "Reservit",
+    "url": "https://reservit.com",
+    "type": "concurrent",
+    "description": "Moteur de réservation directe et distribution multicanale pour hôtels."
+   },
+   "Direct booking engine and multichannel distribution for hotels."
+  ]
+ ],
+ "oracle-opera-cloud": [
+  [
+   {
+    "nom": "Mews",
+    "url": "https://mews.com",
+    "type": "concurrent",
+    "description": "Plateforme de gestion hôtelière en ligne : PMS, réservations, paiements."
+   },
+   "Online hotel management platform: PMS, bookings, payments."
+  ],
+  [
+   {
+    "nom": "Apaleo",
+    "url": "https://apaleo.com",
+    "type": "concurrent",
+    "description": "PMS hôtelier ouvert, conçu autour d’API."
+   },
+   "Open, API-first hotel PMS."
+  ],
+  [
+   {
+    "nom": "Cloudbeds",
+    "url": "https://cloudbeds.com",
+    "type": "concurrent",
+    "description": "Gestion hôtelière en ligne : PMS, réservations, paiements, distribution."
+   },
+   "Online hotel management: PMS, bookings, payments, distribution."
+  ]
+ ],
+ "qloapps": [
+  [
+   {
+    "description": "Logiciel libre de gestion de chambres et de réservations, à héberger soi-même.",
+    "nom": "HotelDruid",
+    "type": "open-source",
+    "url": "https://www.hoteldruid.com/"
+   },
+   "Open-source room and booking management software to self-host."
+  ],
+  [
+   {
+    "depot": "https://github.com/developeregrem/fewohbee",
+    "derniereVersion": {
+     "date": "2026-11-15",
+     "version": "v4.14.0"
+    },
+    "description": "Logiciel libre de gestion des réservations pour petits hébergements.",
+    "etoiles": {
+     "nombre": 65,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "GPL-3.0",
+    "nom": "FewohBee",
+    "type": "open-source",
+    "url": "https://github.com/developeregrem/fewohbee"
+   },
+   "Open-source booking management for small accommodation providers."
+  ]
+ ],
+ "fooddocs": [
+  [
+   {
+    "description": "Suivi des températures et registres d’hygiène.",
+    "nom": "Frigolog",
+    "type": "plus-petit",
+    "url": "https://frigolog.fr/"
+   },
+   "Temperature monitoring and hygiene records."
+  ]
+ ],
+ "mitti": [
+  [
+   {
+    "nom": "FoodDocs",
+    "url": "https://fooddocs.com",
+    "type": "concurrent",
+    "description": "Logiciel de sécurité alimentaire : plan HACCP guidé et tâches de suivi."
+   },
+   "Food safety software: guided HACCP plan and monitoring tasks."
+  ]
+ ],
+ "deliveroo-restaurant-hub": [
+  [
+   {
+    "nom": "Uber Eats Manager",
+    "url": "https://ubereats.com",
+    "type": "concurrent",
+    "description": "Plateforme de livraison de repas et son interface restaurateur."
+   },
+   "Meal delivery platform and its restaurant back office."
+  ],
+  [
+   {
+    "description": "Commande en ligne directe pour restaurateurs, sans passer par une place de marché.",
+    "nom": "OrdraFood",
+    "type": "gratuit",
+    "url": "https://www.ordrafood.fr/"
+   },
+   "Direct online ordering for restaurants, without a marketplace."
+  ]
+ ],
+ "just-eat-pro": [
+  [
+   {
+    "nom": "Uber Eats Manager",
+    "url": "https://ubereats.com",
+    "type": "concurrent",
+    "description": "Plateforme de livraison de repas et son interface restaurateur."
+   },
+   "Meal delivery platform and its restaurant back office."
+  ],
+  [
+   {
+    "nom": "Deliveroo Restaurant Hub",
+    "url": "https://deliveroo.com",
+    "type": "concurrent",
+    "description": "Plateforme de livraison de repas et son interface restaurateur."
+   },
+   "Meal delivery platform and its restaurant back office."
+  ],
+  [
+   {
+    "description": "Commande en ligne directe pour restaurateurs, sans passer par une place de marché.",
+    "nom": "OrdraFood",
+    "type": "gratuit",
+    "url": "https://www.ordrafood.fr/"
+   },
+   "Direct online ordering for restaurants, without a marketplace."
+  ]
+ ],
+ "hubrise": [
+  [
+   {
+    "nom": "Deliverect",
+    "url": "https://deliverect.com",
+    "type": "concurrent",
+    "description": "Centralise les commandes et les menus des plateformes de livraison et de la vente directe."
+   },
+   "Centralises orders and menus from delivery platforms and direct sales."
+  ]
+ ],
+ "lyra": [
+  [
+   {
+    "nom": "Payplug",
+    "url": "https://payplug.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne et en magasin pour les commerces."
+   },
+   "Online and in-store payments for merchants."
+  ],
+  [
+   {
+    "nom": "Stripe",
+    "url": "https://stripe.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne par carte, abonnements et factures."
+   },
+   "Online card payments, subscriptions and invoicing."
+  ]
+ ],
+ "mypos": [
+  [
+   {
+    "nom": "SumUp",
+    "url": "https://sumup.com",
+    "type": "concurrent",
+    "description": "Système de caisse et terminal de paiement mobile pour cafés et restaurants."
+   },
+   "Point of sale and mobile card reader for cafés and restaurants."
+  ],
+  [
+   {
+    "nom": "Square pour restaurants",
+    "url": "https://squareup.com",
+    "type": "concurrent",
+    "description": "Caisse et commande pour restaurants et bars, reliées aux paiements."
+   },
+   "Point of sale and ordering for restaurants and bars, linked to payments."
+  ],
+  [
+   {
+    "nom": "Yavin",
+    "url": "https://yavin.com",
+    "type": "concurrent",
+    "description": "Encaissement et suivi des paiements par terminal."
+   },
+   "Card terminal payments and tracking."
+  ]
+ ],
+ "paygreen-lunch-kit": [
+  [
+   {
+    "nom": "Payplug",
+    "url": "https://payplug.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne et en magasin pour les commerces."
+   },
+   "Online and in-store payments for merchants."
+  ],
+  [
+   {
+    "nom": "Stripe",
+    "url": "https://stripe.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne par carte, abonnements et factures."
+   },
+   "Online card payments, subscriptions and invoicing."
+  ]
+ ],
+ "payplug": [
+  [
+   {
+    "nom": "Lyra",
+    "url": "https://lyra.com",
+    "type": "concurrent",
+    "description": "Prestataire français de paiement en ligne et en magasin."
+   },
+   "French provider of online and in-store payments."
+  ],
+  [
+   {
+    "nom": "Stripe",
+    "url": "https://stripe.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne par carte, abonnements et factures."
+   },
+   "Online card payments, subscriptions and invoicing."
+  ]
+ ],
+ "inpulse": [
+  [
+   {
+    "description": "Gestion des stocks, des fiches techniques et des commandes pour la restauration.",
+    "nom": "Yokitup",
+    "type": "gratuit",
+    "url": "https://www.yokitup.com/"
+   },
+   "Stock, recipe costing and ordering for restaurants."
+  ],
+  [
+   {
+    "description": "Gestion des stocks et des coûts matière pour la restauration.",
+    "nom": "Koust",
+    "type": "plus-petit",
+    "url": "https://koust.net/"
+   },
+   "Stock and food cost management for restaurants."
+  ]
+ ],
+ "doctolib": [
+  [
+   {
+    "nom": "Qare",
+    "url": "https://qare.fr",
+    "type": "concurrent",
+    "description": "Plateforme française de téléconsultation médicale."
+   },
+   "French medical teleconsultation platform."
+  ]
+ ],
+ "qare": [
+  [
+   {
+    "nom": "Doctolib",
+    "url": "https://doctolib.fr",
+    "type": "concurrent",
+    "description": "Prise de rendez-vous médicaux en ligne, avec téléconsultation."
+   },
+   "Online medical appointment booking, with teleconsultation."
+  ]
+ ],
+ "adobe-creative-cloud": [
+  [
+   {
+    "nom": "GIMP",
+    "url": "https://www.gimp.org/",
+    "type": "open-source",
+    "description": "Retouche d’images libre, une alternative à Photoshop pour les usages courants."
+   },
+   "Open-source image editor, an alternative to Photoshop for everyday work."
+  ],
+  [
+   {
+    "nom": "Inkscape",
+    "url": "https://inkscape.org/",
+    "type": "open-source",
+    "description": "Dessin vectoriel libre pour Linux, macOS et Windows."
+   },
+   "Open-source vector drawing for Linux, macOS and Windows."
+  ],
+  [
+   {
+    "depot": "https://github.com/KDE/krita",
+    "description": "Peinture et illustration numériques, logiciel libre.",
+    "etoiles": {
+     "nombre": 10777,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "GPL-3.0",
+    "nom": "Krita",
+    "type": "open-source",
+    "url": "https://github.com/KDE/krita"
+   },
+   "Open-source digital painting and illustration."
+  ]
+ ],
+ "cursor": [
+  [
+   {
+    "nom": "Cline",
+    "url": "https://github.com/cline/cline",
+    "type": "open-source",
+    "description": "Agent de code open source utilisable dans l’éditeur ou en ligne de commande ; le modèle d’IA se paie à part.",
+    "depot": "https://github.com/cline/cline",
+    "etoiles": {
+     "nombre": 71974,
+     "releveLe": "2026-11-29"
+    },
+    "licence": "Apache-2.0"
+   },
+   "Open-source coding agent for the editor or the command line; the AI model is paid separately."
+  ],
+  [
+   {
+    "nom": "Zed",
+    "url": "https://github.com/zed-industries/zed",
+    "type": "open-source",
+    "description": "Éditeur de code rapide au code source public, avec fonctions d’IA et collaboration.",
+    "depot": "https://github.com/zed-industries/zed",
+    "etoiles": {
+     "nombre": 95921,
+     "releveLe": "2026-11-29"
+    }
+   },
+   "Fast code editor with public source code, AI features and collaboration."
+  ]
+ ],
+ "metabase": [
+  [
+   {
+    "nom": "Apache Superset",
+    "url": "https://github.com/apache/superset",
+    "type": "open-source",
+    "description": "Exploration et tableaux de bord libres, à héberger soi-même.",
+    "depot": "https://github.com/apache/superset",
+    "etoiles": {
+     "nombre": 75728,
+     "releveLe": "2026-11-29"
+    },
+    "licence": "Apache-2.0"
+   },
+   "Open-source data exploration and dashboards to self-host."
+  ],
+  [
+   {
+    "nom": "Redash",
+    "url": "https://github.com/getredash/redash",
+    "type": "open-source",
+    "description": "Requêtes SQL et tableaux de bord libres.",
+    "depot": "https://github.com/getredash/redash",
+    "etoiles": {
+     "nombre": 28911,
+     "releveLe": "2026-11-29"
+    },
+    "licence": "BSD-2-Clause"
+   },
+   "Open-source SQL queries and dashboards."
+  ]
+ ],
+ "node-red": [
+  [
+   {
+    "description": "Le substitut le plus complet, gratuit à auto-héberger sous licence Sustainable Use (code source disponible, licence non libre).",
+    "nom": "n8n Community Edition",
+    "type": "gratuit",
+    "url": "https://n8n.io/"
+   },
+   "The most complete substitute, free to self-host under the Sustainable Use licence (source available, not a free licence)."
+  ],
+  [
+   {
+    "depot": "https://github.com/activepieces/activepieces",
+    "derniereVersion": {
+     "date": "2026-11-08",
+     "version": "0.93.0"
+    },
+    "description": "Édition communautaire sous licence MIT, auto-hébergeable avec Docker, sans compteur de tâches.",
+    "etoiles": {
+     "nombre": 25644,
+     "releveLe": "2026-11-20"
+    },
+    "nom": "Activepieces",
+    "type": "open-source",
+    "url": "https://github.com/activepieces/activepieces"
+   },
+   "MIT-licensed community edition, self-hostable with Docker, with no task counter."
+  ]
+ ],
+ "resend": [
+  [
+   {
+    "depot": "https://github.com/postalserver/postal",
+    "derniereVersion": {
+     "date": "2026-11-20",
+     "version": "3.5.0"
+    },
+    "description": "Plateforme d'envoi d'e-mails auto-hébergée (MIT) ; la réputation et la délivrabilité du serveur sont à votre charge.",
+    "etoiles": {
+     "nombre": 16968,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "MIT",
+    "nom": "Postal",
+    "type": "open-source",
+    "url": "https://github.com/postalserver/postal"
+   },
+   "Self-hosted email delivery platform (MIT); you handle server reputation and deliverability yourself."
+  ],
+  [
+   {
+    "description": "Envoi d’e-mails transactionnels par API, avec une formule gratuite limitée.",
+    "nom": "Brevo (offre gratuite)",
+    "type": "gratuit",
+    "url": "https://www.brevo.com/"
+   },
+   "Transactional email by API, with a limited free plan."
+  ]
+ ],
+ "twilio": [
+  [
+   {
+    "nom": "Jasmin SMS Gateway",
+    "url": "https://github.com/jookies/jasmin",
+    "type": "open-source",
+    "description": "Passerelle SMS libre à héberger soi-même ; il faut un contrat avec un opérateur ou un grossiste.",
+    "depot": "https://github.com/jookies/jasmin",
+    "etoiles": {
+     "nombre": 1221,
+     "releveLe": "2026-11-29"
+    }
+   },
+   "Open-source SMS gateway to self-host; you still need a carrier or wholesaler contract."
+  ]
+ ],
+ "dougs": [
+  [
+   {
+    "nom": "Indy",
+    "url": "https://weareindy.com",
+    "type": "concurrent",
+    "description": "Facturation, comptabilité et déclarations pour les indépendants."
+   },
+   "Invoicing, accounting and tax filings for freelancers."
+  ]
+ ],
+ "libeo": [
+  [
+   {
+    "nom": "Spendesk",
+    "url": "https://spendesk.com",
+    "type": "concurrent",
+    "description": "Gestion des dépenses d’entreprise : cartes, notes de frais, factures fournisseurs."
+   },
+   "Business spend management: cards, expenses, supplier invoices."
+  ]
+ ],
+ "spendesk": [
+  [
+   {
+    "nom": "Libeo",
+    "url": "https://libeo.io",
+    "type": "concurrent",
+    "description": "Paiement et gestion des factures fournisseurs."
+   },
+   "Supplier invoice management and payment."
+  ],
+  [
+   {
+    "nom": "Qonto",
+    "url": "https://qonto.com",
+    "type": "concurrent",
+    "description": "Compte professionnel en ligne avec outils de gestion."
+   },
+   "Online business account with management tools."
+  ]
+ ],
+ "qonto": [
+  [
+   {
+    "nom": "Shine",
+    "url": "https://shine.fr",
+    "type": "concurrent",
+    "description": "Compte professionnel en ligne pour indépendants et petites entreprises."
+   },
+   "Online business account for freelancers and small companies."
+  ]
+ ],
+ "shine": [
+  [
+   {
+    "nom": "Qonto",
+    "url": "https://qonto.com",
+    "type": "concurrent",
+    "description": "Compte professionnel en ligne avec outils de gestion."
+   },
+   "Online business account with management tools."
+  ]
+ ],
+ "lemon-squeezy": [
+  [
+   {
+    "nom": "Gumroad",
+    "url": "https://gumroad.com",
+    "type": "concurrent",
+    "description": "Vente de produits numériques ; la plateforme agit comme marchand officiel."
+   },
+   "Sales of digital products; the platform acts as merchant of record."
+  ],
+  [
+   {
+    "depot": "https://github.com/polarsource/polar",
+    "derniereVersion": {
+     "date": "2026-11-20",
+     "version": "sdk/1.3.2"
+    },
+    "description": "Plateforme de facturation et de vente de produits numériques (code Apache-2.0), également marchand de référence dans sa version hébergée, à commission réduite.",
+    "etoiles": {
+     "nombre": 10500,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "Apache-2.0",
+    "nom": "Polar",
+    "type": "open-source",
+    "url": "https://github.com/polarsource/polar"
+   },
+   "Billing and digital product sales platform (Apache-2.0 code), also a merchant of record in its hosted version, at a lower commission."
+  ]
+ ],
+ "stripe": [
+  [
+   {
+    "nom": "Payplug",
+    "url": "https://payplug.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne et en magasin pour les commerces."
+   },
+   "Online and in-store payments for merchants."
+  ],
+  [
+   {
+    "nom": "Lyra",
+    "url": "https://lyra.com",
+    "type": "concurrent",
+    "description": "Prestataire français de paiement en ligne et en magasin."
+   },
+   "French provider of online and in-store payments."
+  ],
+  [
+   {
+    "nom": "PayPal",
+    "url": "https://paypal.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne et portefeuille électronique."
+   },
+   "Online payments and digital wallet."
+  ]
+ ],
+ "paypal": [
+  [
+   {
+    "nom": "Stripe",
+    "url": "https://stripe.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne par carte, abonnements et factures."
+   },
+   "Online card payments, subscriptions and invoicing."
+  ],
+  [
+   {
+    "nom": "Payplug",
+    "url": "https://payplug.com",
+    "type": "concurrent",
+    "description": "Paiement en ligne et en magasin pour les commerces."
+   },
+   "Online and in-store payments for merchants."
+  ]
+ ],
+ "ahrefs": [
+  [
+   {
+    "nom": "Semrush",
+    "url": "https://semrush.com",
+    "type": "concurrent",
+    "description": "Boîte à outils SEO et marketing : mots-clés, concurrence, liens entrants."
+   },
+   "SEO and marketing toolkit: keywords, competitors, backlinks."
+  ]
+ ],
+ "semrush": [
+  [
+   {
+    "nom": "Ahrefs",
+    "url": "https://ahrefs.com",
+    "type": "concurrent",
+    "description": "Plateforme SEO : liens entrants, mots-clés et analyse de la concurrence."
+   },
+   "SEO platform: backlinks, keywords and competitor analysis."
+  ]
+ ],
+ "posthog": [
+  [
+   {
+    "nom": "Mixpanel",
+    "url": "https://mixpanel.com",
+    "type": "concurrent",
+    "description": "Analyse de produit : événements, entonnoirs et rétention."
+   },
+   "Product analytics: events, funnels and retention."
+  ],
+  [
+   {
+    "depot": "https://github.com/plausible/analytics",
+    "derniereVersion": {
+     "date": "2026-05-15",
+     "version": "v3.2.1"
+    },
+    "description": "Statistiques web légères sans cookies (AGPL), version auto-hébergeable.",
+    "etoiles": {
+     "nombre": 29899,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "AGPL-3.0",
+    "nom": "Plausible Community Edition",
+    "type": "open-source",
+    "url": "https://github.com/plausible/analytics"
+   },
+   "Lightweight cookie-free web analytics (AGPL), self-hostable version."
+  ]
+ ],
+ "weglot": [
+  [
+   {
+    "nom": "Polylang",
+    "url": "https://wordpress.org/plugins/polylang/",
+    "type": "gratuit",
+    "description": "Extension WordPress gratuite pour gérer plusieurs langues ; la traduction reste à saisir."
+   },
+   "Free WordPress plugin for several languages; you write the translations yourself."
+  ],
+  [
+   {
+    "nom": "TranslatePress",
+    "url": "https://translatepress.com/",
+    "type": "gratuit",
+    "description": "Extension WordPress de traduction visuelle, avec une version gratuite."
+   },
+   "WordPress plugin for visual translation, with a free version."
+  ]
+ ],
+ "documenso": [
+  [
+   {
+    "depot": "https://github.com/docusealco/docuseal",
+    "derniereVersion": {
+     "date": "2026-11-19",
+     "version": "3.3.8"
+    },
+    "description": "Modèles de documents réutilisables, plusieurs destinataires, liens de signature, rappels et journaux d'audit ; installable avec une commande Docker.",
+    "etoiles": {
+     "nombre": 19108,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "AGPL-3.0",
+    "nom": "DocuSeal",
+    "type": "open-source",
+    "url": "https://github.com/docusealco/docuseal"
+   },
+   "Reusable document templates, several recipients, signing links, reminders and audit logs; installable with a single Docker command."
+  ],
+  [
+   {
+    "depot": "https://github.com/OpenSignLabs/OpenSign",
+    "derniereVersion": {
+     "date": "2026-11-20",
+     "version": "v3.2.0"
+    },
+    "description": "Produit de demande de signature avec modèles, signature séquentielle et pistes d'audit, hébergeable avec Docker.",
+    "etoiles": {
+     "nombre": 7315,
+     "releveLe": "2026-11-20"
+    },
+    "nom": "OpenSign",
+    "type": "open-source",
+    "url": "https://github.com/OpenSignLabs/OpenSign"
+   },
+   "Signature request product with templates, sequential signing and audit trails, hostable with Docker."
+  ]
+ ],
+ "google-drive": [
+  [
+   {
+    "depot": "https://github.com/nextcloud/server",
+    "derniereVersion": {
+     "date": "2026-11-12",
+     "version": "v35.0.3"
+    },
+    "description": "Stockage, synchronisation et partage de fichiers sur votre propre serveur.",
+    "etoiles": {
+     "nombre": 37580,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "AGPL-3.0",
+    "nom": "Nextcloud Files",
+    "type": "open-source",
+    "url": "https://github.com/nextcloud/server"
+   },
+   "File storage, sync and sharing on your own server."
+  ],
+  [
+   {
+    "depot": "https://github.com/haiwen/seafile",
+    "derniereVersion": {
+     "date": "2024-02-27",
+     "version": "v9.0.5"
+    },
+    "description": "Synchronisation et partage de fichiers à héberger soi-même.",
+    "etoiles": {
+     "nombre": 15480,
+     "releveLe": "2026-11-20"
+    },
+    "nom": "Seafile Community Edition",
+    "type": "open-source",
+    "url": "https://github.com/haiwen/seafile"
+   },
+   "Self-hosted file sync and sharing."
+  ]
+ ],
+ "cloudflare": [
+  [
+   {
+    "nom": "bunny.net",
+    "url": "https://bunny.net/",
+    "type": "concurrent",
+    "description": "Réseau de diffusion de contenu, stockage et DNS, à l’usage."
+   },
+   "Content delivery network, storage and DNS, usage-based."
+  ]
+ ],
+ "gandi": [
+  [
+   {
+    "nom": "OVHcloud",
+    "url": "https://ovhcloud.com",
+    "type": "concurrent",
+    "description": "Hébergeur français : serveurs, stockage et noms de domaine."
+   },
+   "French host: servers, storage and domain names."
+  ],
+  [
+   {
+    "nom": "Infomaniak",
+    "url": "https://infomaniak.com",
+    "type": "concurrent",
+    "description": "Hébergeur suisse : web, noms de domaine, messagerie et cloud."
+   },
+   "Swiss host: web, domain names, email and cloud."
+  ]
+ ],
+ "hostinger": [
+  [
+   {
+    "nom": "OVHcloud",
+    "url": "https://ovhcloud.com",
+    "type": "concurrent",
+    "description": "Hébergeur français : serveurs, stockage et noms de domaine."
+   },
+   "French host: servers, storage and domain names."
+  ],
+  [
+   {
+    "nom": "Infomaniak",
+    "url": "https://infomaniak.com",
+    "type": "concurrent",
+    "description": "Hébergeur suisse : web, noms de domaine, messagerie et cloud."
+   },
+   "Swiss host: web, domain names, email and cloud."
+  ]
+ ],
+ "infomaniak": [
+  [
+   {
+    "nom": "OVHcloud",
+    "url": "https://ovhcloud.com",
+    "type": "concurrent",
+    "description": "Hébergeur français : serveurs, stockage et noms de domaine."
+   },
+   "French host: servers, storage and domain names."
+  ],
+  [
+   {
+    "nom": "Gandi",
+    "url": "https://gandi.net",
+    "type": "concurrent",
+    "description": "Bureau d’enregistrement de noms de domaine et hébergeur."
+   },
+   "Domain registrar and host."
+  ]
+ ],
+ "scaleway": [
+  [
+   {
+    "nom": "OVHcloud",
+    "url": "https://ovhcloud.com",
+    "type": "concurrent",
+    "description": "Hébergeur français : serveurs, stockage et noms de domaine."
+   },
+   "French host: servers, storage and domain names."
+  ],
+  [
+   {
+    "nom": "DigitalOcean",
+    "url": "https://digitalocean.com",
+    "type": "concurrent",
+    "description": "Serveurs virtuels, bases de données gérées et stockage."
+   },
+   "Virtual servers, managed databases and storage."
+  ]
+ ],
+ "proton-vpn": [
+  [
+   {
+    "nom": "WireGuard",
+    "url": "https://www.wireguard.com/",
+    "type": "open-source",
+    "description": "Protocole et logiciel VPN libres pour monter son propre serveur ; pas un service d’anonymisation clé en main."
+   },
+   "Open-source VPN protocol and software to run your own server; not a turnkey privacy service."
+  ],
+  [
+   {
+    "nom": "Mullvad VPN",
+    "url": "https://mullvad.net/fr",
+    "type": "concurrent",
+    "description": "Service VPN payant axé sur la confidentialité."
+   },
+   "Paid VPN service focused on privacy."
+  ]
+ ],
+ "deel": [
+  [
+   {
+    "nom": "Remote",
+    "url": "https://remote.com/",
+    "type": "concurrent",
+    "description": "Plateforme internationale d’emploi, de paie et de gestion des prestataires."
+   },
+   "Global employment, payroll and contractor platform."
+  ]
+ ],
+ "swile": [
+  [
+   {
+    "nom": "Edenred",
+    "url": "https://www.edenred.fr/",
+    "type": "concurrent",
+    "description": "Titres-restaurant (Ticket Restaurant) et avantages salariés."
+   },
+   "Meal vouchers (Ticket Restaurant) and employee benefits."
+  ]
+ ],
+ "salesforce": [
+  [
+   {
+    "nom": "HubSpot",
+    "url": "https://hubspot.fr",
+    "type": "concurrent",
+    "description": "CRM avec formule gratuite et modules payants."
+   },
+   "CRM with a free plan and paid modules."
+  ],
+  [
+   {
+    "depot": "https://github.com/twentyhq/twenty",
+    "derniereVersion": {
+     "date": "2026-11-16",
+     "version": "sdk/v2.59.0"
+    },
+    "description": "CRM libre avec objets et vues personnalisés ; périmètre bien plus réduit que Salesforce.",
+    "etoiles": {
+     "nombre": 61256,
+     "releveLe": "2026-11-20"
+    },
+    "nom": "Twenty",
+    "type": "open-source",
+    "url": "https://github.com/twentyhq/twenty"
+   },
+   "Open-source CRM with custom objects and views; much narrower in scope than Salesforce."
+  ],
+  [
+   {
+    "depot": "https://github.com/espocrm/espocrm",
+    "derniereVersion": {
+     "date": "2026-11-19",
+     "version": "10.1.4"
+    },
+    "description": "CRM libre dont le modèle de données s’adapte ; périmètre bien plus réduit que Salesforce.",
+    "etoiles": {
+     "nombre": 3647,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "AGPL-3.0",
+    "nom": "EspoCRM",
+    "type": "open-source",
+    "url": "https://github.com/espocrm/espocrm"
+   },
+   "Open-source CRM with an adaptable data model; much narrower in scope than Salesforce."
+  ]
+ ],
+ "lengow": [
+  [
+   {
+    "nom": "Shoppingfeed",
+    "url": "https://www.shoppingfeed.com/",
+    "type": "concurrent",
+    "description": "Gestion de flux de produits vers les places de marché."
+   },
+   "Product feed management for marketplaces."
+  ]
+ ],
+ "sendcloud": [
+  [
+   {
+    "nom": "Boxtal",
+    "url": "https://www.boxtal.com/",
+    "type": "concurrent",
+    "description": "Comparaison de transporteurs et expédition de colis pour les boutiques en ligne."
+   },
+   "Carrier comparison and parcel shipping for online shops."
+  ]
+ ]
+}
