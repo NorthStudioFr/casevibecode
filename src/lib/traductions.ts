@@ -13,6 +13,9 @@ export interface TraductionFiche {
   prompt?: string;
   // Descriptions des alternatives, dans le même ordre que la fiche française.
   alternatives?: string[];
+  // Prix rédigé en toutes lettres. Appliqué seulement tant que le prix français de la
+  // fiche est celui qui a été traduit ; sinon `formatPrix` reprend la main.
+  prix?: { fr: string; en: string };
 }
 
 const TRADUCTIONS: Record<Exclude<Lang, 'fr'>, Record<string, TraductionFiche>> = {
@@ -35,6 +38,7 @@ export function appliquerTraduction(l: Logiciel, lang: Lang): Logiciel {
     justificationEditeur: tr.justification,
     ...(l.ceQueVousPerdez ? { ceQueVousPerdez: tr.perdez ?? l.ceQueVousPerdez } : {}),
     ...(l.prompt ? { prompt: tr.prompt ?? l.prompt } : {}),
+    ...(tr.prix && l.prix === tr.prix.fr ? { prix: tr.prix.en } : {}),
     ...(l.alternatives
       ? {
           alternatives: l.alternatives.map((a, i) => ({ ...a, description: tr.alternatives?.[i] ?? a.description })),

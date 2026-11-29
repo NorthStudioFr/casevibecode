@@ -1,0 +1,192 @@
+{
+ "prix": {
+  "apaleo": [
+   "à partir de 400 €/mois (tarif de 8 € par chambre et par mois)",
+   "from €400/month (rate of €8 per room per month)"
+  ],
+  "marketman": [
+   "à partir de 227,25 €/mois (converti de 249 $, cours du 27 nov. 2026)",
+   "from €227.25/month (converted from $249, rate of Nov 27, 2026)"
+  ],
+  "menutech": [
+   "à partir de 15 €/mois",
+   "from €15/month"
+  ],
+  "mypos": [
+   "gratuit (formules à 19 € et 39 €/mois), commissions par transaction en plus",
+   "free (plans at €19 and €39/month), per-transaction fees extra"
+  ],
+  "obypay": [
+   "à partir de 79 €/mois en formule (modules à la carte dès 10 €/mois), frais d’installation en plus",
+   "bundles from €79/month (single modules from €10/month), setup fees extra"
+  ],
+  "resdiary": [
+   "sur devis",
+   "on request"
+  ],
+  "thais-soft": [
+   "selon le nombre de chambres (exemple de l’éditeur : 65 € HT/mois pour 10 chambres 2 étoiles)",
+   "depends on the number of rooms (vendor example: €65/month excl. VAT for a 10-room 2-star hotel)"
+  ],
+  "clock-pms": [
+   "selon le chiffre d’affaires (exemple de l’éditeur : 517 €/mois en moyenne pour 40 chambres)",
+   "based on revenue (vendor example: €517/month on average for 40 rooms)"
+  ],
+  "tiller": [
+   "à partir de 79 €/mois",
+   "from €79/month"
+  ],
+  "trustyou": [
+   "à partir de 75 €/mois par établissement (facturé à l’année)",
+   "from €75/month per property (billed annually)"
+  ],
+  "toast": [
+   "gratuit (plans payants à partir de 62,97 €/mois, tarifs américains, converti de 69 $, cours du 27 nov. 2026)",
+   "free (paid plans from €62.97/month, US pricing, converted from $69, rate of Nov 27, 2026)"
+  ],
+  "ahrefs": [
+   "à partir de 119 €/mois (hors taxes)",
+   "from €119/month (excl. tax)"
+  ],
+  "algolia": [
+   "gratuit, puis facturation à l’usage",
+   "free, then usage-based billing"
+  ],
+  "firebase": [
+   "gratuit, puis facturation à l’usage",
+   "free, then usage-based billing"
+  ],
+  "posthog": [
+   "gratuit dans la limite de quotas mensuels, puis facturation à l’usage",
+   "free within monthly quotas, then usage-based billing"
+  ],
+  "twilio": [
+   "facturation à l’usage (SMS à partir de 0,0083 $ par message)",
+   "usage-based (SMS from $0.0083 per message)"
+  ],
+  "axonaut": [
+   "à partir de 58,20 €/mois selon la durée d’engagement (97 €/mois par utilisateur au mensuel)",
+   "from €58.20/month depending on commitment length (€97/month per user on monthly billing)"
+  ],
+  "bear": [
+   "gratuit (plans payants à partir de 3,64 €/mois avec Bear Pro, converti de 3,99 $, cours du 27 nov. 2026)",
+   "free (paid plans from €3.64/month with Bear Pro, converted from $3.99, rate of Nov 27, 2026)"
+  ],
+  "beehiiv": [
+   "gratuit (plans payants à partir de 44,72 €/mois, converti de 49 $, cours du 27 nov. 2026)",
+   "free (paid plans from €44.72/month, converted from $49, rate of Nov 27, 2026)"
+  ],
+  "brevo": [
+   "gratuit (plans payants à partir de 8,21 €/mois, converti de 9 $, cours du 27 nov. 2026)",
+   "free (paid plans from €8.21/month, converted from $9, rate of Nov 27, 2026)"
+  ],
+  "buffer": [
+   "gratuit (plans payants à partir de 4,56 €/mois/canal, facturés à l’année, converti de 5 $, cours du 27 nov. 2026)",
+   "free (paid plans from €4.56/month/channel, billed annually, converted from $5, rate of Nov 27, 2026)"
+  ],
+  "cloudflare": [
+   "gratuit (plans payants à partir de 18,25 €/mois, facturés à l’année, converti de 20 $, cours du 27 nov. 2026)",
+   "free (paid plans from €18.25/month, billed annually, converted from $20, rate of Nov 27, 2026)"
+  ],
+  "deel": [
+   "à partir de 44,72 €/mois par prestataire (converti de 49 $, cours du 27 nov. 2026)",
+   "from €44.72/month per contractor (converted from $49, rate of Nov 27, 2026)"
+  ],
+  "docusign": [
+   "à partir de 10 €/mois (facturé à l’année)",
+   "from €10/month (billed annually)"
+  ],
+  "eurecia": [
+   "à partir de 4,20 € HT/mois par collaborateur (11 à 500 collaborateurs)",
+   "from €4.20/month excl. VAT per employee (11 to 500 employees)"
+  ],
+  "figma": [
+   "gratuit (plans payants à partir de 2,74 €/mois/siège, converti de 3 $, cours du 27 nov. 2026)",
+   "free (paid plans from €2.74/month/seat, converted from $3, rate of Nov 27, 2026)"
+  ],
+  "github": [
+   "gratuit (plans payants à partir de 3,65 €/mois/utilisateur, converti de 4 $, cours du 27 nov. 2026)",
+   "free (paid plans from €3.65/month/user, converted from $4, rate of Nov 27, 2026)"
+  ],
+  "harvest": [
+   "gratuit (plans payants à partir de 8,21 €/mois/utilisateur, facturés à l’année, converti de 9 $, cours du 27 nov. 2026)",
+   "free (paid plans from €8.21/month/user, billed annually, converted from $9, rate of Nov 27, 2026)"
+  ],
+  "hootsuite": [
+   "à partir de 99 €/mois par utilisateur (facturé à l’année)",
+   "from €99/month per user (billed annually)"
+  ],
+  "intercom": [
+   "à partir de 26,47 €/mois par licence (converti de 29 $, cours du 27 nov. 2026)",
+   "from €26.47/month per seat (converted from $29, rate of Nov 27, 2026)"
+  ],
+  "jotform": [
+   "gratuit (plans payants à partir de 34 €/mois, facturés à l’année)",
+   "free (paid plans from €34/month, billed annually)"
+  ],
+  "kit": [
+   "gratuit (plans payants à partir de 35,59 €/mois, converti de 39 $, cours du 27 nov. 2026)",
+   "free (paid plans from €35.59/month, converted from $39, rate of Nov 27, 2026)"
+  ],
+  "klaviyo": [
+   "gratuit (plans payants à partir de 18,25 €/mois, converti de 20 $, cours du 27 nov. 2026)",
+   "free (paid plans from €18.25/month, converted from $20, rate of Nov 27, 2026)"
+  ],
+  "ngrok": [
+   "gratuit (plans payants à partir de 9,13 €/mois, converti de 10 $, cours du 27 nov. 2026)",
+   "free (paid plans from €9.13/month, converted from $10, rate of Nov 27, 2026)"
+  ],
+  "postman": [
+   "gratuit (plans payants à partir de 8,21 €/mois, facturés à l’année, converti de 9 $, cours du 27 nov. 2026)",
+   "free (paid plans from €8.21/month, billed annually, converted from $9, rate of Nov 27, 2026)"
+  ],
+  "todoist": [
+   "gratuit (plans payants à partir de 4,56 €/mois, facturés à l’année, converti de 5 $, cours du 27 nov. 2026)",
+   "free (paid plans from €4.56/month, billed annually, converted from $5, rate of Nov 27, 2026)"
+  ],
+  "toggl-track": [
+   "gratuit (plans payants à partir de 8,21 €/mois/utilisateur, converti de 9 $, cours du 27 nov. 2026)",
+   "free (paid plans from €8.21/month/user, converted from $9, rate of Nov 27, 2026)"
+  ],
+  "finary": [
+   "gratuit (offre Plus à 149,99 €/an, hors promotion)",
+   "free (Plus plan at €149.99/year, excluding promotions)"
+  ],
+  "youtrust": [
+   "à partir de 9 € HT/mois par utilisateur",
+   "from €9/month excl. VAT per user"
+  ],
+  "sellsy": [
+   "à partir de 49 € HT/mois par utilisateur (engagement 12 mois, hors promotion)",
+   "from €49/month excl. VAT per user (12-month commitment, excluding promotions)"
+  ],
+  "stripe": [
+   "sans abonnement : 1,5 % + 0,25 € par paiement (cartes standard de l’Espace économique européen)",
+   "no subscription: 1.5% + €0.25 per payment (standard EEA cards)"
+  ],
+  "gumroad": [
+   "sans abonnement : 10 % + 0,50 $ par vente",
+   "no subscription: 10% + $0.50 per sale"
+  ],
+  "lemon-squeezy": [
+   "5 % + 0,50 $ par vente (fin du service annoncée au 31 mars 2027)",
+   "5% + $0.50 per sale (service shutdown announced for March 31, 2027)"
+  ],
+  "substack": [
+   "gratuit (commission de 10 % sur les abonnements payants, frais de paiement en plus)",
+   "free (10% cut of paid subscriptions, payment fees extra)"
+  ],
+  "livestorm": [
+   "à partir de 2,50 € par participant (crédits, 400 au minimum)",
+   "from €2.50 per attendee (credits, 400 minimum)"
+  ],
+  "legalstart": [
+   "formalités à partir de 0 € HT ; gestion déléguée à partir de 49 € HT/mois",
+   "filings from €0 excl. VAT; managed accounting from €49/month excl. VAT"
+  ],
+  "gandi": [
+   "selon le service (serveurs VPS à partir de 6 € TTC/mois)",
+   "depends on the service (VPS from €6/month incl. VAT)"
+  ]
+ }
+}

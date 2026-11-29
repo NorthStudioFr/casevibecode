@@ -45,4 +45,15 @@ describe('traductions anglaises', () => {
     expect(l.traduit).toBe(false);
     expect(l.description).toBe('fr');
   });
+
+  it('traduit un prix rédigé, tant que le prix français est resté le même', () => {
+    const entrees = fiches as Record<string, { prix?: { fr: string; en: string } }>;
+    entrees.zenchef.prix = { fr: 'selon le volume', en: 'depends on volume' };
+    try {
+      expect(appliquerTraduction({ ...base, prix: 'selon le volume' }, 'en').prix).toBe('depends on volume');
+      expect(appliquerTraduction({ ...base, prix: 'sur devis' }, 'en').prix).toBe('sur devis');
+    } finally {
+      delete entrees.zenchef.prix;
+    }
+  });
 });
