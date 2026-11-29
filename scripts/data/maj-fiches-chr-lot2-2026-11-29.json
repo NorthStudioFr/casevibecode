@@ -1,0 +1,201 @@
+[
+ {
+  "slug": "elloha",
+  "ce_que_vous_perdez": [
+   "La synchronisation des tarifs et disponibilités avec les sites de réservation",
+   "Le moteur de réservation directe",
+   "La centralisation des réservations de tous les canaux",
+   "La maintenance des connexions assurée par l'éditeur"
+  ]
+ },
+ {
+  "slug": "eviivo",
+  "ce_que_vous_perdez": [
+   "Le channel manager et la gestion des réservations",
+   "Les paiements intégrés",
+   "La communication avec les clients et le site de réservation",
+   "Les connexions et intégrations maintenues par l'éditeur"
+  ],
+  "description": "Suite de gestion pour hôtels, maisons d'hôtes, locations saisonnières et campings : gestion de l'établissement, channel manager, site web, paiements, tarification assistée par IA, communication avec les clients et suivi des propriétaires, avec des modules facturés par chambre."
+ },
+ {
+  "slug": "expedia-partner-central",
+  "ce_que_vous_perdez": [
+   "La visibilité auprès des voyageurs d'Expedia et Hotels.com",
+   "L'outil officiel pour vos tarifs, disponibilités et annonces",
+   "La réception des réservations et les informations de cartes virtuelles",
+   "Les mises à jour de l'extranet par Expedia"
+  ]
+ },
+ {
+  "slug": "family-hotel",
+  "ce_que_vous_perdez": [
+   "La gestion des réservations et de la facturation",
+   "Les rapports et exports personnalisables",
+   "L'accès simultané depuis plusieurs postes",
+   "Le chiffrement des données sensibles et le support de l'éditeur"
+  ],
+  "description": "PMS pour hôtels, hôtelleries et campings : réservations et facturation, accès simultané depuis plusieurs ordinateurs (réseau local ou Internet), générateur de rapports et exports vers Excel, données en formats ouverts (Access ou SQL Server), hébergement possible sur Microsoft Azure."
+ },
+ {
+  "slug": "hiboutik",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée NF525",
+   "La gestion de la facturation électronique et du e-reporting",
+   "Le suivi des ventes, du stock et des clients sur tout appareil connecté",
+   "Les sauvegardes régulières et la boutique en ligne intégrable"
+  ],
+  "description": "Logiciel de caisse en ligne (PC, Mac, tablette) pour les commerces et la restauration : ventes, stock et clients, certificat NF525 annoncé, facturation électronique et e-reporting, boutique en ligne avec click and collect, offre de base gratuite."
+ },
+ {
+  "slug": "hubrise",
+  "ce_que_vous_perdez": [
+   "Les connexions maintenues entre caisses, plateformes et logiciels",
+   "La centralisation des commandes",
+   "La synchronisation des produits et des stocks",
+   "Le support quand un partenaire change son interface"
+  ],
+  "description": "Plateforme d'intégration qui relie caisses, plateformes de livraison, stocks et commande en ligne : réception des commandes, synchronisation des produits, centralisation des stocks. À partir de 35 € HT par établissement et par mois (tarif dégressif), avec des paliers selon le volume de commandes (relevé le 29 novembre 2026)."
+ },
+ {
+  "slug": "ikentoo",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée et la prise de commande à table",
+   "Les réservations et paiements reliés à la caisse",
+   "Les analyses de ventes",
+   "Le support et les évolutions de Lightspeed"
+  ],
+  "description": "Caisse sur iPad pour restaurants gastronomiques et bars, intégrée au groupe Lightspeed : l'adresse ikentoo.com renvoie vers Lightspeed Restaurant (lu le 29 novembre 2026)."
+ },
+ {
+  "slug": "innovorder",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée et les bornes de commande",
+   "La prise de commande à table et en cuisine",
+   "Le matériel et son installation",
+   "Les intégrations et le support"
+  ],
+  "justification_editeur": "Bornes tactiles, caisse certifiée et intégrations (livraison, cuisine, paiement) forment un ensemble de matériel et de logiciel trop lourd à recoder et à maintenir pour un restaurant. Gardez l'éditeur et réservez le sur-mesure aux à-côtés."
+ },
+ {
+  "slug": "inpulse",
+  "ce_que_vous_perdez": [
+   "Les prévisions de ventes au niveau de l'ingrédient",
+   "L'automatisation des commandes fournisseurs",
+   "Les fiches techniques, mercuriales et inventaires",
+   "Le pilotage des marges entre plusieurs sites"
+  ],
+  "description": "Plateforme d'IA pour les groupes de restauration et de boulangerie multi-sites : prévisions de ventes, approvisionnements automatisés, fiches techniques et mercuriales, inventaires et suivi des marges. L'éditeur annonce avoir rejoint le groupe Mapal.",
+  "justification_editeur": "Un moteur de prévision entraîné sur l'historique des ventes, relié aux caisses et aux fournisseurs de plusieurs sites, est un développement de données bien au-delà d'un outil de gestion de stock classique. Un tableau de suivi simple reste faisable."
+ },
+ {
+  "slug": "just-eat-pro",
+  "ce_que_vous_perdez": [
+   "La visibilité auprès des clients de la place de marché",
+   "La réception des commandes de la plateforme",
+   "La gestion de votre menu sur la plateforme",
+   "Les mises à jour de l'extranet"
+  ]
+ },
+ {
+  "slug": "ke-booking",
+  "ce_que_vous_perdez": [
+   "Le planning qui orchestre les réservations",
+   "Le moteur de réservation directe",
+   "Le channel manager à double sens",
+   "Les connexions maintenues avec les plateformes"
+  ],
+  "description": "Logiciel hôtelier en ligne réunissant planning, automatisation des tâches, moteur de réservation, channel manager à double sens (tarifs, disponibilités, réservations) et outils de relation client."
+ },
+ {
+  "slug": "klixi",
+  "ce_que_vous_perdez": [
+   "Le site web, les réseaux sociaux et la fidélité réunis",
+   "Les modèles et automatisations prêts à l'emploi",
+   "La maintenance des connexions aux réseaux",
+   "Le support de l'éditeur"
+  ],
+  "justification_editeur": "Site web, réseaux sociaux et fidélité réunis dans une seule suite sont trop larges pour être recodés et maintenus par une petite structure. Un seul de ces volets, comme un site vitrine, reste faisable sur mesure."
+ },
+ {
+  "slug": "laddition",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée NF525 et ses clôtures",
+   "La prise de commande et l'encaissement à table",
+   "Le paiement relié à la caisse",
+   "Le support et les mises à jour réglementaires"
+  ]
+ },
+ {
+  "slug": "lightspeed-restaurant",
+  "ce_que_vous_perdez": [
+   "La caisse certifiée et les écrans cuisine",
+   "La gestion des stocks et du multi-sites",
+   "Les intégrations et les paiements",
+   "Le support et les évolutions de l'éditeur"
+  ],
+  "justification_editeur": "Écran cuisine, stocks et plusieurs sites synchronisés en temps réel, sur une caisse soumise à certification en France : un ensemble trop large et trop encadré pour du sur-mesure. Les rapports complémentaires, eux, se développent."
+ },
+ {
+  "slug": "localranker",
+  "ce_que_vous_perdez": [
+   "Le pilotage de la visibilité locale de plusieurs établissements",
+   "Les outils de référencement local",
+   "La connexion à Google et aux plateformes d'avis",
+   "La veille sur les changements des plateformes"
+  ],
+  "description": "Plateforme de marketing local pour les réseaux et les agences : référencement local, fiches d'établissement Google, réputation et acquisition, avec une interface de programmation et un accès MCP.",
+  "justification_editeur": "Le référencement local dépend d'interfaces et de règles externes, Google en tête, qui changent régulièrement : c'est un travail de veille et de maintenance continue, pas un développement ponctuel. Un simple suivi pour un seul établissement peut se faire à la main."
+ },
+ {
+  "slug": "malou",
+  "ce_que_vous_perdez": [
+   "La mise à jour des informations sur de nombreuses plateformes",
+   "La centralisation des avis et l'aide aux réponses",
+   "La planification des publications Google, Instagram et Facebook",
+   "Le suivi de la visibilité, y compris dans les assistants IA"
+  ],
+  "description": "Plateforme marketing pour restaurants et réseaux : informations et menus mis à jour sur plus de 50 plateformes (annoncé), avis centralisés avec réponses assistées, publications Google, Instagram et Facebook planifiées, messagerie, suivi des performances et application mobile."
+ },
+ {
+  "slug": "medialog",
+  "ce_que_vous_perdez": [
+   "La reprise et la conservation de votre historique hôtelier",
+   "Le parcours client géré de la réservation au départ",
+   "Les modules complémentaires et la caisse",
+   "L'accompagnement d'un éditeur spécialisé"
+  ],
+  "description": "PMS et caisse pour hôtels et restaurants de l'hôtellerie indépendante française, en cloud ou en local : parcours client, vente directe et modules complémentaires."
+ },
+ {
+  "slug": "mews",
+  "ce_que_vous_perdez": [
+   "Le PMS et le revenue management intégrés",
+   "Les paiements et le point de vente reliés",
+   "La gestion de plusieurs établissements",
+   "L'écosystème d'intégrations et les mises à jour"
+  ],
+  "description": "Plateforme de gestion hôtelière annoncée comme un système unifié : PMS, revenue management, réservations, paiements et points de vente de restauration, pour des hôtels de toutes tailles et des portefeuilles d'établissements."
+ },
+ {
+  "slug": "misterbooking",
+  "ce_que_vous_perdez": [
+   "Le moteur de réservation et le channel manager intégrés au PMS",
+   "Le pré-enregistrement en ligne et le paiement automatisé",
+   "L'export comptable",
+   "La distribution maintenue en temps réel par l'éditeur"
+  ],
+  "description": "PMS cloud français pour hôtels indépendants et groupes, avec moteur de réservation, channel manager, export comptable, pré-enregistrement en ligne et paiement automatisé."
+ },
+ {
+  "slug": "obypay",
+  "ce_que_vous_perdez": [
+   "La commande et le paiement par QR code et sur borne",
+   "Le click and collect et la livraison",
+   "La fidélité et les cartes prépayées",
+   "La liaison avec la caisse et le support"
+  ],
+  "description": "Plateforme de commande et de paiement pour la restauration : commande à table par QR code, click and collect, livraison, bornes, base de données clients et campagnes, cartes prépayées et fidélité.",
+  "justification_editeur": "Les cartes prépayées impliquent de l'argent conservé pour le compte des clients, un sujet réglementé (monnaie électronique) qui sort largement d'un outil de commande fait maison. Un menu consultable, lui, se développe facilement."
+ }
+]

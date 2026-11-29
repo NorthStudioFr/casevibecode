@@ -1,0 +1,110 @@
+[
+ {
+  "slug": "supabase",
+  "alternatives": [
+   {
+    "description": "Backend libre (MIT) en un seul exécutable : base SQLite, authentification, stockage de fichiers et API.",
+    "nom": "PocketBase",
+    "type": "open-source",
+    "url": "https://pocketbase.io"
+   },
+   {
+    "depot": "https://github.com/supabase/supabase",
+    "derniereVersion": {
+     "date": "2026-08-07",
+     "version": "v1.26.08"
+    },
+    "description": "Le même produit en open source (Apache-2.0), installable avec Docker sur votre propre serveur.",
+    "etoiles": {
+     "nombre": 115200,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "Apache-2.0",
+    "nom": "Supabase auto-hébergé",
+    "type": "open-source",
+    "url": "https://github.com/supabase/supabase"
+   },
+   {
+    "depot": "https://github.com/appwrite/appwrite",
+    "derniereVersion": {
+     "date": "2026-11-19",
+     "version": "2.7.4"
+    },
+    "description": "Backend auto-hébergeable (BSD-3) : base de données, authentification, stockage et fonctions.",
+    "etoiles": {
+     "nombre": 58434,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "BSD-3-Clause",
+    "nom": "Appwrite",
+    "type": "open-source",
+    "url": "https://github.com/appwrite/appwrite"
+   }
+  ]
+ },
+ {
+  "slug": "firebase",
+  "alternatives": [
+   {
+    "description": "Backend libre (MIT) en un seul exécutable : base SQLite, authentification, stockage de fichiers, API et temps réel.",
+    "nom": "PocketBase",
+    "type": "open-source",
+    "url": "https://pocketbase.io"
+   },
+   {
+    "depot": "https://github.com/supabase/supabase",
+    "derniereVersion": {
+     "date": "2026-08-07",
+     "version": "v1.26.08"
+    },
+    "description": "Base PostgreSQL, authentification et stockage (Apache-2.0), auto-hébergeables.",
+    "etoiles": {
+     "nombre": 115200,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "Apache-2.0",
+    "nom": "Supabase auto-hébergé",
+    "type": "open-source",
+    "url": "https://github.com/supabase/supabase"
+   },
+   {
+    "depot": "https://github.com/appwrite/appwrite",
+    "derniereVersion": {
+     "date": "2026-11-19",
+     "version": "2.7.4"
+    },
+    "description": "Backend auto-hébergeable (BSD-3) : base de données, authentification, stockage et fonctions.",
+    "etoiles": {
+     "nombre": 58434,
+     "releveLe": "2026-11-20"
+    },
+    "licence": "BSD-3-Clause",
+    "nom": "Appwrite",
+    "type": "open-source",
+    "url": "https://github.com/appwrite/appwrite"
+   }
+  ]
+ },
+ {
+  "slug": "ariane-systems",
+  "domaine": "ariane.com",
+  "description": "Bornes et enregistrement en ligne pour automatiser l'arrivée et le départ des clients d'hôtels : plateforme cloud Allegro v7 (enregistrement et départ sur mobile ou sur le téléphone du client, surclassement), bornes intérieures, extérieures, compactes ou intégrées, et tableau de bord pour la réception."
+ },
+ {
+  "slug": "5stelle",
+  "domaine": "hotelcinquestelle.cloud",
+  "prix": "sur devis"
+ },
+ {
+  "slug": "cegid",
+  "description": "Suite de comptabilité (Quadra, Loop) et de paie utilisée par les cabinets comptables et les PME, dont les CHR. Pour les experts-comptables, Cegid annonce une alliance avec Shine (« Cegid pour les Experts-Comptables devient Shine », page lue le 29 novembre 2026)."
+ },
+ {
+  "slug": "finedine-ai",
+  "description": "Plateforme pour restaurants, cafés et bars réunissant menu numérique par QR code, commande et paiement à table, livraison et vente à emporter, réservations, gestion des tables, CRM et fidélité, avec une couche d'IA : gestion du menu, studio de photos et vidéos, site web généré, publications sur les réseaux sociaux et rapports. Menu affiché en plusieurs langues et devises, allergènes et valeurs nutritionnelles, collecte de pourboires. Formules facturées à l'année, relevées le 20 novembre 2026 : Starter 27 € par mois, Growth 65 €, Premium 127 € ; la plateforme appartient à Bambulabs."
+ },
+ {
+  "slug": "beehiiv",
+  "prompt": "Construis un petit outil d'envoi de newsletter pour remplacer un abonnement, pour une liste de moins de 5 000 abonnés, sans publicité ni abonnements payants.\n\nPile : Node, TypeScript, SQLite, hébergé sur mon petit serveur ; envoi par Amazon SES (clés dans .env, jamais dans le dépôt).\n\nÀ faire :\n- Un formulaire d'inscription avec double confirmation par e-mail et preuve du consentement (date, source).\n- Un lien de désinscription en un clic dans chaque envoi, plus les en-têtes List-Unsubscribe.\n- Rédaction des numéros en Markdown, aperçu, envoi de test, puis envoi par paquets en respectant le quota SES.\n- Traitement des rebonds et des plaintes (webhooks SES) : les adresses concernées sont désactivées.\n- Une page d'archives publique des numéros envoyés, avec flux RSS.\n- Export et suppression des données d'un abonné sur demande.\n- Protection de l'inscription : champ piège et limite de débit par IP.\n\nHors périmètre : réseau publicitaire, abonnements payants, éditeur visuel, statistiques avancées.\n\nREADME : configuration SES, enregistrements SPF, DKIM et DMARC, sauvegarde, et rappel des obligations RGPD."
+ }
+]
