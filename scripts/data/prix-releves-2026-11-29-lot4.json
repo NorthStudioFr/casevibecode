@@ -1,0 +1,184 @@
+{
+ "prix": {
+  "apicbase": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "ariane-systems": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "asterio": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "billiv": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "booking-shake": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "chloe-my-groom-service": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "d-edge": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "easilys-fb": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "guestonline": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "inpulse": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "klixi": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "lengow": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "localranker": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "salto-ks": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "silae": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "skeat": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "trivec": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "ulyses-suite-hotel": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "zelty": [
+   "tarif non publié",
+   "pricing not published"
+  ],
+  "crisalid": [
+   "sur devis",
+   "on request"
+  ],
+  "eventsoft": [
+   "sur devis",
+   "on request"
+  ],
+  "medialog": [
+   "sur devis",
+   "on request"
+  ],
+  "reservit": [
+   "sur devis",
+   "on request"
+  ],
+  "sequoiasoft": [
+   "sur devis",
+   "on request"
+  ],
+  "ikentoo": [
+   "à partir de 89 €/mois",
+   "from €89/month"
+  ],
+  "elloha": [
+   "à partir de 49 €/mois",
+   "from €49/month"
+  ],
+  "chr365": [
+   "à partir de 169 € HT/mois",
+   "from €169/month excl. VAT"
+  ],
+  "ke-booking": [
+   "à partir de 20 €/mois",
+   "from €20/month"
+  ],
+  "wix": [
+   "à partir de 16,80 €/mois (TTC, facturé à l'année)",
+   "from €16.80/month (incl. VAT, billed annually)"
+  ],
+  "canva": [
+   "gratuit (plans payants à partir de 12 €/mois)",
+   "free (paid plans from €12/month)"
+  ],
+  "tripleseat": [
+   "à partir de 342,25 €/mois (converti de 375 $, cours du 27 nov. 2026), par établissement",
+   "from €342.25/month per venue (converted from $375, rate of Nov 27, 2026)"
+  ],
+  "clover": [
+   "tarif public aux États-Unis : terminal à partir de 349 $, ou 15 $/mois sur 48 mois",
+   "US public pricing: terminal from $349, or $15/month over 48 months"
+  ],
+  "lyra": [
+   "0,20 € + 1,40 % HT par transaction (CB, cartes européennes)",
+   "€0.20 + 1.40% excl. VAT per transaction (CB, European cards)"
+  ],
+  "swile": [
+   "restaurateurs et commerçants : 3,85 % par transaction (offre essentielle) ; tarif employeurs non relevé",
+   "restaurants and shops: 3.85% per transaction (essential offer); employer pricing not recorded"
+  ],
+  "brigad": [
+   "établissements : frais de service de 10 % HT du total facturé par le talent, par mission",
+   "businesses: service fee of 10% (excl. VAT) of the amount billed by the worker, per assignment"
+  ],
+  "cegid": [
+   "Cegid Invoice & Financing à partir de 4 € HT/mois ; tarifs de Quadra et Loop non relevés",
+   "Cegid Invoice & Financing from €4/month excl. VAT; Quadra and Loop pricing not recorded"
+  ],
+  "ebp": [
+   "facturation EBP Hubbix à partir de 30 € HT/mois ; Gestion Commerciale ACTIV à partir de 36 € HT/mois",
+   "EBP Hubbix invoicing from €30/month excl. VAT; Gestion Commerciale ACTIV from €36/month excl. VAT"
+  ],
+  "sage": [
+   "Sage 100 Comptabilité à partir de 74,25 € HT/mois (facturé à l'année) ; Sage 50 à partir de 19 € HT/mois (offre nouveaux clients, engagement 12 mois)",
+   "Sage 100 Accounting from €74.25/month excl. VAT (billed annually); Sage 50 from €19/month excl. VAT (new-customer offer, 12-month commitment)"
+  ],
+  "revo": [
+   "Smart Business LITE (Espagne) : 12 € HT/mois ; tarif de la caisse restauration non publié",
+   "Smart Business LITE (Spain): €12/month excl. VAT; restaurant POS pricing not published"
+  ],
+  "alan": [
+   "à partir de 48 € par employé (formule Essentielle entreprise)",
+   "from €48 per employee (Essentielle company plan)"
+  ],
+  "qare": [
+   "praticiens libéraux : 75 €/mois, sans engagement",
+   "independent practitioners: €75/month, no commitment"
+  ],
+  "planity": [
+   "tarif non publié (abonnements sans engagement)",
+   "pricing not published (no-commitment subscriptions)"
+  ],
+  "deliveroo-restaurant-hub": [
+   "commission sur chaque commande finalisée, taux non publié",
+   "commission on each completed order, rate not published"
+  ],
+  "choco": [
+   "gratuit pour les restaurants ; tarif fournisseurs non publié",
+   "free for restaurants; supplier pricing not published"
+  ],
+  "family-hotel": [
+   "évaluation gratuite de 60 jours, puis adhésion annuelle au club (montant non relevé)",
+   "free 60-day evaluation, then annual club membership (amount not recorded)"
+  ]
+ }
+}

@@ -175,7 +175,11 @@
    "Fast reimbursement of care",
    "The mobile app and prevention services",
    "Administrative management on the company side"
-  ]
+  ],
+  "prix": {
+   "fr": "à partir de 48 € par employé (formule Essentielle entreprise)",
+   "en": "from €48 per employee (Essentielle company plan)"
+  }
  },
  "amenitiz": {
   "description": "Management suite for independent hotels: PMS, booking engine, channel manager (more than 150 online agencies announced), AmenitizPay payments, unified messaging, dynamic pricing (PriceAdvisor, optional) and website builder. Quote-based price depending on the number of rooms, with no commission on direct bookings.",
@@ -223,7 +227,11 @@
    "Purchasing and stock consolidation across sites.",
    "The link between recipe development and production.",
    "Maintenance and updates handled by the vendor."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "ariane-systems": {
   "description": "Kiosks and online check-in automating hotel guest arrival and departure: the Allegro v7 cloud platform (mobile check-in and out, bring-your-own-device, room upgrades), indoor, outdoor, compact or built-in kiosks, and a front-desk dashboard.",
@@ -233,7 +241,11 @@
    "Payment and handing over a key or access code.",
    "Maintained connections with your PMS.",
    "Support when something breaks at guest arrival."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "asana": {
   "description": "Team project management: projects, tasks, owners, dependencies and progress updates.",
@@ -269,7 +281,11 @@
    "The point of sale built into the PMS.",
    "Managing one or several properties in the same tool.",
    "Built-in statistics and reports (BI, pricing)."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "axonaut": {
   "description": "All-in-one French management software (Labège): CRM, quotes, invoicing, cash flow, expense claims, stock, with business account and electronic invoicing.",
@@ -323,7 +339,11 @@
    "Digital stamp loyalty card with a free plan and no limit on customers, Pro version at €12/month.",
    "Free digital loyalty card (Apple/Google Wallet), Google review wheel as a paid option from €18 excl. VAT/month."
   ],
-  "prompt": "Build me a digital receipt with loyalty and review collection, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Digital receipt sent by email or accessible by QR code after payment, with the bill's detail.\n- Simple loyalty programme: one point per euro or one stamp per visit, configurable reward.\n- Invitation to leave a Google review, sent to all customers who consented.\n\nRequirements:\n- GDPR: explicit consent at collection (unticked box, clear wording), unsubscribe link in every message, export and deletion of a customer on request, configurable retention period.\n- Honest reviews: every customer receives the same invitation, with no prior sorting by satisfaction, and no reward is tied to a positive review. The review platforms' rules apply.\n- Emails sent through a configurable SMTP server, with rate limiting; no scraping of the review platforms.\n- Simple dashboard: invitations sent, clicks, evolution over time.\n\nOut of scope: integration with the till (the bill is entered or imported as CSV); this digital receipt does not replace the certified till's receipt.\n\nREADME: installation, SMTP configuration, GDPR reminder (purposes, legal basis, retention) and a reminder that links to the review platforms are entered by hand."
+  "prompt": "Build me a digital receipt with loyalty and review collection, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Digital receipt sent by email or accessible by QR code after payment, with the bill's detail.\n- Simple loyalty programme: one point per euro or one stamp per visit, configurable reward.\n- Invitation to leave a Google review, sent to all customers who consented.\n\nRequirements:\n- GDPR: explicit consent at collection (unticked box, clear wording), unsubscribe link in every message, export and deletion of a customer on request, configurable retention period.\n- Honest reviews: every customer receives the same invitation, with no prior sorting by satisfaction, and no reward is tied to a positive review. The review platforms' rules apply.\n- Emails sent through a configurable SMTP server, with rate limiting; no scraping of the review platforms.\n- Simple dashboard: invitations sent, clicks, evolution over time.\n\nOut of scope: integration with the till (the bill is entered or imported as CSV); this digital receipt does not replace the certified till's receipt.\n\nREADME: installation, SMTP configuration, GDPR reminder (purposes, legal basis, retention) and a reminder that links to the review platforms are entered by hand.",
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "bitwarden": {
   "description": "Open-source password manager, offered as a hosted service or to install yourself.",
@@ -387,7 +407,11 @@
    "Open-source ERP/CRM (GPL) for quotes, invoices, customers and calendar, developed in France.",
    "Free French invoicing software: unlimited quotes, invoices and customers."
   ],
-  "prompt": "Build me a group and event management tool, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Centralising requests (form, email entered by hand) with status.\n- Quote, invoice, deposit with a Stripe payment link in test mode to start with.\n- Event schedule and function sheet as PDF.\n\nRequirements:\n- Online request form (date, number of people, type of event, budget, contact) that creates a record in a tracking board: new, quote sent, accepted, deposit received, done.\n- Quote then invoice as PDF: continuous numbering with no gaps, mandatory mentions, VAT per line, deposit. To be validated by my accountant.\n- Function sheet as PDF to brief the teams (times, menu, floor plan, contacts).\n- Event calendar with room-conflict detection.\n\nOut of scope: syncing with a PMS and compliance with electronic invoicing.\n\nREADME: installation, backup, and a reminder that the tool produces documents but does not replace the approved platform that electronic invoicing reform will eventually require, which remains out of scope."
+  "prompt": "Build me a group and event management tool, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Centralising requests (form, email entered by hand) with status.\n- Quote, invoice, deposit with a Stripe payment link in test mode to start with.\n- Event schedule and function sheet as PDF.\n\nRequirements:\n- Online request form (date, number of people, type of event, budget, contact) that creates a record in a tracking board: new, quote sent, accepted, deposit received, done.\n- Quote then invoice as PDF: continuous numbering with no gaps, mandatory mentions, VAT per line, deposit. To be validated by my accountant.\n- Function sheet as PDF to brief the teams (times, menu, floor plan, contacts).\n- Event calendar with room-conflict detection.\n\nOut of scope: syncing with a PMS and compliance with electronic invoicing.\n\nREADME: installation, backup, and a reminder that the tool produces documents but does not replace the approved platform that electronic invoicing reform will eventually require, which remains out of scope.",
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "brevo": {
   "description": "Email sending platform for newsletters and transactional messages, with CRM and automations.",
@@ -422,7 +446,11 @@
   ],
   "alternatives": [
    "French platform matching venues with temporary staff."
-  ]
+  ],
+  "prix": {
+   "fr": "établissements : frais de service de 10 % HT du total facturé par le talent, par mission",
+   "en": "businesses: service fee of 10% (excl. VAT) of the amount billed by the worker, per assignment"
+  }
  },
  "buffer": {
   "description": "Social media post scheduling, with queues and calendar, to publish on several channels.",
@@ -481,7 +509,11 @@
    "Free design suite with templates, PDFs and scheduling, limited to three collaborators.",
    "Free plan focused on social networks with a brand kit and unlimited exports; weaker for documents and presentations."
   ],
-  "prompt": "Build me a small visual editor to replace Canva Pro, for my own use.\n\nStack: Fabric.js on a canvas element with plain JavaScript, and a tiny Express server for saving and export. Script tags only, no build step.\n\nTo do:\n- Preset formats: Instagram post 1080x1080, story 1080x1920, X banner 1500x500, A4 poster, plus a custom format.\n- Editing: text with my local fonts, image import, rectangles and lines, reorderable layer list, snap guides at the centre of the canvas.\n- A brand panel read from brand.json: my 4 colours and my 2 fonts as clickable swatches.\n- Each visual is saved in designs/<name>.json and reopens identically; duplicating a visual serves as the template system. Provide 3 starter visuals.\n- PNG export at 1x and 2x, and PDF by printing the canvas page with Playwright.\n- Everything local, with no accounts or telemetry.\n\nOut of scope: stock photos, AI image tools, collaboration. I bring my own images.\n\nREADME: adding fonts, where the visuals are stored on disk."
+  "prompt": "Build me a small visual editor to replace Canva Pro, for my own use.\n\nStack: Fabric.js on a canvas element with plain JavaScript, and a tiny Express server for saving and export. Script tags only, no build step.\n\nTo do:\n- Preset formats: Instagram post 1080x1080, story 1080x1920, X banner 1500x500, A4 poster, plus a custom format.\n- Editing: text with my local fonts, image import, rectangles and lines, reorderable layer list, snap guides at the centre of the canvas.\n- A brand panel read from brand.json: my 4 colours and my 2 fonts as clickable swatches.\n- Each visual is saved in designs/<name>.json and reopens identically; duplicating a visual serves as the template system. Provide 3 starter visuals.\n- PNG export at 1x and 2x, and PDF by printing the canvas page with Playwright.\n- Everything local, with no accounts or telemetry.\n\nOut of scope: stock photos, AI image tools, collaboration. I bring my own images.\n\nREADME: adding fonts, where the visuals are stored on disk.",
+  "prix": {
+   "fr": "gratuit (plans payants à partir de 12 €/mois)",
+   "en": "free (paid plans from €12/month)"
+  }
  },
  "cashpad": {
   "description": "Touchscreen till for independent restaurants, franchises and groups: ordering and payment on one terminal or a smartphone, kitchen display (KDS), central menu and price management, analytics and accounting export, loyalty, kiosk and click-and-collect integrations. LNE certificate No. 36612-3 shown on the site. No figures shown on the plans page.",
@@ -526,7 +558,11 @@
    "Accounting and payroll adapted to French rules.",
    "Exchanges with your accounting firm.",
    "Regulatory maintenance handled by the vendor."
-  ]
+  ],
+  "prix": {
+   "fr": "Cegid Invoice & Financing à partir de 4 € HT/mois ; tarifs de Quadra et Loop non relevés",
+   "en": "Cegid Invoice & Financing from €4/month excl. VAT; Quadra and Loop pricing not recorded"
+  }
  },
  "chatgpt": {
   "description": "General-purpose AI assistant to write, code, research, analyse documents and generate images.",
@@ -565,7 +601,11 @@
    "Two-way connection with established channel managers.",
    "Restaurant, spa and meeting-room modules in the same software.",
    "The vendor's yearly updates."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "chr365": {
   "description": "French suite (Acantech, Nantes) for hotels, restaurants, bars and spas: PMS, NF525-certified till since 2018 according to the vendor, apps for teams and guests.",
@@ -578,7 +618,11 @@
   "alternatives": [
    "French online hotel management software, with point of sale.",
    "PMS and point of sale for independent French hotels, cloud or on-premise."
-  ]
+  ],
+  "prix": {
+   "fr": "à partir de 169 € HT/mois",
+   "en": "from €169/month excl. VAT"
+  }
  },
  "clickeat": {
   "description": "French online ordering, click & collect and delivery solution, with no commission.",
@@ -696,7 +740,11 @@
    "Supported scales, cash recyclers and label printers.",
    "Automatic, secure data archiving.",
    "Support and local branches."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "crisp": {
   "description": "Customer support: website chat and shared inbox for a small team, with knowledge base and campaigns.",
@@ -743,7 +791,11 @@
    "The channel manager and booking engine.",
    "Payment built into distribution.",
    "Maintenance of the sales-channel connections."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "dashlane": {
   "description": "Password manager with autofill, passkeys, sharing and security alerts.",
@@ -823,7 +875,11 @@
   "alternatives": [
    "Meal delivery platform and its restaurant back office.",
    "Direct online ordering for restaurants, without a marketplace."
-  ]
+  ],
+  "prix": {
+   "fr": "commission sur chaque commande finalisée, taux non publié",
+   "en": "commission on each completed order, rate not published"
+  }
  },
  "doctolib": {
   "description": "French online appointment booking platform and practice management software (diary, teleconsultation) for health professionals.",
@@ -921,7 +977,11 @@
    "Menu and production planning.",
    "Centralised suppliers, products and prices.",
    "Updates and integration with the MAPAL suite."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "eat-app": {
   "description": "Reservation, table management and loyalty suite for restaurants.",
@@ -983,7 +1043,11 @@
    "Preparation for e-invoicing.",
    "The formats your accountant and the administration expect.",
    "The vendor's regulatory updates."
-  ]
+  ],
+  "prix": {
+   "fr": "facturation EBP Hubbix à partir de 30 € HT/mois ; Gestion Commerciale ACTIV à partir de 36 € HT/mois",
+   "en": "EBP Hubbix invoicing from €30/month excl. VAT; Gestion Commerciale ACTIV from €36/month excl. VAT"
+  }
  },
  "elloha": {
   "description": "French channel manager widely used by independents, with built-in booking engine.",
@@ -998,7 +1062,11 @@
    "The direct booking engine.",
    "Bookings from all channels in one place.",
    "Connection maintenance handled by the vendor."
-  ]
+  ],
+  "prix": {
+   "fr": "à partir de 49 €/mois",
+   "en": "from €49/month"
+  }
  },
  "epackpro": {
   "description": "All-in-one app to digitise the HACCP plan, temperatures and logs, for professional kitchens.",
@@ -1046,7 +1114,11 @@
   ],
   "alternatives": [
    "French software for group and event management: enquiries, quotes, invoices, schedules."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "evernote": {
   "description": "Note-taking app to capture, find and organise notes, documents and tasks on all your devices.",
@@ -1130,7 +1202,11 @@
    "Customisable reports and exports.",
    "Simultaneous access from several computers.",
    "Encryption of sensitive data and vendor support."
-  ]
+  ],
+  "prix": {
+   "fr": "évaluation gratuite de 60 jours, puis adhésion annuelle au club (montant non relevé)",
+   "en": "free 60-day evaluation, then annual club membership (amount not recorded)"
+  }
  },
  "figma": {
   "description": "Collaborative interface design and prototyping tool that runs in the browser.",
@@ -1320,7 +1396,11 @@
    "Reservations with no commission, free plan up to 25 reservations a month, French interface (Danish vendor).",
    "Restaurant reservations with no commission, Management pack at €39/month, 14-day trial."
   ],
-  "prompt": "Build me a reservation tool with floor plan and customer file, with no commission, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Online reservation with floor plan.\n- Customer file with visit history.\n- Service view with arrivals and tables.\n\nRequirements:\n- Reservation form embeddable in my site: date, time, number of covers, contact details, remarks.\n- Capacity per slot and per service, meal duration by group size, blocked dates, waiting list.\n- Confirmation and reminder by email, with a cancellation link; no-show tracking.\n- Customer file with GDPR consent, export and deletion on request; spam protection.\n- Daily view for service: arrivals, tables, notes.\n\nOut of scope: platform integrations.\n\nREADME: installation, SMTP configuration, GDPR reminder, and a reminder that syncing with Google, TheFork or other platforms is out of scope."
+  "prompt": "Build me a reservation tool with floor plan and customer file, with no commission, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Online reservation with floor plan.\n- Customer file with visit history.\n- Service view with arrivals and tables.\n\nRequirements:\n- Reservation form embeddable in my site: date, time, number of covers, contact details, remarks.\n- Capacity per slot and per service, meal duration by group size, blocked dates, waiting list.\n- Confirmation and reminder by email, with a cancellation link; no-show tracking.\n- Customer file with GDPR consent, export and deletion on request; spam protection.\n- Daily view for service: arrivals, tables, notes.\n\nOut of scope: platform integrations.\n\nREADME: installation, SMTP configuration, GDPR reminder, and a reminder that syncing with Google, TheFork or other platforms is out of scope.",
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "hiboutik": {
   "description": "Online till software (PC, Mac, tablet) for shops and food service: sales, stock and customers, NF525 certificate announced, e-invoicing and e-reporting, online shop with click and collect, free basic plan.",
@@ -1459,7 +1539,11 @@
    "Reservations and payments linked to the till.",
    "Sales analytics.",
    "Lightspeed support and updates."
-  ]
+  ],
+  "prix": {
+   "fr": "à partir de 89 €/mois",
+   "en": "from €89/month"
+  }
  },
  "indy": {
   "description": "Tool for freelancers: quotes, invoices, time tracking, clients, and help with accounting and returns.",
@@ -1504,7 +1588,11 @@
   "alternatives": [
    "Stock, recipe costing and ordering for restaurants.",
    "Stock and food cost management for restaurants."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "intercom": {
   "description": "Customer service platform: website messaging, shared inbox, knowledge base and AI agent.",
@@ -1595,7 +1683,11 @@
    "The direct booking engine.",
    "The two-way channel manager.",
    "Maintained platform connections."
-  ]
+  ],
+  "prix": {
+   "fr": "à partir de 20 €/mois",
+   "en": "from €20/month"
+  }
  },
  "klaviyo": {
   "description": "Email and SMS platform for online commerce, plugged into the shop's customer data.",
@@ -1630,7 +1722,11 @@
    "Ready-made templates and automations.",
    "Maintenance of social network connections.",
    "Vendor support."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "komia": {
   "description": "All-in-one platform for staff scheduling, time clocking and HACCP compliance.",
@@ -1756,7 +1852,11 @@
   ],
   "alternatives": [
    "Product feed management for marketplaces."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "lightspeed-restaurant": {
   "description": "Cloud till and management (KDS, stock, multi-site) for high-volume restaurants and hotels.",
@@ -1827,7 +1927,11 @@
    "Local SEO tools.",
    "Connections to Google and review platforms.",
    "Keeping up with platform changes."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "loom": {
   "description": "Screen recording with instant hosting: you record, get a link, and the video is transcribed and shareable.",
@@ -1989,7 +2093,11 @@
    "The guest journey managed from booking to departure.",
    "Add-on modules and the point of sale.",
    "Support from a specialist vendor."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "melba": {
   "description": "Kitchen ERP to track recipes, recipe cards, stock, purchasing and cost prices.",
@@ -2443,7 +2551,11 @@
    "Self-hosted appointment scheduler (GPL-3.0): providers, services, online booking.",
    "Booking pages and calendar connections (MIT), self-hostable.",
    "Date polls to find a common slot (AGPL), self-hostable."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié (abonnements sans engagement)",
+   "en": "pricing not published (no-commitment subscriptions)"
+  }
  },
  "pongo": {
   "description": "Loyalty, customer marketing, Google review collection and local SEO, on one screen, for restaurants.",
@@ -2502,7 +2614,11 @@
   ],
   "alternatives": [
    "Online medical appointment booking, with teleconsultation."
-  ]
+  ],
+  "prix": {
+   "fr": "praticiens libéraux : 75 €/mois, sans engagement",
+   "en": "independent practitioners: €75/month, no commitment"
+  }
  },
  "qonto": {
   "description": "Online business account (payment institution supervised by the Banque de France according to its site): cards, transfers, invoicing and expense management. Entry plan at €9 a month excl. VAT, billed annually.",
@@ -2551,7 +2667,11 @@
    "Distribution to several booking sites.",
    "Competitor rate monitoring.",
    "Connection maintenance."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "restopilot": {
   "description": "Dynamic recipe cards and connected price list assisted by AI.",
@@ -2580,7 +2700,11 @@
    "The self-order kiosk and its hardware.",
    "Fiscal compliance in your country.",
    "Support and updates."
-  ]
+  ],
+  "prix": {
+   "fr": "Smart Business LITE (Espagne) : 12 € HT/mois ; tarif de la caisse restauration non publié",
+   "en": "Smart Business LITE (Spain): €12/month excl. VAT; restaurant POS pricing not published"
+  }
  },
  "roomraccoon": {
   "description": "Intuitive all-in-one PMS for independent hotels, guesthouses and B&Bs.",
@@ -2622,7 +2746,11 @@
    "Payroll and filings.",
    "E-invoicing.",
    "The accountant link and updates."
-  ]
+  ],
+  "prix": {
+   "fr": "Sage 100 Comptabilité à partir de 74,25 € HT/mois (facturé à l'année) ; Sage 50 à partir de 19 € HT/mois (offre nouveaux clients, engagement 12 mois)",
+   "en": "Sage 100 Accounting from €74.25/month excl. VAT (billed annually); Sage 50 from €19/month excl. VAT (new-customer offer, 12-month commitment)"
+  }
  },
  "salesforce": {
   "description": "Enterprise CRM and application platform around which sales, customer service and marketing teams organise.",
@@ -2649,7 +2777,11 @@
    "The mobile app to unlock and block.",
    "The lock hardware and firmware.",
    "Security maintained by the vendor."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "sellsy": {
   "description": "French sales management platform (TeamSystem group): CRM, quotes, invoicing, electronic signature and pre-accounting, with electronic invoicing through an approved platform according to the vendor.",
@@ -2728,7 +2860,11 @@
    "Billing and rules specific to each activity.",
    "Distribution connections.",
    "Support from a specialist vendor."
-  ]
+  ],
+  "prix": {
+   "fr": "sur devis",
+   "en": "on request"
+  }
  },
  "sevenrooms": {
   "description": "Reservation, table management, guest relationship and marketing automation platform for restaurants and groups, with bookings from your site, DoorDash, Deliveroo, Google, Instagram and Yelp, and an announced voice assistant.",
@@ -2793,7 +2929,11 @@
    "Regulatory updates.",
    "Secure payslip storage.",
    "Variable pay and staff document management."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "siteminder": {
   "description": "Tool to synchronise hotel rates and availability across OTAs and booking channels.",
@@ -2823,7 +2963,11 @@
    "In-room dining and bill settlement.",
    "Links to your till, hotel software and loyalty.",
    "Menu management per outlet."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "skello": {
   "description": "Scheduling and HR rota management for restaurants.",
@@ -3029,7 +3173,11 @@
   ],
   "alternatives": [
    "Meal vouchers (Ticket Restaurant) and employee benefits."
-  ]
+  ],
+  "prix": {
+   "fr": "restaurateurs et commerçants : 3,85 % par transaction (offre essentielle) ; tarif employeurs non relevé",
+   "en": "restaurants and shops: 3.85% per transaction (essential offer); employer pricing not recorded"
+  }
  },
  "systeme-io": {
   "description": "Suite for online entrepreneurs: sales funnels, emailing, course hosting, payment and affiliate programme in a single subscription.",
@@ -3358,7 +3506,11 @@
    "Open-source ERP/CRM (GPL) for quotes, invoices, customers and calendar, developed in France.",
    "Free French invoicing software: unlimited quotes, invoices and customers."
   ],
-  "prompt": "Build me a private-event management tool for a restaurant, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Requests, proposals and contracts with signing by ticking a box, with date.\n- Event order (BEO) as PDF with menu, times and plan.\n- Floor plan per event drawn on a grid.\n\nRequirements:\n- Online request form (date, number of people, type of event, budget, contact) that creates a record in a tracking board: new, quote sent, accepted, deposit received, done.\n- Quote then invoice as PDF: continuous numbering with no gaps, mandatory mentions, VAT per line, deposit. To be validated by my accountant.\n- Function sheet as PDF to brief the teams (times, menu, floor plan, contacts).\n- Event calendar with room-conflict detection.\n\nOut of scope: online payment and connection to a booking site.\n\nREADME: installation, backup, and a reminder that the tool produces documents but does not replace the approved platform that electronic invoicing reform will eventually require, which remains out of scope."
+  "prompt": "Build me a private-event management tool for a restaurant, for my venue, to replace a subscription.\n\nStack: web app (Next.js or Node/Express) with SQLite, hosted on my small server, usable on phone and computer. No mandatory paid service, no telemetry.\n\nCore of the tool:\n- Requests, proposals and contracts with signing by ticking a box, with date.\n- Event order (BEO) as PDF with menu, times and plan.\n- Floor plan per event drawn on a grid.\n\nRequirements:\n- Online request form (date, number of people, type of event, budget, contact) that creates a record in a tracking board: new, quote sent, accepted, deposit received, done.\n- Quote then invoice as PDF: continuous numbering with no gaps, mandatory mentions, VAT per line, deposit. To be validated by my accountant.\n- Function sheet as PDF to brief the teams (times, menu, floor plan, contacts).\n- Event calendar with room-conflict detection.\n\nOut of scope: online payment and connection to a booking site.\n\nREADME: installation, backup, and a reminder that the tool produces documents but does not replace the approved platform that electronic invoicing reform will eventually require, which remains out of scope.",
+  "prix": {
+   "fr": "à partir de 342,25 €/mois (converti de 375 $, cours du 27 nov. 2026), par établissement",
+   "en": "from €342.25/month per venue (converted from $375, rate of Nov 27, 2026)"
+  }
  },
  "trivec": {
   "description": "Point-of-sale and management system for restaurants, bars and hotels: till, ordering and payment pads, drink dispensers and beer taps, hotel software and customer analytics.",
@@ -3374,7 +3526,11 @@
    "Handheld ordering and payment pads.",
    "Connected dispensers and bar hardware.",
    "Customer analytics and support."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "typeform": {
   "description": "Builder of forms, surveys and quizzes presented one question at a time, with a very polished look.",
@@ -3441,7 +3597,11 @@
    "Booking engine, channel manager and CRS.",
    "Payment reconciliation.",
    "Maintenance and connections by Septeo."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "vercel": {
   "description": "Web application hosting and deployment platform (Next.js in particular), with deployment on every commit. Free Hobby plan for non-commercial personal projects.",
@@ -3533,7 +3693,11 @@
    "Open-source business application suite (LGPL-3.0) with website, online commerce and CRM, more complex to administer.",
    "Open-source visual CMS (AGPL-3.0) with blog, shop and extensions, to install on PHP hosting."
   ],
-  "prompt": "Build me the website for my business, to replace Wix: the only site I need, not a site builder.\n\nStack: static site Astro.\n\nTo do:\n- Pages: home, services, about, contact. The texts live in Markdown and YAML files: changing a text never touches the layout code.\n- A single stylesheet, mobile first, with CSS variables for the brand colours and typography. No CSS framework.\n- The contact form POSTs to a small Express server: it emails me through SMTP (credentials in .env) and appends a row to data/messages.jsonl. Honeypot field against spam.\n- SEO basics at build time: sitemap.xml, robots.txt, title, meta and Open Graph tags per page, and a LocalBusiness JSON-LD block with hours and address.\n- `npm run build` then rsync of dist/ to my VPS, served by Caddy with automatic HTTPS.\n- No accounts, no telemetry, no administration: changes go through git.\n- For appointment booking, link to my booking tool; do not build a booking engine.\n\nOut of scope: drag-and-drop editing, app store, e-commerce. If the business needs a real shop, that is a subject for Shopify.\n\nREADME: DNS records, Caddy configuration excerpt, list of files to edit for common text changes."
+  "prompt": "Build me the website for my business, to replace Wix: the only site I need, not a site builder.\n\nStack: static site Astro.\n\nTo do:\n- Pages: home, services, about, contact. The texts live in Markdown and YAML files: changing a text never touches the layout code.\n- A single stylesheet, mobile first, with CSS variables for the brand colours and typography. No CSS framework.\n- The contact form POSTs to a small Express server: it emails me through SMTP (credentials in .env) and appends a row to data/messages.jsonl. Honeypot field against spam.\n- SEO basics at build time: sitemap.xml, robots.txt, title, meta and Open Graph tags per page, and a LocalBusiness JSON-LD block with hours and address.\n- `npm run build` then rsync of dist/ to my VPS, served by Caddy with automatic HTTPS.\n- No accounts, no telemetry, no administration: changes go through git.\n- For appointment booking, link to my booking tool; do not build a booking engine.\n\nOut of scope: drag-and-drop editing, app store, e-commerce. If the business needs a real shop, that is a subject for Shopify.\n\nREADME: DNS records, Caddy configuration excerpt, list of files to edit for common text changes.",
+  "prix": {
+   "fr": "à partir de 16,80 €/mois (TTC, facturé à l'année)",
+   "en": "from €16.80/month (incl. VAT, billed annually)"
+  }
  },
  "wordpress": {
   "description": "The open-source CMS behind a large part of the web, with a paid hosted version and a huge choice of extensions.",
@@ -3634,7 +3798,11 @@
    "Kitchen screen, kiosks and click and collect.",
    "Location and margin management.",
    "Support and integrations."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif non publié",
+   "en": "pricing not published"
+  }
  },
  "zenchef": {
   "description": "Online reservation platform and floor management for restaurants.",
@@ -4653,7 +4821,11 @@
   "alternatives": [
    "Online and in-store payments for merchants.",
    "Online card payments, subscriptions and invoicing."
-  ]
+  ],
+  "prix": {
+   "fr": "0,20 € + 1,40 % HT par transaction (CB, cartes européennes)",
+   "en": "€0.20 + 1.40% excl. VAT per transaction (CB, European cards)"
+  }
  },
  "mypos": {
   "description": "Payment terminals and collection services for businesses: myPOS Go 2, Flex, Ultra (Android with printer), Glass (Tap to Pay on a smartphone) and Sigma (kiosks). Payment and e-money services are provided by myPOS Ltd, an e-money institution licensed in Ireland and regulated by the Central Bank of Ireland. Pay-as-you-go or monthly plan; pricing is on a dedicated page, not recorded.",
@@ -4684,7 +4856,11 @@
   "alternatives": [
    "Trade marketplace for fresh produce from Rungis wholesalers.",
    "Marketplace selling direct from producers to buyers."
-  ]
+  ],
+  "prix": {
+   "fr": "gratuit pour les restaurants ; tarif fournisseurs non publié",
+   "en": "free for restaurants; supplier pricing not published"
+  }
  },
  "attio": {
   "description": "Customisable CRM for sales teams and young companies: contacts, companies and deals, email and calendar sync, automatic record enrichment, reports. Free plan (up to 3 users, 200 emails a month), Plus at €31 per user per month billed annually (€39 monthly), Pro at €74 billed annually. Euro prices read from the pricing page.",
@@ -4960,7 +5136,11 @@
   "alternatives": [
    "Point of sale and mobile card reader for cafés and restaurants.",
    "Point of sale and ordering for restaurants and bars, linked to payments."
-  ]
+  ],
+  "prix": {
+   "fr": "tarif public aux États-Unis : terminal à partir de 349 $, ou 15 $/mois sur 48 mois",
+   "en": "US public pricing: terminal from $349, or $15/month over 48 months"
+  }
  },
  "epos-now": {
   "description": "British vendor of tills and management software for restaurants, cafés and shops: hardware, stock management and integrated payments. Prices differ by country and are not detailed on the home page (third-party comparison sites quote about £58 per month per licence in the United Kingdom, a figure the vendor has not confirmed). No confirmed French offer.",
